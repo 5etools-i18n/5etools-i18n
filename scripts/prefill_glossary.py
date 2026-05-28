@@ -116,8 +116,8 @@ import backends  # noqa: E402
 
 CATEGORY_STYLES: dict[str, tuple[str, str]] = {
     # filename stem          : (style, description for user output)
+    "creatures":             ("proper_noun", "creature names"), # starting with creature so LLM may have context for spell like Create Magen
     "spells":                ("proper_noun", "spell names"),
-    "creatures":             ("proper_noun", "creature names"),
     "items":                 ("proper_noun", "item names"),
     "races":                 ("proper_noun", "race / species names"),
     "deities":               ("proper_noun", "deity names"),
@@ -154,9 +154,11 @@ You translate Dungeons & Dragons 5e proper nouns from English to {lang_name}.
 I will give you one English name. Reply with ONLY the {lang_name} translation — \
 no article, no sentence, no explanation.
 
+This is often specifc DnD names or adjectives alongs with usual english words.
+
 Rules:
 - Prefer the official {lang_name} localisation used in published rulebooks when it exists.
-- For names with no standard translation, transliterate or calque naturally.
+- For names with no standard translation, make a best effort to translate the english part and leave the rest as is.
 - Preserve capitalisation style (title-case stays title-case).
 - Game mechanic abbreviations (HP, AC, DC, d20) stay verbatim.
 """,

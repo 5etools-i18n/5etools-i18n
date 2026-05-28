@@ -30,8 +30,8 @@ languages:
     # Candidate French models (uncomment one to make it the default for fr):
     # model: mistral-small:24b => lots of errors
     # model: qwen3.6:35b-mlx => lots of errors
-    # model: qwen3.5:35b-mlx # => quick and no errors
-    model: gemma4:31b-mlx # Very good but slow
+    model: qwen3.5:35b-mlx # => quick and no errors
+    # model: gemma4:31b-mlx # Very good but slow
   # de:
   #   model: qwen3:32b
   # es:
