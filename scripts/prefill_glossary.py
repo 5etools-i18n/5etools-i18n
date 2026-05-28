@@ -165,11 +165,13 @@ You translate Dungeons & Dragons 5e proper nouns from English to {lang_name}.
 I will give you one English name. Reply with ONLY the {lang_name} translation — \
 no article, no sentence, no explanation.
 
-This is often specifc DnD names or adjectives alongs with usual english words.
+The input will be spells, creatures, items, place or deity names.
+They are often specific DnD names or adjectives alongs with usual english words.
 
 Rules:
 - Prefer the official {lang_name} localisation used in published rulebooks when it exists.
-- For names with no standard translation, make a best effort to translate the english part and leave the rest as is.
+- Translate what is english words (or english concepts) and leave the rest as is. 
+- Do not extrapolate or guess the translation of the rest of the input.
 - Preserve capitalisation style (title-case stays title-case).
 - Game mechanic abbreviations (HP, AC, DC, d20) stay verbatim.
 """,
