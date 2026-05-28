@@ -39,6 +39,8 @@ class GlossaryEntry:
     source: str = "human"
     model: str | None = None
     translated_at: str | None = None
+    upstream_sha: str | None = None
+    pipeline_sha: str | None = None
     notes: str | None = None
 
     @classmethod
@@ -52,6 +54,8 @@ class GlossaryEntry:
                 source=v.get("source", "human"),
                 model=v.get("model"),
                 translated_at=v.get("translated_at"),
+                upstream_sha=v.get("upstream_sha"),
+                pipeline_sha=v.get("pipeline_sha"),
                 notes=v.get("notes"),
             )
         raise ValueError(f"unrecognized glossary value: {v!r}")
@@ -62,6 +66,10 @@ class GlossaryEntry:
             d["model"] = self.model
         if self.translated_at:
             d["translated_at"] = self.translated_at
+        if self.upstream_sha:
+            d["upstream_sha"] = self.upstream_sha
+        if self.pipeline_sha:
+            d["pipeline_sha"] = self.pipeline_sha
         if self.notes:
             d["notes"] = self.notes
         return d
@@ -189,6 +197,7 @@ class Glossary:
 
     def add(self, file: str, name: str, translation: str, *,
             source: str = "llm", model: str | None = None,
+            upstream_sha: str | None = None, pipeline_sha: str | None = None,
             notes: str | None = None) -> GlossaryEntry:
         """Add (or overwrite) an entry and mark its file dirty for save_dirty()."""
         entry = GlossaryEntry(
@@ -197,6 +206,8 @@ class Glossary:
             model=model,
             translated_at=_dt.datetime.now(_dt.timezone.utc).isoformat(timespec="seconds")
                 if source != "human" else None,
+            upstream_sha=upstream_sha,
+            pipeline_sha=pipeline_sha,
             notes=notes,
         )
         self.by_file.setdefault(file, {})[name] = entry

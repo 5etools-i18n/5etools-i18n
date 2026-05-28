@@ -93,6 +93,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -101,8 +102,18 @@ from pathlib import Path
 # Paths
 # ---------------------------------------------------------------------------
 
-from paths import I18N_ROOT, REPO_ROOT as ROOT  # noqa: E402
+from paths import I18N_ROOT, REPO_ROOT as ROOT, UPSTREAM_ROOT  # noqa: E402
 import backends  # noqa: E402
+
+
+def _git_sha(repo: Path) -> str | None:
+    try:
+        return subprocess.check_output(
+            ["git", "rev-parse", "--short", "HEAD"],
+            cwd=repo, text=True, stderr=subprocess.DEVNULL
+        ).strip() or None
+    except Exception:
+        return None
 
 # ---------------------------------------------------------------------------
 # Category definitions — maps glossary filename to a prompt style and label
@@ -277,6 +288,8 @@ def _write_translations(
     lang_path: Path,
     translations: dict[str, str],
     model_name: str,
+    upstream_sha: str | None = None,
+    pipeline_sha: str | None = None,
 ) -> int:
     """Merge translations into the lang glossary file, return count added."""
     existing: dict = {}
@@ -295,12 +308,17 @@ def _write_translations(
         # Never overwrite human entries
         if current.get("source") == "human":
             continue
-        existing[en_key] = {
+        entry: dict = {
             "translation": fr_val,
             "source": "llm",
             "model": model_name,
             "translated_at": now,
         }
+        if upstream_sha:
+            entry["upstream_sha"] = upstream_sha
+        if pipeline_sha:
+            entry["pipeline_sha"] = pipeline_sha
+        existing[en_key] = entry
         added += 1
 
     sorted_data = dict(sorted(existing.items(), key=lambda x: x[0].casefold()))
@@ -321,6 +339,8 @@ def fill_file(
     *,
     dry_run: bool = False,
     force: bool = False,
+    upstream_sha: str | None = None,
+    pipeline_sha: str | None = None,
 ) -> tuple[int, int]:
     """Fill one glossary file. Returns (missing_count, added_count)."""
     style, description = CATEGORY_STYLES.get(stem, ("misc", stem))
@@ -348,7 +368,10 @@ def fill_file(
         translation = _call_llm_one(backend, system_prompt, term)
         if translation is None or translation == term:
             continue
-        added = _write_translations(lang_path, {term: translation}, backend.name)
+        added = _write_translations(
+            lang_path, {term: translation}, backend.name,
+            upstream_sha=upstream_sha, pipeline_sha=pipeline_sha,
+        )
         total_added += added
         if (i + 1) % 50 == 0:
             print(f"    [{i + 1}/{len(missing)}] {total_added} written so far")
@@ -435,13 +458,18 @@ def main() -> None:
     else:
         backend = backends.build(translator_cfg)
 
+    upstream_sha = _git_sha(UPSTREAM_ROOT)
+    pipeline_sha = _git_sha(ROOT)
+
     print(
         f"\n=== prefill_glossary ===\n"
-        f"  lang:    {lang} ({lang_name})\n"
-        f"  backend: {translator_cfg.get('backend')} / {translator_cfg.get('model', '-')}\n"
-        f"  en_dir:  {en_dir}\n"
-        f"  lang_dir:{lang_dir}\n"
-        f"  dry_run: {args.dry_run}\n"
+        f"  lang:         {lang} ({lang_name})\n"
+        f"  backend:      {translator_cfg.get('backend')} / {translator_cfg.get('model', '-')}\n"
+        f"  en_dir:       {en_dir}\n"
+        f"  lang_dir:     {lang_dir}\n"
+        f"  upstream_sha: {upstream_sha or 'n/a'}\n"
+        f"  pipeline_sha: {pipeline_sha or 'n/a'}\n"
+        f"  dry_run:      {args.dry_run}\n"
     )
 
     # Determine which files to process
@@ -468,6 +496,8 @@ def main() -> None:
             backend=backend,
             lang_name=lang_name,
             dry_run=args.dry_run,
+            upstream_sha=upstream_sha,
+            pipeline_sha=pipeline_sha,
         )
         total_missing += missing
         total_added += added

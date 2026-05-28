@@ -352,6 +352,8 @@ def compose(
     policy: TagPolicy,
     glossary: Glossary,
     llm_model: str | None = None,
+    upstream_sha: str | None = None,
+    pipeline_sha: str | None = None,
 ) -> ComposeResult:
     """Build the final French string from the source tree and LLM response.
 
@@ -371,6 +373,8 @@ def compose(
         resp_idx=resp_idx,
         model=llm_model,
         result=result,
+        upstream_sha=upstream_sha,
+        pipeline_sha=pipeline_sha,
     )
     for seg in source_tree:
         parts.append(_emit(seg, ctx))
@@ -385,6 +389,8 @@ class _ComposeCtx:
     resp_idx: dict[int, dict]
     model: str | None
     result: ComposeResult
+    upstream_sha: str | None = None
+    pipeline_sha: str | None = None
 
 
 def _emit(seg: dict, ctx: _ComposeCtx) -> str:
@@ -474,6 +480,8 @@ def _emit_content_link(
                 llm_key_fr,
                 source="llm",
                 model=ctx.model,
+                upstream_sha=ctx.upstream_sha,
+                pipeline_sha=ctx.pipeline_sha,
                 notes="auto-filled during translation; review",
             )
             ctx.result.glossary_proposals.append(
