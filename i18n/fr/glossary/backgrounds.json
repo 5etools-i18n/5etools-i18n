@@ -1,0 +1,254 @@
+{
+  "Acolyte": {
+    "translation": "Acolyte",
+    "source": "human"
+  },
+  "Anthropologist": {
+    "translation": "Anthropologue",
+    "source": "human"
+  },
+  "Archaeologist": {
+    "translation": "Archéologue",
+    "source": "human"
+  },
+  "Astral drifter": {
+    "translation": "Vagabond astral",
+    "source": "human"
+  },
+  "Athlete": {
+    "translation": "Athlète",
+    "source": "human"
+  },
+  "Celebrity adventurer's scion": {
+    "translation": "Descendant d'aventurier célèbre",
+    "source": "human"
+  },
+  "Charlatan": {
+    "translation": "Charlatan",
+    "source": "human"
+  },
+  "City watch": {
+    "translation": "Membre du guet",
+    "source": "human"
+  },
+  "Clan crafter": {
+    "translation": "Artisan de clan",
+    "source": "human"
+  },
+  "Cloistered scholar": {
+    "translation": "Académicien cloîtré",
+    "source": "human"
+  },
+  "Courtier": {
+    "translation": "Courtisan",
+    "source": "human"
+  },
+  "Criminal": {
+    "translation": "Criminel",
+    "source": "human"
+  },
+  "Entertainer": {
+    "translation": "Artiste",
+    "source": "human"
+  },
+  "Faceless": {
+    "translation": "Sans-visage",
+    "source": "human"
+  },
+  "Faction agent": {
+    "translation": "Agent de faction",
+    "source": "human"
+  },
+  "Failed merchant": {
+    "translation": "Marchand raté",
+    "source": "human"
+  },
+  "Far traveler": {
+    "translation": "Grand voyageur",
+    "source": "human"
+  },
+  "Feylost": {
+    "translation": "Égaré féerique",
+    "source": "human"
+  },
+  "Fisher": {
+    "translation": "Pêcheur",
+    "source": "human"
+  },
+  "Folk hero": {
+    "translation": "Héros du peuple",
+    "source": "human"
+  },
+  "Gambler": {
+    "translation": "Joueur",
+    "source": "human"
+  },
+  "Gate Warden": {
+    "translation": "Gardien des portails",
+    "source": "human"
+  },
+  "Giant Foundling": {
+    "translation": "Élevé par les géants",
+    "source": "human"
+  },
+  "Gladiator": {
+    "translation": "Gladiateur",
+    "source": "human"
+  },
+  "Grinner": {
+    "translation": "Souriant",
+    "source": "human"
+  },
+  "Guild artisan": {
+    "translation": "Artisan de guilde",
+    "source": "human"
+  },
+  "Guild merchant": {
+    "translation": "Marchand de guilde",
+    "source": "human"
+  },
+  "Haunted one": {
+    "translation": "Hanté",
+    "source": "human"
+  },
+  "Haunted one__1": {
+    "translation": "Hanté",
+    "source": "human"
+  },
+  "Hermit": {
+    "translation": "Ermite",
+    "source": "human"
+  },
+  "House agent": {
+    "translation": "Agent de Maison",
+    "source": "human"
+  },
+  "Inheritor": {
+    "translation": "Héritier",
+    "source": "human"
+  },
+  "Invertigator": {
+    "translation": "Investigateur",
+    "source": "human"
+  },
+  "Knight": {
+    "translation": "Chevalier",
+    "source": "human"
+  },
+  "Knight of Solamnia": {
+    "translation": "Chevalier de Solamnie",
+    "source": "human"
+  },
+  "Knight of the order": {
+    "translation": "Chevalier de l'ordre",
+    "source": "human"
+  },
+  "Lorehold student": {
+    "translation": "Étudiant de Forsapience",
+    "source": "human"
+  },
+  "Mage of High Sorcery": {
+    "translation": "Mage de la Haute sorcellerie",
+    "source": "human"
+  },
+  "Marine": {
+    "translation": "Soldat de la marine",
+    "source": "human"
+  },
+  "Mercenary veteran": {
+    "translation": "Mercenaire vétéran",
+    "source": "human"
+  },
+  "Noble": {
+    "translation": "Noble",
+    "source": "human"
+  },
+  "Outlander": {
+    "translation": "Sauvageon",
+    "source": "human"
+  },
+  "Pirate": {
+    "translation": "Pirate",
+    "source": "human"
+  },
+  "Plaintiff": {
+    "translation": "Plaignant",
+    "source": "human"
+  },
+  "Planar Philosopher": {
+    "translation": "Philosophe planaire",
+    "source": "human"
+  },
+  "Prismari student": {
+    "translation": "Étudiant de Prismari",
+    "source": "human"
+  },
+  "Quandrix student": {
+    "translation": "Étudiant de Quandrix",
+    "source": "human"
+  },
+  "Rune Carver": {
+    "translation": "Sculpteur de runes",
+    "source": "human"
+  },
+  "Sage": {
+    "translation": "Sage",
+    "source": "human"
+  },
+  "Sailor": {
+    "translation": "Marin",
+    "source": "human"
+  },
+  "Shipwright": {
+    "translation": "Charpentier",
+    "source": "human"
+  },
+  "Silverquill student": {
+    "translation": "Étudiant de Plumargent",
+    "source": "human"
+  },
+  "Smuggler": {
+    "translation": "Contrebandier",
+    "source": "human"
+  },
+  "Soldier": {
+    "translation": "Soldat",
+    "source": "human"
+  },
+  "Spy": {
+    "translation": "Espion",
+    "source": "human"
+  },
+  "Urban bounty hunter": {
+    "translation": "Chasseur de primes urbain",
+    "source": "human"
+  },
+  "Urchin": {
+    "translation": "Enfant des rues",
+    "source": "human"
+  },
+  "Uthgardt tribe member": {
+    "translation": "Membre d'une tribu d'uthgardts",
+    "source": "human"
+  },
+  "Volstrucker agent": {
+    "translation": "Agent du Volstrucker",
+    "source": "human"
+  },
+  "Waterdhavian noble": {
+    "translation": "Noble waterdhavien",
+    "source": "human"
+  },
+  "Wildspacer": {
+    "translation": "Voyageur spacial",
+    "source": "human"
+  },
+  "Witchlight hand": {
+    "translation": "Forain de Charme-Lumière",
+    "source": "human"
+  },
+  "Witherbloom student": {
+    "translation": "Étudiant de Flestfleur",
+    "source": "human"
+  }
+}

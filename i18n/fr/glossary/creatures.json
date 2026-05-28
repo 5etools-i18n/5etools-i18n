@@ -1,0 +1,1718 @@
+{
+  "Aarakocra": {
+    "translation": "Aarakocra",
+    "source": "human"
+  },
+  "Aboleth": {
+    "translation": "Aboleth",
+    "source": "human"
+  },
+  "Abominable Yeti": {
+    "translation": "Yéti abominable",
+    "source": "human"
+  },
+  "Acolyte": {
+    "translation": "Acolyte",
+    "source": "human"
+  },
+  "Adult Black Dragon": {
+    "translation": "Dragon noir adulte",
+    "source": "human"
+  },
+  "Adult Blue Dracolich": {
+    "translation": "Dracoliche bleue adulte",
+    "source": "human"
+  },
+  "Adult Blue Dragon": {
+    "translation": "Dragon bleu adulte",
+    "source": "human"
+  },
+  "Adult Brass Dragon": {
+    "translation": "Dragon d'airain adulte",
+    "source": "human"
+  },
+  "Adult Bronze Dragon": {
+    "translation": "Dragon de bronze adulte",
+    "source": "human"
+  },
+  "Adult Copper Dragon": {
+    "translation": "Dragon de cuivre adulte",
+    "source": "human"
+  },
+  "Adult Gold Dragon": {
+    "translation": "Dragon d'or adulte",
+    "source": "human"
+  },
+  "Adult Green Dragon": {
+    "translation": "Dragon vert adulte",
+    "source": "human"
+  },
+  "Adult Red Dragon": {
+    "translation": "Dragon rouge adulte",
+    "source": "human"
+  },
+  "Adult Silver Dragon": {
+    "translation": "Dragon d'argent adulte",
+    "source": "human"
+  },
+  "Adult White Dragon": {
+    "translation": "Dragon blanc adulte",
+    "source": "human"
+  },
+  "Air Elemental": {
+    "translation": "Élémentaire de l'air",
+    "source": "human"
+  },
+  "Allosaurus": {
+    "translation": "Allosaure",
+    "source": "human"
+  },
+  "Ancient Black Dragon": {
+    "translation": "Dragon noir vénérable",
+    "source": "human"
+  },
+  "Ancient Blue Dragon": {
+    "translation": "Dragon bleu vénérable",
+    "source": "human"
+  },
+  "Ancient Brass Dragon": {
+    "translation": "Dragon d'airain vénérable",
+    "source": "human"
+  },
+  "Ancient Bronze Dragon": {
+    "translation": "Dragon de bronze vénérable",
+    "source": "human"
+  },
+  "Ancient Copper Dragon": {
+    "translation": "Dragon de cuivre vénérable",
+    "source": "human"
+  },
+  "Ancient Gold Dragon": {
+    "translation": "Dragon d'or vénérable",
+    "source": "human"
+  },
+  "Ancient Green Dragon": {
+    "translation": "Dragon vert vénérable",
+    "source": "human"
+  },
+  "Ancient Red Dragon": {
+    "translation": "Dragon rouge vénérable",
+    "source": "human"
+  },
+  "Ancient Silver Dragon": {
+    "translation": "Dragon d'argent vénérable",
+    "source": "human"
+  },
+  "Ancient White Dragon": {
+    "translation": "Ancien Dragon blanc vénérable",
+    "source": "human"
+  },
+  "Androsphinx": {
+    "translation": "Androsphinx",
+    "source": "human"
+  },
+  "Animated Armor": {
+    "translation": "Armure animée",
+    "source": "human"
+  },
+  "Ankheg": {
+    "translation": "Ankheg",
+    "source": "human"
+  },
+  "Ankylosaurus": {
+    "translation": "Ankylosaure",
+    "source": "human"
+  },
+  "Ape": {
+    "translation": "Grand singe",
+    "source": "human"
+  },
+  "Arcanaloth": {
+    "translation": "Arcanaloth",
+    "source": "human"
+  },
+  "Archmage": {
+    "translation": "Archimage",
+    "source": "human"
+  },
+  "Assassin": {
+    "translation": "Assassin",
+    "source": "human"
+  },
+  "Awakened Shrub": {
+    "translation": "Arbuste éveillé",
+    "source": "human"
+  },
+  "Awakened Tree": {
+    "translation": "Arbre éveillé",
+    "source": "human"
+  },
+  "Axe Beak": {
+    "translation": "Bec de hache",
+    "source": "human"
+  },
+  "Azer": {
+    "translation": "Azer",
+    "source": "human"
+  },
+  "Baboon": {
+    "translation": "Babouin",
+    "source": "human"
+  },
+  "Badger": {
+    "translation": "Blaireau",
+    "source": "human"
+  },
+  "Balor": {
+    "translation": "Balor",
+    "source": "human"
+  },
+  "Bandit": {
+    "translation": "Bandit",
+    "source": "human"
+  },
+  "Bandit Captain": {
+    "translation": "Capitaine Bandit",
+    "source": "human"
+  },
+  "Banshee": {
+    "translation": "Banshie",
+    "source": "human"
+  },
+  "Barbed Devil": {
+    "translation": "Diable barbelé",
+    "source": "human"
+  },
+  "Barlgura": {
+    "translation": "Barlgura",
+    "source": "human"
+  },
+  "Basilisk": {
+    "translation": "Basilic",
+    "source": "human"
+  },
+  "Bat": {
+    "translation": "Chauve-souris",
+    "source": "human"
+  },
+  "Bearded Devil": {
+    "translation": "Diable barbu",
+    "source": "human"
+  },
+  "Behir": {
+    "translation": "Béhir",
+    "source": "human"
+  },
+  "Beholder": {
+    "translation": "Tyrannoeil",
+    "source": "human"
+  },
+  "Beholder Zombie": {
+    "translation": "Zombie tyrannoeil",
+    "source": "human"
+  },
+  "Berserker": {
+    "translation": "Berserker",
+    "source": "human"
+  },
+  "Black Bear": {
+    "translation": "Ours noir",
+    "source": "human"
+  },
+  "Black Dragon Wyrmling": {
+    "translation": "Dragonnet noir",
+    "source": "human"
+  },
+  "Black Pudding": {
+    "translation": "Pouding noir",
+    "source": "human"
+  },
+  "Blink Dog": {
+    "translation": "Chien esquiveur",
+    "source": "human"
+  },
+  "Blood Hawk": {
+    "translation": "Faucon de sang",
+    "source": "human"
+  },
+  "Blue Dragon Wyrmling": {
+    "translation": "Dragonnet bleu",
+    "source": "human"
+  },
+  "Blue Slaad": {
+    "translation": "Slaad bleu",
+    "source": "human"
+  },
+  "Boar": {
+    "translation": "Sanglier",
+    "source": "human"
+  },
+  "Bone Devil": {
+    "translation": "Diable osseux",
+    "source": "human"
+  },
+  "Bone Naga": {
+    "translation": "Naga osseux",
+    "source": "human"
+  },
+  "Brass Dragon Wyrmling": {
+    "translation": "Dragonnet d'airain",
+    "source": "human"
+  },
+  "Bronze Dragon Wyrmling": {
+    "translation": "Dragonnet de bronze",
+    "source": "human"
+  },
+  "Brown Bear": {
+    "translation": "Ours brun",
+    "source": "human"
+  },
+  "Bugbear": {
+    "translation": "Gobelours",
+    "source": "human"
+  },
+  "Bugbear Chief": {
+    "translation": "Chef Gobelours",
+    "source": "human"
+  },
+  "Bulette": {
+    "translation": "Bulette",
+    "source": "human"
+  },
+  "Bullywug": {
+    "translation": "Brutacien",
+    "source": "human"
+  },
+  "Cambion": {
+    "translation": "Cambion",
+    "source": "human"
+  },
+  "Camel": {
+    "translation": "Chameau",
+    "source": "human"
+  },
+  "Carrion Crawler": {
+    "translation": "Charognard rampant",
+    "source": "human"
+  },
+  "Cat": {
+    "translation": "Chat",
+    "source": "human"
+  },
+  "Centaur": {
+    "translation": "Centaure",
+    "source": "human"
+  },
+  "Chain Devil": {
+    "translation": "Diable à chaînes",
+    "source": "human"
+  },
+  "Chasme": {
+    "translation": "Chasme",
+    "source": "human"
+  },
+  "Chimera": {
+    "translation": "Chimère",
+    "source": "human"
+  },
+  "Chuul": {
+    "translation": "Chuul",
+    "source": "human"
+  },
+  "Clay Golem": {
+    "translation": "Golem d'argile",
+    "source": "human"
+  },
+  "Cloaker": {
+    "translation": "Manteleur",
+    "source": "human"
+  },
+  "Cloud Giant": {
+    "translation": "Géant des nuages",
+    "source": "human"
+  },
+  "Cockatrice": {
+    "translation": "Cockatrice",
+    "source": "human"
+  },
+  "Commoner": {
+    "translation": "Roturier",
+    "source": "human"
+  },
+  "Constrictor Snake": {
+    "translation": "Serpent constricteur",
+    "source": "human"
+  },
+  "Copper Dragon Wyrmling": {
+    "translation": "Dragonnet de cuivre",
+    "source": "human"
+  },
+  "Couatl": {
+    "translation": "Couatl",
+    "source": "human"
+  },
+  "Crab": {
+    "translation": "Crabe",
+    "source": "human"
+  },
+  "Crawling Claw": {
+    "translation": "Griffe rampante",
+    "source": "human"
+  },
+  "Crocodile": {
+    "translation": "Crocodile",
+    "source": "human"
+  },
+  "Cult Fanatic": {
+    "translation": "Fanatique",
+    "source": "human"
+  },
+  "Cultist": {
+    "translation": "Cultiste",
+    "source": "human"
+  },
+  "Cyclops": {
+    "translation": "Cyclope",
+    "source": "human"
+  },
+  "Dao": {
+    "translation": "Dao",
+    "source": "human"
+  },
+  "Darkmantle": {
+    "translation": "Mante obscure",
+    "source": "human"
+  },
+  "Death Dog": {
+    "translation": "Chien du trépas",
+    "source": "human"
+  },
+  "Death Knight": {
+    "translation": "Chevalier de la mort",
+    "source": "human"
+  },
+  "Death Slaad": {
+    "translation": "Slaad funeste",
+    "source": "human"
+  },
+  "Death Tyrant": {
+    "translation": "Tyramort",
+    "source": "human"
+  },
+  "Deep Gnome (Svirfneblin)": {
+    "translation": "Gnome des profondeurs (svirfnebelin)",
+    "source": "human"
+  },
+  "Deer": {
+    "translation": "Cerf",
+    "source": "human"
+  },
+  "Demilich": {
+    "translation": "Demi-liche",
+    "source": "human"
+  },
+  "Deva": {
+    "translation": "Déva",
+    "source": "human"
+  },
+  "Dire Wolf": {
+    "translation": "Loup sanguinaire",
+    "source": "human"
+  },
+  "Displacer Beast": {
+    "translation": "Bête éclipsante",
+    "source": "human"
+  },
+  "Djinni": {
+    "translation": "Djinn",
+    "source": "human"
+  },
+  "Doppelganger": {
+    "translation": "Doppelganger",
+    "source": "human"
+  },
+  "Draft Horse": {
+    "translation": "Cheval de trait",
+    "source": "human"
+  },
+  "Dragon Turtle": {
+    "translation": "Dragon-tortue",
+    "source": "human"
+  },
+  "Dretch": {
+    "translation": "Dretch",
+    "source": "human"
+  },
+  "Drider": {
+    "translation": "Drider",
+    "source": "human"
+  },
+  "Drow": {
+    "translation": "Drow",
+    "source": "human"
+  },
+  "Drow Elite Warrior": {
+    "translation": "Guerrier d'Élite Drow",
+    "source": "human"
+  },
+  "Drow Mage": {
+    "translation": "Mage Drow",
+    "source": "human"
+  },
+  "Drow Priestess of Lolth": {
+    "translation": "Prêtresse de Lolth Drow",
+    "source": "human"
+  },
+  "Druid": {
+    "translation": "Druide",
+    "source": "human"
+  },
+  "Dryad": {
+    "translation": "Dryade",
+    "source": "human"
+  },
+  "Duergar": {
+    "translation": "Duergar",
+    "source": "human"
+  },
+  "Duodrone": {
+    "translation": "Duodrone",
+    "source": "human"
+  },
+  "Dust Mephit": {
+    "translation": "Méphite poussiéreux",
+    "source": "human"
+  },
+  "Eagle": {
+    "translation": "Aigle",
+    "source": "human"
+  },
+  "Earth Elemental": {
+    "translation": "Élémentaire de la terre",
+    "source": "human"
+  },
+  "Efreeti": {
+    "translation": "Éfrit",
+    "source": "human"
+  },
+  "Elephant": {
+    "translation": "Éléphant",
+    "source": "human"
+  },
+  "Elk": {
+    "translation": "Élan",
+    "source": "human"
+  },
+  "Empyrean": {
+    "translation": "Empyréen",
+    "source": "human"
+  },
+  "Erinyes": {
+    "translation": "Érinye",
+    "source": "human"
+  },
+  "Ettercap": {
+    "translation": "Ettercap",
+    "source": "human"
+  },
+  "Ettin": {
+    "translation": "Ettin",
+    "source": "human"
+  },
+  "Faerie Dragon": {
+    "translation": "Dragon féerique",
+    "source": "human"
+  },
+  "Fire Elemental": {
+    "translation": "Élémentaire du feu",
+    "source": "human"
+  },
+  "Fire Giant": {
+    "translation": "Géant du feu",
+    "source": "human"
+  },
+  "Fire Snake": {
+    "translation": "Serpent de feu",
+    "source": "human"
+  },
+  "Flameskull": {
+    "translation": "Crânefeu",
+    "source": "human"
+  },
+  "Flesh Golem": {
+    "translation": "Golem de chair",
+    "source": "human"
+  },
+  "Flumph": {
+    "translation": "Flumph",
+    "source": "human"
+  },
+  "Flying Snake": {
+    "translation": "Serpent volant",
+    "source": "human"
+  },
+  "Flying Sword": {
+    "translation": "Épée volante",
+    "source": "human"
+  },
+  "Fomorian": {
+    "translation": "Fomorien",
+    "source": "human"
+  },
+  "Frog": {
+    "translation": "Grenouille",
+    "source": "human"
+  },
+  "Frost Giant": {
+    "translation": "Géant du givre",
+    "source": "human"
+  },
+  "Galeb Duhr": {
+    "translation": "Galeb duhr",
+    "source": "human"
+  },
+  "Gargoyle": {
+    "translation": "Gargouille",
+    "source": "human"
+  },
+  "Gas Spore": {
+    "translation": "Spore gazeuse",
+    "source": "human"
+  },
+  "Gelatinous Cube": {
+    "translation": "Cube gélatineux",
+    "source": "human"
+  },
+  "Ghast": {
+    "translation": "Blême",
+    "source": "human"
+  },
+  "Ghost": {
+    "translation": "Fantôme",
+    "source": "human"
+  },
+  "Ghoul": {
+    "translation": "Goule",
+    "source": "human"
+  },
+  "Giant Ape": {
+    "translation": "Singe géant",
+    "source": "human"
+  },
+  "Giant Badger": {
+    "translation": "Blaireau géant",
+    "source": "human"
+  },
+  "Giant Bat": {
+    "translation": "Chauve-souris géante",
+    "source": "human"
+  },
+  "Giant Boar": {
+    "translation": "Sanglier géant",
+    "source": "human"
+  },
+  "Giant Centipede": {
+    "translation": "Mille-pattes géant",
+    "source": "human"
+  },
+  "Giant Constrictor Snake": {
+    "translation": "Serpent constricteur géant",
+    "source": "human"
+  },
+  "Giant Crab": {
+    "translation": "Crabe géant",
+    "source": "human"
+  },
+  "Giant Crocodile": {
+    "translation": "Crocodile géant",
+    "source": "human"
+  },
+  "Giant Eagle": {
+    "translation": "Aigle géant",
+    "source": "human"
+  },
+  "Giant Elk": {
+    "translation": "Élan géant",
+    "source": "human"
+  },
+  "Giant Fire Beetle": {
+    "translation": "Scarabée de feu géant",
+    "source": "human"
+  },
+  "Giant Frog": {
+    "translation": "Grenouille géante",
+    "source": "human"
+  },
+  "Giant Goat": {
+    "translation": "Chèvre géante",
+    "source": "human"
+  },
+  "Giant Hyena": {
+    "translation": "Hyène géante",
+    "source": "human"
+  },
+  "Giant Lizard": {
+    "translation": "Lézard géant",
+    "source": "human"
+  },
+  "Giant Octopus": {
+    "translation": "Pieuvre géante",
+    "source": "human"
+  },
+  "Giant Owl": {
+    "translation": "Chouette géante",
+    "source": "human"
+  },
+  "Giant Poisonous Snake": {
+    "translation": "Serpent venimeux géant",
+    "source": "human"
+  },
+  "Giant Rat": {
+    "translation": "Rat géant",
+    "source": "human"
+  },
+  "Giant Scorpion": {
+    "translation": "Scorpion géant",
+    "source": "human"
+  },
+  "Giant Sea Horse": {
+    "translation": "Hippocampe géant",
+    "source": "human"
+  },
+  "Giant Shark": {
+    "translation": "Requin géant",
+    "source": "human"
+  },
+  "Giant Spider": {
+    "translation": "Araignée géante",
+    "source": "human"
+  },
+  "Giant Toad": {
+    "translation": "Crapaud géant",
+    "source": "human"
+  },
+  "Giant Vulture": {
+    "translation": "Vautour géant",
+    "source": "human"
+  },
+  "Giant Wasp": {
+    "translation": "Guêpe géante",
+    "source": "human"
+  },
+  "Giant Weasel": {
+    "translation": "Belette géante",
+    "source": "human"
+  },
+  "Giant Wolf Spider": {
+    "translation": "Araignée-loup géante",
+    "source": "human"
+  },
+  "Gibbering Mouther": {
+    "translation": "Babélien",
+    "source": "human"
+  },
+  "Githyanki Knight": {
+    "translation": "Chevalier Githyanki",
+    "source": "human"
+  },
+  "Githyanki Warrior": {
+    "translation": "Guerrier Githyanki",
+    "source": "human"
+  },
+  "Githzerai Monk": {
+    "translation": "Moine Githzerai",
+    "source": "human"
+  },
+  "Githzerai Zerth": {
+    "translation": "Zerth Githzerai",
+    "source": "human"
+  },
+  "Glabrezu": {
+    "translation": "Glabrezu",
+    "source": "human"
+  },
+  "Gladiator": {
+    "translation": "Gladiateur",
+    "source": "human"
+  },
+  "Gnoll": {
+    "translation": "Gnoll",
+    "source": "human"
+  },
+  "Gnoll Fang of Yeenoghu": {
+    "translation": "Croc de Yeenoghu Gnoll",
+    "source": "human"
+  },
+  "Gnoll Pack Lord": {
+    "translation": "Seigneur de meute Gnoll",
+    "source": "human"
+  },
+  "Goat": {
+    "translation": "Chèvre",
+    "source": "human"
+  },
+  "Goblin": {
+    "translation": "Gobelin",
+    "source": "human"
+  },
+  "Goblin Boss": {
+    "translation": "Chef Gobelin",
+    "source": "human"
+  },
+  "Gold Dragon Wyrmling": {
+    "translation": "Dragonnet d'or",
+    "source": "human"
+  },
+  "Gorgon": {
+    "translation": "Gorgone",
+    "source": "human"
+  },
+  "Goristro": {
+    "translation": "Goristro",
+    "source": "human"
+  },
+  "Gray Ooze": {
+    "translation": "Vase grise",
+    "source": "human"
+  },
+  "Gray Slaad": {
+    "translation": "Slaad gris",
+    "source": "human"
+  },
+  "Green Dragon Wyrmling": {
+    "translation": "Dragonnet vert",
+    "source": "human"
+  },
+  "Green Hag": {
+    "translation": "Guenaude verte",
+    "source": "human"
+  },
+  "Green Slaad": {
+    "translation": "Slaad vert",
+    "source": "human"
+  },
+  "Grell": {
+    "translation": "Grell",
+    "source": "human"
+  },
+  "Grick": {
+    "translation": "Grick",
+    "source": "human"
+  },
+  "Grick Alpha": {
+    "translation": "Grick dominant",
+    "source": "human"
+  },
+  "Griffon": {
+    "translation": "Griffon",
+    "source": "human"
+  },
+  "Grimlock": {
+    "translation": "Torve",
+    "source": "human"
+  },
+  "Guard": {
+    "translation": "Garde",
+    "source": "human"
+  },
+  "Guardian Naga": {
+    "translation": "Naga gardien",
+    "source": "human"
+  },
+  "Gynosphinx": {
+    "translation": "Gynosphinx",
+    "source": "human"
+  },
+  "Half-Ogre": {
+    "translation": "Demi-ogre",
+    "source": "human"
+  },
+  "Half-Red Dragon Veteran": {
+    "translation": "Vétéran Demi-dragon rouge",
+    "source": "human"
+  },
+  "Harpy": {
+    "translation": "Harpie",
+    "source": "human"
+  },
+  "Hawk": {
+    "translation": "Faucon",
+    "source": "human"
+  },
+  "Hell Hound": {
+    "translation": "Chien de chasse infernal",
+    "source": "human"
+  },
+  "Helmed Horror": {
+    "translation": "Horreur casquée",
+    "source": "human"
+  },
+  "Hezrou": {
+    "translation": "Hezrou",
+    "source": "human"
+  },
+  "Hill Giant": {
+    "translation": "Géant des collines",
+    "source": "human"
+  },
+  "Hippogriff": {
+    "translation": "Hippogriffe",
+    "source": "human"
+  },
+  "Hobgoblin": {
+    "translation": "Hobgobelin",
+    "source": "human"
+  },
+  "Hobgoblin Captain": {
+    "translation": "Capitaine Hobgobelin",
+    "source": "human"
+  },
+  "Hobgoblin Warlord": {
+    "translation": "Seigneur de guerre Hobgobelin",
+    "source": "human"
+  },
+  "Homunculus": {
+    "translation": "Homoncule",
+    "source": "human"
+  },
+  "Hook Horror": {
+    "translation": "Horreur crochue",
+    "source": "human"
+  },
+  "Horned Devil": {
+    "translation": "Diable cornu",
+    "source": "human"
+  },
+  "Hunter Shark": {
+    "translation": "Requin-chasseur",
+    "source": "human"
+  },
+  "Hydra": {
+    "translation": "Hydre",
+    "source": "human"
+  },
+  "Hyena": {
+    "translation": "Hyène",
+    "source": "human"
+  },
+  "Ice Devil": {
+    "translation": "Diable gelé",
+    "source": "human"
+  },
+  "Ice Mephit": {
+    "translation": "Méphite gelé",
+    "source": "human"
+  },
+  "Imp": {
+    "translation": "Diablotin",
+    "source": "human"
+  },
+  "Intellect Devourer": {
+    "translation": "Dévoreur d'intellect",
+    "source": "human"
+  },
+  "Invisible Stalker": {
+    "translation": "Traqueur invisible",
+    "source": "human"
+  },
+  "Iron Golem": {
+    "translation": "Golem de fer",
+    "source": "human"
+  },
+  "Jackal": {
+    "translation": "Jackal",
+    "source": "human"
+  },
+  "Jackalwere": {
+    "translation": "Garou-chacal",
+    "source": "human"
+  },
+  "Kenku": {
+    "translation": "Kenku",
+    "source": "human"
+  },
+  "Killer Whale": {
+    "translation": "Épaulard",
+    "source": "human"
+  },
+  "Knight": {
+    "translation": "Chevalier",
+    "source": "human"
+  },
+  "Kobold": {
+    "translation": "Kobold",
+    "source": "human"
+  },
+  "Kraken": {
+    "translation": "Kraken",
+    "source": "human"
+  },
+  "Kuo-toa": {
+    "translation": "Kuo-toa",
+    "source": "human"
+  },
+  "Kuo-toa Archpriest": {
+    "translation": "Archiprêtre Kuo-toa",
+    "source": "human"
+  },
+  "Kuo-toa Whip": {
+    "translation": "Fouet Kuo-toa",
+    "source": "human"
+  },
+  "Lamia": {
+    "translation": "Lamie",
+    "source": "human"
+  },
+  "Lemure": {
+    "translation": "Lémure",
+    "source": "human"
+  },
+  "Lich": {
+    "translation": "Liche",
+    "source": "human"
+  },
+  "Lion": {
+    "translation": "Lion",
+    "source": "human"
+  },
+  "Lizard": {
+    "translation": "Lézard",
+    "source": "human"
+  },
+  "Lizard King": {
+    "translation": "Roi lézard",
+    "source": "human"
+  },
+  "Lizard Queen": {
+    "translation": "Reine lézard",
+    "source": "human"
+  },
+  "Lizardfolk": {
+    "translation": "Homme-lézard",
+    "source": "human"
+  },
+  "Lizardfolk Shaman": {
+    "translation": "Chaman Homme-lézard",
+    "source": "human"
+  },
+  "Mage": {
+    "translation": "Mage",
+    "source": "human"
+  },
+  "Magma Mephit": {
+    "translation": "Méphite magmatique",
+    "source": "human"
+  },
+  "Magmin": {
+    "translation": "Magmatique",
+    "source": "human"
+  },
+  "Mammoth": {
+    "translation": "Mammouth",
+    "source": "human"
+  },
+  "Manes": {
+    "translation": "Mâne",
+    "source": "human"
+  },
+  "Manticore": {
+    "translation": "Manticore",
+    "source": "human"
+  },
+  "Marid": {
+    "translation": "Maride",
+    "source": "human"
+  },
+  "Marilith": {
+    "translation": "Marilith",
+    "source": "human"
+  },
+  "Mastiff": {
+    "translation": "Molosse",
+    "source": "human"
+  },
+  "Medusa": {
+    "translation": "Méduse",
+    "source": "human"
+  },
+  "Merfolk": {
+    "translation": "Homme-poisson",
+    "source": "human"
+  },
+  "Merrow": {
+    "translation": "Merrow",
+    "source": "human"
+  },
+  "Mezzoloth": {
+    "translation": "Mezzoloth",
+    "source": "human"
+  },
+  "Mimic": {
+    "translation": "Mimique",
+    "source": "human"
+  },
+  "Mind Flayer": {
+    "translation": "Flagelleur mental",
+    "source": "human"
+  },
+  "Minotaur": {
+    "translation": "Minotaure",
+    "source": "human"
+  },
+  "Minotaur Skeleton": {
+    "translation": "Squelette de minotaure",
+    "source": "human"
+  },
+  "Monodrone": {
+    "translation": "Monodrone",
+    "source": "human"
+  },
+  "Mud Mephit": {
+    "translation": "Méphite boueux",
+    "source": "human"
+  },
+  "Mule": {
+    "translation": "Mule",
+    "source": "human"
+  },
+  "Mummy": {
+    "translation": "Momie",
+    "source": "human"
+  },
+  "Mummy Lord": {
+    "translation": "Seigneur momie",
+    "source": "human"
+  },
+  "Myconid Adult": {
+    "translation": "Myconide adulte",
+    "source": "human"
+  },
+  "Myconid Sovereign": {
+    "translation": "Myconide souverain",
+    "source": "human"
+  },
+  "Myconid Sprout": {
+    "translation": "Pousse Myconide",
+    "source": "human"
+  },
+  "Nalfeshnee": {
+    "translation": "Nalfeshnie",
+    "source": "human"
+  },
+  "Needle Blight": {
+    "translation": "Résinieux",
+    "source": "human"
+  },
+  "Night Hag": {
+    "translation": "Guenaude nocturne",
+    "source": "human"
+  },
+  "Nightmare": {
+    "translation": "Destrier noir",
+    "source": "human"
+  },
+  "Noble": {
+    "translation": "Noble",
+    "source": "human"
+  },
+  "Nothic": {
+    "translation": "Nothic",
+    "source": "human"
+  },
+  "Nycaloth": {
+    "translation": "Nycaloth",
+    "source": "human"
+  },
+  "Ochre Jelly": {
+    "translation": "Gelée ocre",
+    "source": "human"
+  },
+  "Octopus": {
+    "translation": "Pieuvre",
+    "source": "human"
+  },
+  "Ogre": {
+    "translation": "Ogre",
+    "source": "human"
+  },
+  "Ogre Zombie": {
+    "translation": "Zombie ogre",
+    "source": "human"
+  },
+  "Oni": {
+    "translation": "Oni",
+    "source": "human"
+  },
+  "Orc": {
+    "translation": "Orc",
+    "source": "human"
+  },
+  "Orc Eye of Gruumsh": {
+    "translation": "Oeil de Gruumsh Orc",
+    "source": "human"
+  },
+  "Orc War Chief": {
+    "translation": "Chef de guerre Orc",
+    "source": "human"
+  },
+  "Orog": {
+    "translation": "Orog",
+    "source": "human"
+  },
+  "Otyugh": {
+    "translation": "Otyugh",
+    "source": "human"
+  },
+  "Owl": {
+    "translation": "Chouette",
+    "source": "human"
+  },
+  "Owlbear": {
+    "translation": "Ours-hibou",
+    "source": "human"
+  },
+  "Panther": {
+    "translation": "Panthère",
+    "source": "human"
+  },
+  "Pegasus": {
+    "translation": "Pégase",
+    "source": "human"
+  },
+  "Pentadrone": {
+    "translation": "Pentadrone",
+    "source": "human"
+  },
+  "Peryton": {
+    "translation": "Péryton",
+    "source": "human"
+  },
+  "Phase Spider": {
+    "translation": "Araignée de phase",
+    "source": "human"
+  },
+  "Piercer": {
+    "translation": "Perceur",
+    "source": "human"
+  },
+  "Pit Fiend": {
+    "translation": "Diantrefosse",
+    "source": "human"
+  },
+  "Pixie": {
+    "translation": "Pixie",
+    "source": "human"
+  },
+  "Planetar": {
+    "translation": "Planétar",
+    "source": "human"
+  },
+  "Plesiosaurus": {
+    "translation": "Plésiosaure",
+    "source": "human"
+  },
+  "Poisonous Snake": {
+    "translation": "Serpent venimeux",
+    "source": "human"
+  },
+  "Polar Bear": {
+    "translation": "Ours polaire",
+    "source": "human"
+  },
+  "Pony": {
+    "translation": "Poney",
+    "source": "human"
+  },
+  "Priest": {
+    "translation": "Prêtre",
+    "source": "human"
+  },
+  "Pseudodragon": {
+    "translation": "Pseudodragon",
+    "source": "human"
+  },
+  "Pteranodon": {
+    "translation": "Ptéranodon",
+    "source": "human"
+  },
+  "Purple Worm": {
+    "translation": "Ver pourpre",
+    "source": "human"
+  },
+  "Quadrone": {
+    "translation": "Quadrone",
+    "source": "human"
+  },
+  "Quaggoth": {
+    "translation": "Quaggoth",
+    "source": "human"
+  },
+  "Quaggoth Spore Servant": {
+    "translation": "Serviteur des spores Quaggoth",
+    "source": "human"
+  },
+  "Quasit": {
+    "translation": "Quasit",
+    "source": "human"
+  },
+  "Quipper": {
+    "translation": "Piranha",
+    "source": "human"
+  },
+  "Rakshasa": {
+    "translation": "Rakshasa",
+    "source": "human"
+  },
+  "Rat": {
+    "translation": "Rat",
+    "source": "human"
+  },
+  "Raven": {
+    "translation": "Corbeau",
+    "source": "human"
+  },
+  "Red Dragon Wyrmling": {
+    "translation": "Dragonnet rouge",
+    "source": "human"
+  },
+  "Red Slaad": {
+    "translation": "Slaad rouge",
+    "source": "human"
+  },
+  "Reef Shark": {
+    "translation": "Requin de récif",
+    "source": "human"
+  },
+  "Remorhaz": {
+    "translation": "Remorhaz",
+    "source": "human"
+  },
+  "Revenant": {
+    "translation": "Revenant",
+    "source": "human"
+  },
+  "Rhinoceros": {
+    "translation": "Rhinocéros",
+    "source": "human"
+  },
+  "Riding Horse": {
+    "translation": "Cheval de selle",
+    "source": "human"
+  },
+  "Roc": {
+    "translation": "Roc",
+    "source": "human"
+  },
+  "Roper": {
+    "translation": "Enlaceur",
+    "source": "human"
+  },
+  "Rug of Smothering": {
+    "translation": "Tapis étouffant",
+    "source": "human"
+  },
+  "Rust Monster": {
+    "translation": "Oxydeur",
+    "source": "human"
+  },
+  "Saber-Toothed Tiger": {
+    "translation": "Tigre à dents de sabre",
+    "source": "human"
+  },
+  "Sahuagin": {
+    "translation": "Sahuagin",
+    "source": "human"
+  },
+  "Sahuagin Baron": {
+    "translation": "Baron Sahuagin",
+    "source": "human"
+  },
+  "Sahuagin Priestess": {
+    "translation": "prêtresse Sahuagin",
+    "source": "human"
+  },
+  "Salamander": {
+    "translation": "Salamandre",
+    "source": "human"
+  },
+  "Satyr": {
+    "translation": "Satyre",
+    "source": "human"
+  },
+  "Scarecrow": {
+    "translation": "Épouvantail",
+    "source": "human"
+  },
+  "Scorpion": {
+    "translation": "Scorpion",
+    "source": "human"
+  },
+  "Scout": {
+    "translation": "Éclaireur",
+    "source": "human"
+  },
+  "Sea Hag": {
+    "translation": "Guenaude marine",
+    "source": "human"
+  },
+  "Sea Horse": {
+    "translation": "Hippocampe",
+    "source": "human"
+  },
+  "Shadow": {
+    "translation": "Ombre",
+    "source": "human"
+  },
+  "Shadow Demon": {
+    "translation": "Démon des ombres",
+    "source": "human"
+  },
+  "Shambling Mound": {
+    "translation": "Tertre errant",
+    "source": "human"
+  },
+  "Shield Guardian": {
+    "translation": "Gardien animé",
+    "source": "human"
+  },
+  "Shrieker": {
+    "translation": "Criard",
+    "source": "human"
+  },
+  "Silver Dragon Wyrmling": {
+    "translation": "Dragonnet d'argent",
+    "source": "human"
+  },
+  "Skeleton": {
+    "translation": "Squelette",
+    "source": "human"
+  },
+  "Slaad Tadpole": {
+    "translation": "Têtard Slaad",
+    "source": "human"
+  },
+  "Smoke Mephit": {
+    "translation": "Méphite fumant",
+    "source": "human"
+  },
+  "Solar": {
+    "translation": "Solar",
+    "source": "human"
+  },
+  "Spectator": {
+    "translation": "Spectateur",
+    "source": "human"
+  },
+  "Specter": {
+    "translation": "Spectre",
+    "source": "human"
+  },
+  "Spider": {
+    "translation": "Araignée",
+    "source": "human"
+  },
+  "Spined Devil": {
+    "translation": "Diable épineux",
+    "source": "human"
+  },
+  "Spirit Naga": {
+    "translation": "Naga corrupteur",
+    "source": "human"
+  },
+  "Sprite": {
+    "translation": "Esprit follet",
+    "source": "human"
+  },
+  "Spy": {
+    "translation": "Espion",
+    "source": "human"
+  },
+  "Steam Mephit": {
+    "translation": "Méphite vaporeux",
+    "source": "human"
+  },
+  "Stirge": {
+    "translation": "Strige",
+    "source": "human"
+  },
+  "Stone Giant": {
+    "translation": "Géant des pierres",
+    "source": "human"
+  },
+  "Stone Golem": {
+    "translation": "Golem de pierre",
+    "source": "human"
+  },
+  "Storm Giant": {
+    "translation": "Géant des tempêtes",
+    "source": "human"
+  },
+  "Succubus": {
+    "translation": "Succube",
+    "source": "human"
+  },
+  "Swarm of Bats": {
+    "translation": "Nuée de chauves-souris",
+    "source": "human"
+  },
+  "Swarm of Insects": {
+    "translation": "Nuée d'insectes",
+    "source": "human"
+  },
+  "Swarm of Poisonous Snakes": {
+    "translation": "Nuée de serpents venimeux",
+    "source": "human"
+  },
+  "Swarm of Quippers": {
+    "translation": "Nuée de piranhas",
+    "source": "human"
+  },
+  "Swarm of Rats": {
+    "translation": "Nuée de rats",
+    "source": "human"
+  },
+  "Swarm of Ravens": {
+    "translation": "Nuée de corbeaux",
+    "source": "human"
+  },
+  "Tarrasque": {
+    "translation": "Tarasque",
+    "source": "human"
+  },
+  "Thri-kreen": {
+    "translation": "Thri-kreen",
+    "source": "human"
+  },
+  "Thug": {
+    "translation": "Malfrat",
+    "source": "human"
+  },
+  "Tiger": {
+    "translation": "Tigre",
+    "source": "human"
+  },
+  "Treant": {
+    "translation": "Sylvanien",
+    "source": "human"
+  },
+  "Tribal Warrior": {
+    "translation": "Guerrier tribal",
+    "source": "human"
+  },
+  "Triceratops": {
+    "translation": "Tricératops",
+    "source": "human"
+  },
+  "Tridrone": {
+    "translation": "Tridrone",
+    "source": "human"
+  },
+  "Troglodyte": {
+    "translation": "Troglodyte",
+    "source": "human"
+  },
+  "Troll": {
+    "translation": "Troll",
+    "source": "human"
+  },
+  "Twig Blight": {
+    "translation": "Nielleux",
+    "source": "human"
+  },
+  "Tyrannosaurus Rex": {
+    "translation": "Tyrannosaure",
+    "source": "human"
+  },
+  "Ultroloth": {
+    "translation": "Ultroloth",
+    "source": "human"
+  },
+  "Umber Hulk": {
+    "translation": "Mastodonte des ombres",
+    "source": "human"
+  },
+  "Unicorn": {
+    "translation": "Licorne",
+    "source": "human"
+  },
+  "Vampire": {
+    "translation": "Vampire",
+    "source": "human"
+  },
+  "Vampire Spawn": {
+    "translation": "Vampirien",
+    "source": "human"
+  },
+  "Veteran": {
+    "translation": "Vétéran",
+    "source": "human"
+  },
+  "Vine Blight": {
+    "translation": "Lierreux",
+    "source": "human"
+  },
+  "Violet Fungus": {
+    "translation": "Moisissure violette",
+    "source": "human"
+  },
+  "Vrock": {
+    "translation": "Vrock",
+    "source": "human"
+  },
+  "Vulture": {
+    "translation": "Vautour",
+    "source": "human"
+  },
+  "Warhorse": {
+    "translation": "Cheval de guerre",
+    "source": "human"
+  },
+  "Warhorse Skeleton": {
+    "translation": "Squelette de cheval de guerre",
+    "source": "human"
+  },
+  "Water Elemental": {
+    "translation": "Élémentaire de l'eau",
+    "source": "human"
+  },
+  "Water Weird": {
+    "translation": "Sentinelle d'eau",
+    "source": "human"
+  },
+  "Weasel": {
+    "translation": "Belette",
+    "source": "human"
+  },
+  "Werebear": {
+    "translation": "Ours-garou",
+    "source": "human"
+  },
+  "Wereboar": {
+    "translation": "Sanglier-garou",
+    "source": "human"
+  },
+  "Wererat": {
+    "translation": "Rat-garou",
+    "source": "human"
+  },
+  "Weretiger": {
+    "translation": "Tigre-garou",
+    "source": "human"
+  },
+  "Werewolf": {
+    "translation": "Loup-garou",
+    "source": "human"
+  },
+  "White Dragon Wyrmling": {
+    "translation": "Dragonnet blanc",
+    "source": "human"
+  },
+  "Wight": {
+    "translation": "Nécrophage",
+    "source": "human"
+  },
+  "Will-o'-Wisp": {
+    "translation": "Feu follet",
+    "source": "human"
+  },
+  "Winged Kobold": {
+    "translation": "Kobold ailé",
+    "source": "human"
+  },
+  "Winter Wolf": {
+    "translation": "Loup arctique",
+    "source": "human"
+  },
+  "Wolf": {
+    "translation": "Loup",
+    "source": "human"
+  },
+  "Worg": {
+    "translation": "Worg",
+    "source": "human"
+  },
+  "Wraith": {
+    "translation": "Âme en peine",
+    "source": "human"
+  },
+  "Wyvern": {
+    "translation": "Wiverne",
+    "source": "human"
+  },
+  "Xorn": {
+    "translation": "Xorn",
+    "source": "human"
+  },
+  "Yeti": {
+    "translation": "Yéti",
+    "source": "human"
+  },
+  "Yochlol": {
+    "translation": "Yochlol",
+    "source": "human"
+  },
+  "Young Black Dragon": {
+    "translation": "Jeune dragon noir",
+    "source": "human"
+  },
+  "Young Blue Dragon": {
+    "translation": "Jeune dragon bleu",
+    "source": "human"
+  },
+  "Young Brass Dragon": {
+    "translation": "Jeune dragon d'airain",
+    "source": "human"
+  },
+  "Young Bronze Dragon": {
+    "translation": "Jeune dragon de bronze",
+    "source": "human"
+  },
+  "Young Copper Dragon": {
+    "translation": "Jeune dragon de cuivre",
+    "source": "human"
+  },
+  "Young Gold Dragon": {
+    "translation": "Jeune dragon d'or",
+    "source": "human"
+  },
+  "Young Green Dragon": {
+    "translation": "Jeune dragon vert",
+    "source": "human"
+  },
+  "Young Red Dragon": {
+    "translation": "Jeune dragon rouge",
+    "source": "human"
+  },
+  "Young Red Shadow Dragon": {
+    "translation": "Jeune dragon d'ombre rouge",
+    "source": "human"
+  },
+  "Young Remorhaz": {
+    "translation": "Jeune Remorhaz",
+    "source": "human"
+  },
+  "Young Silver Dragon": {
+    "translation": "Jeune dragon d'argent",
+    "source": "human"
+  },
+  "Young White Dragon": {
+    "translation": "Jeune dragon blanc",
+    "source": "human"
+  },
+  "Yuan-ti Abomination": {
+    "translation": "Abomination Yuan-ti",
+    "source": "human"
+  },
+  "Yuan-ti Malison": {
+    "translation": "Malison Yuan-ti",
+    "source": "human"
+  },
+  "Yuan-ti Pureblood": {
+    "translation": "Sang-Pur Yuan-ti",
+    "source": "human"
+  },
+  "Zombie": {
+    "translation": "Zombie",
+    "source": "human"
+  }
+}

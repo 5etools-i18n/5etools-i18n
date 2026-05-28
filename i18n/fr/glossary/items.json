@@ -1,0 +1,1486 @@
+{
+  "+1 Ammunition": {
+    "translation": "Munition +1",
+    "source": "human"
+  },
+  "+1 Armor": {
+    "translation": "Armure +1",
+    "source": "human"
+  },
+  "+1 Shield (*)": {
+    "translation": "Bouclier +1",
+    "source": "human"
+  },
+  "+1 Wand of the War Mage": {
+    "translation": "Baguette du mage de guerre +1",
+    "source": "human"
+  },
+  "+1 Weapon": {
+    "translation": "Arme +1",
+    "source": "human"
+  },
+  "+2 Ammunition": {
+    "translation": "Munition +2",
+    "source": "human"
+  },
+  "+2 Armor": {
+    "translation": "Armure +2",
+    "source": "human"
+  },
+  "+2 Shield (*)": {
+    "translation": "Bouclier +2",
+    "source": "human"
+  },
+  "+2 Wand of the War Mage": {
+    "translation": "Baguette du mage de guerre +2",
+    "source": "human"
+  },
+  "+2 Weapon": {
+    "translation": "Arme +2",
+    "source": "human"
+  },
+  "+3 Ammunition": {
+    "translation": "Munition +3",
+    "source": "human"
+  },
+  "+3 Armor": {
+    "translation": "Armure +3",
+    "source": "human"
+  },
+  "+3 Shield (*)": {
+    "translation": "Bouclier +3",
+    "source": "human"
+  },
+  "+3 Wand of the War Mage": {
+    "translation": "Baguette du mage de guerre +3",
+    "source": "human"
+  },
+  "+3 Weapon": {
+    "translation": "Arme +3",
+    "source": "human"
+  },
+  "Adamantine Armor": {
+    "translation": "Armure d'adamantium",
+    "source": "human"
+  },
+  "Alchemy Jug": {
+    "translation": "Cruche alchimique",
+    "source": "human"
+  },
+  "Amulet of Health": {
+    "translation": "Amulette de bonne santé",
+    "source": "human"
+  },
+  "Amulet of Proof against Detection and Location": {
+    "translation": "Amulette d'anti-détection",
+    "source": "human"
+  },
+  "Amulet of the Planes": {
+    "translation": "Amulette des plans",
+    "source": "human"
+  },
+  "Animated Shield": {
+    "translation": "Bouclier animé",
+    "source": "human"
+  },
+  "Apparatus of Kwalish": {
+    "translation": "Submersible de Kwalish",
+    "source": "human"
+  },
+  "Armor of Gleaming": {
+    "translation": "Armure rutilante",
+    "source": "human"
+  },
+  "Armor of Invulnerability": {
+    "translation": "Armure d'invulnérabilité",
+    "source": "human"
+  },
+  "Armor of Resistance": {
+    "translation": "Armure de résistance",
+    "source": "human"
+  },
+  "Armor of Vulnerability": {
+    "translation": "Armure de vulnérabilité",
+    "source": "human"
+  },
+  "Arrow of Slaying (*)": {
+    "translation": "Flèche tueuse",
+    "source": "human"
+  },
+  "Arrow-Catching Shield": {
+    "translation": "Bouclier antiprojectiles",
+    "source": "human"
+  },
+  "Axe of the Dwarvish Lords": {
+    "translation": "Hache des seigneurs nains",
+    "source": "human"
+  },
+  "Bag of Beans": {
+    "translation": "Sac de haricots",
+    "source": "human"
+  },
+  "Bag of Devouring": {
+    "translation": "Sac dévoreur",
+    "source": "human"
+  },
+  "Bag of Holding": {
+    "translation": "Sac sans fond",
+    "source": "human"
+  },
+  "Bag of Tricks": {
+    "translation": "Sac à malices",
+    "source": "human"
+  },
+  "Battleaxe": {
+    "translation": "Hache d'armes",
+    "source": "human"
+  },
+  "Bead of Force": {
+    "translation": "Perle de force",
+    "source": "human"
+  },
+  "Bead of Nourishment": {
+    "translation": "Perle nutritive",
+    "source": "human"
+  },
+  "Bead of Refreshment": {
+    "translation": "Perle désaltérante",
+    "source": "human"
+  },
+  "Belt of Dwarvenkind": {
+    "translation": "Ceinturon des nains",
+    "source": "human"
+  },
+  "Belt of Giant Strength": {
+    "translation": "Ceinturon de force du géant",
+    "source": "human"
+  },
+  "Berserker Axe": {
+    "translation": "Hache du berserker",
+    "source": "human"
+  },
+  "Blackrazor": {
+    "translation": "Noir rasoir",
+    "source": "human"
+  },
+  "Blowgun": {
+    "translation": "Sarbacane",
+    "source": "human"
+  },
+  "Book of Exalted Deeds": {
+    "translation": "Les Chapitres sacrés",
+    "source": "human"
+  },
+  "Book of Vile Darkness": {
+    "translation": "Les Chapitres interdits",
+    "source": "human"
+  },
+  "Boots of Elvenkind": {
+    "translation": "Bottes elfiques",
+    "source": "human"
+  },
+  "Boots of False Tracks": {
+    "translation": "Bottes d'empreintes factices",
+    "source": "human"
+  },
+  "Boots of Levitation": {
+    "translation": "Bottes de lévitation",
+    "source": "human"
+  },
+  "Boots of Speed": {
+    "translation": "Bottes de rapidité",
+    "source": "human"
+  },
+  "Boots of Striding and Springing": {
+    "translation": "Bottes de sept lieues",
+    "source": "human"
+  },
+  "Boots of the Winterlands": {
+    "translation": "Bottes des terres gelées",
+    "source": "human"
+  },
+  "Bowl of Commanding Water Elementals": {
+    "translation": "Jatte de contrôle des élémentaires de l'eau",
+    "source": "human"
+  },
+  "Bracers of Archery": {
+    "translation": "Bracelets d'archer",
+    "source": "human"
+  },
+  "Bracers of Defense": {
+    "translation": "Bracelets de défense",
+    "source": "human"
+  },
+  "Brazier of Commanding Fire Elementals": {
+    "translation": "Brasero de contrôle des élémentaires de feu",
+    "source": "human"
+  },
+  "Brooch of Shielding": {
+    "translation": "Broche de défense",
+    "source": "human"
+  },
+  "Broom of Flying": {
+    "translation": "Balai volant",
+    "source": "human"
+  },
+  "Candle of Invocation": {
+    "translation": "Cierge d'invocation",
+    "source": "human"
+  },
+  "Candle of the Deep": {
+    "translation": "Chandelle des profondeurs",
+    "source": "human"
+  },
+  "Cap of Water Breathing": {
+    "translation": "Capuchon de respiration aquatique",
+    "source": "human"
+  },
+  "Cape of the Mountebank": {
+    "translation": "Cape de prestidigitateur",
+    "source": "human"
+  },
+  "Carpet of Flying": {
+    "translation": "Tapis volant",
+    "source": "human"
+  },
+  "Cast-Off Armor": {
+    "translation": "Armure rapide",
+    "source": "human"
+  },
+  "Censer of Controlling Air Elementals": {
+    "translation": "Encensoir de contrôle des élémentaires de l'air",
+    "source": "human"
+  },
+  "Charlatan's Die": {
+    "translation": "Dé de charlatan",
+    "source": "human"
+  },
+  "Chime of Opening": {
+    "translation": "Carillon d'ouverture",
+    "source": "human"
+  },
+  "Circlet of Blasting": {
+    "translation": "Diadème de destruction",
+    "source": "human"
+  },
+  "Cloak of Arachnida": {
+    "translation": "Cape de l'arachnide",
+    "source": "human"
+  },
+  "Cloak of Billowing": {
+    "translation": "Cape virevoltante",
+    "source": "human"
+  },
+  "Cloak of Displacement": {
+    "translation": "Cape de déplacement",
+    "source": "human"
+  },
+  "Cloak of Elvenkind": {
+    "translation": "Cape elfique",
+    "source": "human"
+  },
+  "Cloak of Invisibility": {
+    "translation": "Cape d'invisibilité",
+    "source": "human"
+  },
+  "Cloak of Many Fashions": {
+    "translation": "Cape à la mode",
+    "source": "human"
+  },
+  "Cloak of Protection": {
+    "translation": "Cape de protection",
+    "source": "human"
+  },
+  "Cloak of the Bat": {
+    "translation": "Cape de la chauve-souris",
+    "source": "human"
+  },
+  "Cloak of the Manta Ray": {
+    "translation": "Cape de la raie manta",
+    "source": "human"
+  },
+  "Clockwork Amulet": {
+    "translation": "Amulette mécanique",
+    "source": "human"
+  },
+  "Clothes of Mending": {
+    "translation": "Habits autoréparateurs",
+    "source": "human"
+  },
+  "Club": {
+    "translation": "Gourdin",
+    "source": "human"
+  },
+  "Crystal Ball": {
+    "translation": "Boule de cristal",
+    "source": "human"
+  },
+  "Cube of Force": {
+    "translation": "Cube de force",
+    "source": "human"
+  },
+  "Cubic Gate": {
+    "translation": "Cube des plans",
+    "source": "human"
+  },
+  "Daern's Instant Fortress": {
+    "translation": "Forteresse instantanée de Daern",
+    "source": "human"
+  },
+  "Dagger": {
+    "translation": "Dague",
+    "source": "human"
+  },
+  "Dagger of Venom": {
+    "translation": "Dague venimeuse",
+    "source": "human"
+  },
+  "Dancing Sword": {
+    "translation": "Épée dansante",
+    "source": "human"
+  },
+  "Dark Shard Amulet": {
+    "translation": "Amulette de sombre éclat",
+    "source": "human"
+  },
+  "Dart": {
+    "translation": "Fléchette",
+    "source": "human"
+  },
+  "Decanter of Endless Water": {
+    "translation": "Carafe intarissable",
+    "source": "human"
+  },
+  "Deck of Illusions": {
+    "translation": "Cartes d'illusion",
+    "source": "human"
+  },
+  "Deck of Many Things": {
+    "translation": "Cartes merveilleuses",
+    "source": "human"
+  },
+  "Defender": {
+    "translation": "Gardienne",
+    "source": "human"
+  },
+  "Demon Armor": {
+    "translation": "Armure démoniaque",
+    "source": "human"
+  },
+  "Dimensional Shackles": {
+    "translation": "Menottes dimensionnelles",
+    "source": "human"
+  },
+  "Dragon Scale Mail": {
+    "translation": "Armure d'écailles de dragon",
+    "source": "human"
+  },
+  "Dragon Slayer": {
+    "translation": "Tueuse de dragons",
+    "source": "human"
+  },
+  "Dread Helm": {
+    "translation": "Heaume effrayant",
+    "source": "human"
+  },
+  "Driftglobe": {
+    "translation": "Globe flottant",
+    "source": "human"
+  },
+  "Dust of Disappearance": {
+    "translation": "Poussière de disparition",
+    "source": "human"
+  },
+  "Dust of Dryness": {
+    "translation": "Poussière dessicative",
+    "source": "human"
+  },
+  "Dust of Sneezing and Choking": {
+    "translation": "Poussière à éternuer",
+    "source": "human"
+  },
+  "Dwarven Plate": {
+    "translation": "Harnois nain",
+    "source": "human"
+  },
+  "Dwarven Thrower": {
+    "translation": "Marteau de lancer nain",
+    "source": "human"
+  },
+  "Ear Horn of Hearing": {
+    "translation": "Cornet acoustique",
+    "source": "human"
+  },
+  "Efreeti Bottle": {
+    "translation": "Bouteille du mauvais génie",
+    "source": "human"
+  },
+  "Efreeti Chain": {
+    "translation": "Cotte de mailles éfrit",
+    "source": "human"
+  },
+  "Elemental Gem": {
+    "translation": "Gemme élémentaire",
+    "source": "human"
+  },
+  "Elixir of Health": {
+    "translation": "Élixir de santé",
+    "source": "human"
+  },
+  "Elven Chain": {
+    "translation": "Chemise de mailles elfique",
+    "source": "human"
+  },
+  "Enduring Spellbook": {
+    "translation": "Grimoire résistant",
+    "source": "human"
+  },
+  "Ersatz Eye": {
+    "translation": "Oeil artificiel",
+    "source": "human"
+  },
+  "Eversmoking Bottle": {
+    "translation": "Urne fumigène",
+    "source": "human"
+  },
+  "Eye and Hand of Vecna": {
+    "translation": "Oeil et Main de Vecna",
+    "source": "human"
+  },
+  "Eyes of Charming": {
+    "translation": "Regard charmeur",
+    "source": "human"
+  },
+  "Eyes of Minute Seeing": {
+    "translation": "Lentilles de netteté",
+    "source": "human"
+  },
+  "Eyes of the Eagle": {
+    "translation": "Yeux de lynx",
+    "source": "human"
+  },
+  "Figurine of Wondrous Power": {
+    "translation": "Figurine merveilleuse",
+    "source": "human"
+  },
+  "Flail": {
+    "translation": "Fléau d'armes",
+    "source": "human"
+  },
+  "Flame Tongue": {
+    "translation": "Épée ardente",
+    "source": "human"
+  },
+  "Folding Boat": {
+    "translation": "Bateau pliable",
+    "source": "human"
+  },
+  "Frost Brand": {
+    "translation": "Fer gelé",
+    "source": "human"
+  },
+  "Gauntlets of Ogre Power": {
+    "translation": "Gantelets de puissance d'ogre",
+    "source": "human"
+  },
+  "Gem of Brightness": {
+    "translation": "Gemme d'illumination",
+    "source": "human"
+  },
+  "Gem of Seeing": {
+    "translation": "Gemme de vision",
+    "source": "human"
+  },
+  "Giant Slayer": {
+    "translation": "Tueuse de géants",
+    "source": "human"
+  },
+  "Glaive": {
+    "translation": "Coutille",
+    "source": "human"
+  },
+  "Glamoured Studded Leather": {
+    "translation": "Armure de cuir clouté enchantée",
+    "source": "human"
+  },
+  "Gloves of Missile Snaring": {
+    "translation": "Gants piégeurs de projectiles",
+    "source": "human"
+  },
+  "Gloves of Swimming and Climbing": {
+    "translation": "Gants de nage et d'escalade",
+    "source": "human"
+  },
+  "Gloves of Thievery": {
+    "translation": "Gants de chapardeur",
+    "source": "human"
+  },
+  "Goggles of Night": {
+    "translation": "Lunettes du nyctalope",
+    "source": "human"
+  },
+  "Greataxe": {
+    "translation": "Hache à deux mains",
+    "source": "human"
+  },
+  "Greatclub": {
+    "translation": "Massue",
+    "source": "human"
+  },
+  "Greatsword": {
+    "translation": "Épée à deux mains",
+    "source": "human"
+  },
+  "Halberd": {
+    "translation": "Hallebarde",
+    "source": "human"
+  },
+  "Hammer of Thunderbolts": {
+    "translation": "Marteau de tonnerre",
+    "source": "human"
+  },
+  "Hand Crossbow": {
+    "translation": "Arbalète de poing",
+    "source": "human"
+  },
+  "Handaxe": {
+    "translation": "Hachette",
+    "source": "human"
+  },
+  "Hat of Disguise": {
+    "translation": "Chapeau de déguisement",
+    "source": "human"
+  },
+  "Hat of Vermin": {
+    "translation": "Chapeau de vermine",
+    "source": "human"
+  },
+  "Hat of Wizardry": {
+    "translation": "Chapeau de magicien",
+    "source": "human"
+  },
+  "Headband of Intellect": {
+    "translation": "Bandeau d'intelligence",
+    "source": "human"
+  },
+  "Heavy Crossbow": {
+    "translation": "Arbalète lourde",
+    "source": "human"
+  },
+  "Helm of Brilliance": {
+    "translation": "Heaume scintillant",
+    "source": "human"
+  },
+  "Helm of Comprehending Languages": {
+    "translation": "Heaume de compréhension des langues",
+    "source": "human"
+  },
+  "Helm of Telepathy": {
+    "translation": "Heaume de télépathie",
+    "source": "human"
+  },
+  "Helm of Teleportation": {
+    "translation": "Heaume de téléportation",
+    "source": "human"
+  },
+  "Heward's Handy Haversack": {
+    "translation": "Havresac magique d'Hévard",
+    "source": "human"
+  },
+  "Heward's Handy Spice Pouch": {
+    "translation": "Bourse à épices d'Heward",
+    "source": "human"
+  },
+  "Holy Avenger": {
+    "translation": "Vengeresse sacrée",
+    "source": "human"
+  },
+  "Horn of Blasting": {
+    "translation": "Cor de dévastation",
+    "source": "human"
+  },
+  "Horn of Silent Alarm": {
+    "translation": "Corne d'alarme silencieuse",
+    "source": "human"
+  },
+  "Horn of Valhalla": {
+    "translation": "Cor du Valhalla",
+    "source": "human"
+  },
+  "Horseshoes of a Zephyr": {
+    "translation": "Fers du zéphyr",
+    "source": "human"
+  },
+  "Horseshoes of Speed": {
+    "translation": "Fers de rapidité",
+    "source": "human"
+  },
+  "Immovable Rod": {
+    "translation": "Sceptre inamovible",
+    "source": "human"
+  },
+  "Instrument of Illusions": {
+    "translation": "Instrument à illusions",
+    "source": "human"
+  },
+  "Instrument of Scribing": {
+    "translation": "Instrument à message",
+    "source": "human"
+  },
+  "Instrument of the Bards": {
+    "translation": "Instrument de barde",
+    "source": "human"
+  },
+  "Ioun Stone": {
+    "translation": "Pierre de Ioun",
+    "source": "human"
+  },
+  "Iron Bands of Bilarro": {
+    "translation": "Liens de fer de Bilarro",
+    "source": "human"
+  },
+  "Iron Flask": {
+    "translation": "Flasque de fer",
+    "source": "human"
+  },
+  "Javelin": {
+    "translation": "Javeline",
+    "source": "human"
+  },
+  "Javelin of Lightning": {
+    "translation": "Javeline de foudre",
+    "source": "human"
+  },
+  "Keoghtom's Ointment": {
+    "translation": "Baume de Keoghtom",
+    "source": "human"
+  },
+  "Lance": {
+    "translation": "Lance d’arçon",
+    "source": "human"
+  },
+  "Lantern of Revealing": {
+    "translation": "Lanterne de révélation",
+    "source": "human"
+  },
+  "Light Crossbow": {
+    "translation": "Arbalète légère",
+    "source": "human"
+  },
+  "Light Hammer": {
+    "translation": "Marteau léger",
+    "source": "human"
+  },
+  "Lock of Trickery": {
+    "translation": "Cadenas sournois",
+    "source": "human"
+  },
+  "Longbow": {
+    "translation": "Arc long",
+    "source": "human"
+  },
+  "Longsword": {
+    "translation": "Épée longue",
+    "source": "human"
+  },
+  "Luck Blade": {
+    "translation": "Lame porte-bonheur",
+    "source": "human"
+  },
+  "Mace": {
+    "translation": "Masse d'armes",
+    "source": "human"
+  },
+  "Mace of Disruption": {
+    "translation": "Masse d'anéantissement",
+    "source": "human"
+  },
+  "Mace of Smiting": {
+    "translation": "Masse destructrice",
+    "source": "human"
+  },
+  "Mace of Terror": {
+    "translation": "Masse terrifiante",
+    "source": "human"
+  },
+  "Mantle of Spell Resistance": {
+    "translation": "Manteau de résistance aux sorts",
+    "source": "human"
+  },
+  "Manual of Bodily Health": {
+    "translation": "Manuel de vitalité",
+    "source": "human"
+  },
+  "Manual of Gainful Exercise": {
+    "translation": "Manuel d'exercices physiques",
+    "source": "human"
+  },
+  "Manual of Golems": {
+    "translation": "Manuel des golems",
+    "source": "human"
+  },
+  "Manual of Quickness of Action": {
+    "translation": "Manuel de vivacité",
+    "source": "human"
+  },
+  "Mariner's Armor": {
+    "translation": "Armure de matelot",
+    "source": "human"
+  },
+  "Maul": {
+    "translation": "Maillet",
+    "source": "human"
+  },
+  "Medallion of Thoughts": {
+    "translation": "Médaillon des pensées",
+    "source": "human"
+  },
+  "Mirror of Life Trapping": {
+    "translation": "Miroir d'emprisonnement",
+    "source": "human"
+  },
+  "Mithral Armor": {
+    "translation": "Armure de mithral",
+    "source": "human"
+  },
+  "Moon-Touched Sword": {
+    "translation": "Épée de lumière lunaire",
+    "source": "human"
+  },
+  "Moonblade": {
+    "translation": "Lamelune",
+    "source": "human"
+  },
+  "Morningstar": {
+    "translation": "Morgenstern",
+    "source": "human"
+  },
+  "Mystery Key": {
+    "translation": "Clé mystérieuse",
+    "source": "human"
+  },
+  "Necklace of Adaptation": {
+    "translation": "Collier d'adaptation",
+    "source": "human"
+  },
+  "Necklace of Fireballs": {
+    "translation": "Collier de boules de feu",
+    "source": "human"
+  },
+  "Necklace of Prayer Beads": {
+    "translation": "Chapelet",
+    "source": "human"
+  },
+  "Net": {
+    "translation": "Filet",
+    "source": "human"
+  },
+  "Nine Lives Stealer": {
+    "translation": "Voleuse de vie",
+    "source": "human"
+  },
+  "Nolzur's Marvelous Pigments": {
+    "translation": "Pigments merveilleux de Nolzur",
+    "source": "human"
+  },
+  "Oathbow": {
+    "translation": "Arc du serment",
+    "source": "human"
+  },
+  "Oil of Etherealness": {
+    "translation": "Huile éthérée",
+    "source": "human"
+  },
+  "Oil of Sharpness": {
+    "translation": "Huile d'affûtage",
+    "source": "human"
+  },
+  "Oil of Slipperiness": {
+    "translation": "Huile d'insaisissabilité",
+    "source": "human"
+  },
+  "Orb of Direction": {
+    "translation": "Orbe boussole",
+    "source": "human"
+  },
+  "Orb of Dragonkind": {
+    "translation": "Orbe des dragons",
+    "source": "human"
+  },
+  "Orb of Time": {
+    "translation": "Orbe horloge",
+    "source": "human"
+  },
+  "Pearl of Power": {
+    "translation": "Perle de thaumaturgie",
+    "source": "human"
+  },
+  "Perfume of Bewitching": {
+    "translation": "Parfum envoûtant",
+    "source": "human"
+  },
+  "Periapt of Health": {
+    "translation": "Amulette de santé",
+    "source": "human"
+  },
+  "Periapt of Proof against Poison": {
+    "translation": "Amulette antidote",
+    "source": "human"
+  },
+  "Periapt of Wound Closure": {
+    "translation": "Amulette de cicatrisation",
+    "source": "human"
+  },
+  "Philter of Love": {
+    "translation": "Philtre d'amour",
+    "source": "human"
+  },
+  "Pike": {
+    "translation": "Pique",
+    "source": "human"
+  },
+  "Pipe of Smoke Monsters": {
+    "translation": "Pipe des monstres de fumée",
+    "source": "human"
+  },
+  "Pipes of Haunting": {
+    "translation": "Flûte terrifiante",
+    "source": "human"
+  },
+  "Pipes of the Sewers": {
+    "translation": "Flûte des égouts",
+    "source": "human"
+  },
+  "Plate Armor of Etherealness": {
+    "translation": "Harnois éthéré",
+    "source": "human"
+  },
+  "Pole of Angling": {
+    "translation": "Perche de pêcheur",
+    "source": "human"
+  },
+  "Pole of Collapsing": {
+    "translation": "Perche rétractable",
+    "source": "human"
+  },
+  "Portable Hole": {
+    "translation": "Puits portatif",
+    "source": "human"
+  },
+  "Pot of Awakening": {
+    "translation": "Pot d'éveil",
+    "source": "human"
+  },
+  "Potion of Animal Friendship": {
+    "translation": "Potion d'amitié avec les animaux",
+    "source": "human"
+  },
+  "Potion of Clairvoyance": {
+    "translation": "Potion de clairvoyance",
+    "source": "human"
+  },
+  "Potion of Climbing": {
+    "translation": "Potion d'escalade",
+    "source": "human"
+  },
+  "Potion of Diminution": {
+    "translation": "Potion de diminution",
+    "source": "human"
+  },
+  "Potion of Fire Breath": {
+    "translation": "Potion de souffle enflammé",
+    "source": "human"
+  },
+  "Potion of Flying": {
+    "translation": "Potion de vol",
+    "source": "human"
+  },
+  "Potion of Gaseous Form": {
+    "translation": "Potion de forme gazeuse",
+    "source": "human"
+  },
+  "Potion of Giant Strength": {
+    "translation": "Potion de force du géant",
+    "source": "human"
+  },
+  "Potion of Growth": {
+    "translation": "Potion d'agrandissement",
+    "source": "human"
+  },
+  "Potion of Healing": {
+    "translation": "Potion de guérison",
+    "source": "human"
+  },
+  "Potion of Heroism": {
+    "translation": "Potion d'héroïsme",
+    "source": "human"
+  },
+  "Potion of Invisibility": {
+    "translation": "Potion d'invisibilité",
+    "source": "human"
+  },
+  "Potion of Invulnerability": {
+    "translation": "Potion d'invulnérabilité",
+    "source": "human"
+  },
+  "Potion of Longevity": {
+    "translation": "Élixir de jouvence",
+    "source": "human"
+  },
+  "Potion of Mind Reading": {
+    "translation": "Potion de lecture des pensées",
+    "source": "human"
+  },
+  "Potion of Poison": {
+    "translation": "Potion toxique",
+    "source": "human"
+  },
+  "Potion of Resistance": {
+    "translation": "Potion de résistance",
+    "source": "human"
+  },
+  "Potion of Speed": {
+    "translation": "Potion de vitesse",
+    "source": "human"
+  },
+  "Potion of Vitality": {
+    "translation": "Potion de vitalité",
+    "source": "human"
+  },
+  "Potion of Water Breathing": {
+    "translation": "Potion de respiration aquatique",
+    "source": "human"
+  },
+  "Quaal's Feather Token": {
+    "translation": "Plume de Quaal",
+    "source": "human"
+  },
+  "Quarterstaff": {
+    "translation": "Bâton",
+    "source": "human"
+  },
+  "Quiver of Ehlonna": {
+    "translation": "Carquois d'Ehlonna",
+    "source": "human"
+  },
+  "Rapier": {
+    "translation": "Rapière",
+    "source": "human"
+  },
+  "Ring of Animal Influence": {
+    "translation": "Anneau d'influence animale",
+    "source": "human"
+  },
+  "Ring of Djinni Summoning": {
+    "translation": "Anneau de convocation de djinn",
+    "source": "human"
+  },
+  "Ring of Elemental Command": {
+    "translation": "Anneau de contrôle des élémentaires",
+    "source": "human"
+  },
+  "Ring of Evasion": {
+    "translation": "Anneau d'esquive totale",
+    "source": "human"
+  },
+  "Ring of Feather Falling": {
+    "translation": "Anneau de feuille morte",
+    "source": "human"
+  },
+  "Ring of Free Action": {
+    "translation": "Anneau d'action libre",
+    "source": "human"
+  },
+  "Ring of Invisibility": {
+    "translation": "Anneau d'invisibilité",
+    "source": "human"
+  },
+  "Ring of Jumping": {
+    "translation": "Anneau de saut",
+    "source": "human"
+  },
+  "Ring of Mind Shielding": {
+    "translation": "Anneau de barrière mentale",
+    "source": "human"
+  },
+  "Ring of Poison Resistance": {
+    "translation": "Anneau de résistance au poison",
+    "source": "human"
+  },
+  "Ring of Protection": {
+    "translation": "Anneau de protection",
+    "source": "human"
+  },
+  "Ring of Regeneration": {
+    "translation": "Anneau de régénération",
+    "source": "human"
+  },
+  "Ring of Resistance": {
+    "translation": "Anneau de résistance",
+    "source": "human"
+  },
+  "Ring of Shooting Stars": {
+    "translation": "Anneau de feu d'étoiles",
+    "source": "human"
+  },
+  "Ring of Spell Storing": {
+    "translation": "Anneau de stockage de sort",
+    "source": "human"
+  },
+  "Ring of Spell Turning": {
+    "translation": "Anneau de renvoi des sorts",
+    "source": "human"
+  },
+  "Ring of Swimming": {
+    "translation": "Anneau de nage",
+    "source": "human"
+  },
+  "Ring of Telekinesis": {
+    "translation": "Anneau de télékinésie",
+    "source": "human"
+  },
+  "Ring of the Ram": {
+    "translation": "Anneau du bélier",
+    "source": "human"
+  },
+  "Ring of Three Wishes": {
+    "translation": "Anneau de triple souhait",
+    "source": "human"
+  },
+  "Ring of Warmth": {
+    "translation": "Anneau de chaleur constante",
+    "source": "human"
+  },
+  "Ring of Water Walking": {
+    "translation": "Anneau de marche sur l'onde",
+    "source": "human"
+  },
+  "Ring of X-ray Vision": {
+    "translation": "Anneau de rayons X",
+    "source": "human"
+  },
+  "Robe of Eyes": {
+    "translation": "Robe de vision totale",
+    "source": "human"
+  },
+  "Robe of Scintillating Colors": {
+    "translation": "Robe prismatique",
+    "source": "human"
+  },
+  "Robe of Stars": {
+    "translation": "Robe aux étoiles",
+    "source": "human"
+  },
+  "Robe of the Archmagi": {
+    "translation": "Robe de l'archimage",
+    "source": "human"
+  },
+  "Robe of Useful Items": {
+    "translation": "Robe de camelot",
+    "source": "human"
+  },
+  "Rod of Absorption": {
+    "translation": "Sceptre d'absorption",
+    "source": "human"
+  },
+  "Rod of Alertness": {
+    "translation": "Sceptre de vigilance",
+    "source": "human"
+  },
+  "Rod of Lordly Might": {
+    "translation": "Sceptre de puissance seigneuriale",
+    "source": "human"
+  },
+  "Rod of Resurrection": {
+    "translation": "Sceptre de résurrection",
+    "source": "human"
+  },
+  "Rod of Rulership": {
+    "translation": "Sceptre de suzeraineté",
+    "source": "human"
+  },
+  "Rod of Security": {
+    "translation": "Sceptre de sécurité",
+    "source": "human"
+  },
+  "Rod of the Pact Keeper": {
+    "translation": "Sceptre du gardien des pactes",
+    "source": "human"
+  },
+  "Rope of Climbing": {
+    "translation": "Corde d'escalade",
+    "source": "human"
+  },
+  "Rope of Entanglement": {
+    "translation": "Corde d'enchevêtrement",
+    "source": "human"
+  },
+  "Rope of Mending": {
+    "translation": "Corde réparable",
+    "source": "human"
+  },
+  "Ruby of the War Mage": {
+    "translation": "Rubis du mage de guerre",
+    "source": "human"
+  },
+  "Saddle of the Cavalier": {
+    "translation": "Selle du hussard",
+    "source": "human"
+  },
+  "Scarab of Protection": {
+    "translation": "Scarabée de protection",
+    "source": "human"
+  },
+  "Scimitar": {
+    "translation": "Cimeterre",
+    "source": "human"
+  },
+  "Scimitar of Speed": {
+    "translation": "Cimeterre de célérité",
+    "source": "human"
+  },
+  "Scroll of Protection": {
+    "translation": "Parchemin de protection",
+    "source": "human"
+  },
+  "Sending Stones": {
+    "translation": "Pierres messagères",
+    "source": "human"
+  },
+  "Sentinel Shield": {
+    "translation": "Bouclier sentinelle",
+    "source": "human"
+  },
+  "Shield of Expression": {
+    "translation": "Bouclier expressif",
+    "source": "human"
+  },
+  "Shield of Missile Attraction": {
+    "translation": "Bouclier d'attraction des projectiles",
+    "source": "human"
+  },
+  "Shortbow": {
+    "translation": "Arc court",
+    "source": "human"
+  },
+  "Shortsword": {
+    "translation": "Épée courte",
+    "source": "human"
+  },
+  "Sickle": {
+    "translation": "Serpe",
+    "source": "human"
+  },
+  "Sling": {
+    "translation": "Fronde",
+    "source": "human"
+  },
+  "Slippers of Spider Climbing": {
+    "translation": "Chaussons de l'araignée",
+    "source": "human"
+  },
+  "Smoldering Armor": {
+    "translation": "Armure fumante",
+    "source": "human"
+  },
+  "Sovereign Glue": {
+    "translation": "Colle universelle",
+    "source": "human"
+  },
+  "Spear": {
+    "translation": "Lance",
+    "source": "human"
+  },
+  "Spell Scroll": {
+    "translation": "Parchemin de sort",
+    "source": "human"
+  },
+  "Spellguard Shield": {
+    "translation": "Bouclier gardesort",
+    "source": "human"
+  },
+  "Sphere of Annihilation": {
+    "translation": "Sphère d'annihilation",
+    "source": "human"
+  },
+  "Staff of Adornment": {
+    "translation": "Bâton orné",
+    "source": "human"
+  },
+  "Staff of Birdcalls": {
+    "translation": "Bâton des chants d'oiseaux",
+    "source": "human"
+  },
+  "Staff of Charming": {
+    "translation": "Bâton d'envoûtement",
+    "source": "human"
+  },
+  "Staff of Fire": {
+    "translation": "Bâton de feu",
+    "source": "human"
+  },
+  "Staff of Flowers": {
+    "translation": "Bâton floral",
+    "source": "human"
+  },
+  "Staff of Frost": {
+    "translation": "Bâton de givre",
+    "source": "human"
+  },
+  "Staff of Healing": {
+    "translation": "Bâton de guérison",
+    "source": "human"
+  },
+  "Staff of Power": {
+    "translation": "Bâton de surpuissance",
+    "source": "human"
+  },
+  "Staff of Striking": {
+    "translation": "Bâton percussif",
+    "source": "human"
+  },
+  "Staff of Swarming Insects": {
+    "translation": "Bâton du grand essaim",
+    "source": "human"
+  },
+  "Staff of the Adder": {
+    "translation": "Bâton de la vipère",
+    "source": "human"
+  },
+  "Staff of the Magi": {
+    "translation": "Bâton du thaumaturge",
+    "source": "human"
+  },
+  "Staff of the Python": {
+    "translation": "Bâton du python",
+    "source": "human"
+  },
+  "Staff of the Woodlands": {
+    "translation": "Bâton des forêts",
+    "source": "human"
+  },
+  "Staff of Thunder and Lightning": {
+    "translation": "Bâton de tonnerre et de foudre",
+    "source": "human"
+  },
+  "Staff of Withering": {
+    "translation": "Bâton de flétrissement",
+    "source": "human"
+  },
+  "Stone of Controlling Earth Elementals": {
+    "translation": "Pierre de contrôle des élémentaires de la terre",
+    "source": "human"
+  },
+  "Stone of Good Luck": {
+    "translation": "Pierre porte-bonheur",
+    "source": "human"
+  },
+  "Sun Blade": {
+    "translation": "Épée radieuse",
+    "source": "human"
+  },
+  "Sword of Answering": {
+    "translation": "Épée de réponse",
+    "source": "human"
+  },
+  "Sword of Kas": {
+    "translation": "Épée de Kas",
+    "source": "human"
+  },
+  "Sword of Life Stealing": {
+    "translation": "Épée voleuse de vie",
+    "source": "human"
+  },
+  "Sword of Sharpness": {
+    "translation": "Épée acérée",
+    "source": "human"
+  },
+  "Sword of Vengeance": {
+    "translation": "Épée vengeresse",
+    "source": "human"
+  },
+  "Sword of Wounding": {
+    "translation": "Épée incisive",
+    "source": "human"
+  },
+  "Talisman of Pure Good": {
+    "translation": "Talisman du bien ultime",
+    "source": "human"
+  },
+  "Talisman of the Sphere": {
+    "translation": "Talisman de la sphère",
+    "source": "human"
+  },
+  "Talisman of Ultimate Evil": {
+    "translation": "Talisman du mal absolu",
+    "source": "human"
+  },
+  "Talking Doll": {
+    "translation": "Poupée qui parle",
+    "source": "human"
+  },
+  "Tankard of Sobriety": {
+    "translation": "Chope de sobriété",
+    "source": "human"
+  },
+  "Tentacle Rod": {
+    "translation": "Sceptre tentacule",
+    "source": "human"
+  },
+  "Tome of Clear Thought": {
+    "translation": "Traité de perspicacité",
+    "source": "human"
+  },
+  "Tome of Leadership and Influence": {
+    "translation": "Traité d'autorité et d'influence",
+    "source": "human"
+  },
+  "Tome of the Stilled Tongue": {
+    "translation": "Tome de la langue nouée",
+    "source": "human"
+  },
+  "Tome of Understanding": {
+    "translation": "Traité de compréhension",
+    "source": "human"
+  },
+  "Trident": {
+    "translation": "Trident",
+    "source": "human"
+  },
+  "Trident of Fish Command": {
+    "translation": "Trident de domination aquatique",
+    "source": "human"
+  },
+  "Unbreakable Arrow": {
+    "translation": "Flèche incassable",
+    "source": "human"
+  },
+  "Universal Solvent": {
+    "translation": "Solvant universel",
+    "source": "human"
+  },
+  "Veteran's Cane": {
+    "translation": "Canne de vétéran",
+    "source": "human"
+  },
+  "Vicious Weapon": {
+    "translation": "Arme vicieuse",
+    "source": "human"
+  },
+  "Vorpal Sword": {
+    "translation": "Épée vorpale",
+    "source": "human"
+  },
+  "Walloping Ammunition": {
+    "translation": "Munition percutante",
+    "source": "human"
+  },
+  "Wand of Binding": {
+    "translation": "Baguette d'entraves",
+    "source": "human"
+  },
+  "Wand of Conducting": {
+    "translation": "Baguette de chef d'orchestre",
+    "source": "human"
+  },
+  "Wand of Enemy Detection": {
+    "translation": "Baguette de détection de l'ennemi",
+    "source": "human"
+  },
+  "Wand of Fear": {
+    "translation": "Baguette de terreur",
+    "source": "human"
+  },
+  "Wand of Fireballs": {
+    "translation": "Baguette de boules de feu",
+    "source": "human"
+  },
+  "Wand of Lightning Bolts": {
+    "translation": "Baguette d'éclairs",
+    "source": "human"
+  },
+  "Wand of Magic Detection": {
+    "translation": "Baguette de détection de la magie",
+    "source": "human"
+  },
+  "Wand of Magic Missiles": {
+    "translation": "Baguette de projectiles magiques",
+    "source": "human"
+  },
+  "Wand of Orcus": {
+    "translation": "Baguette d'Orcus",
+    "source": "human"
+  },
+  "Wand of Paralysis": {
+    "translation": "Baguette de paralysie",
+    "source": "human"
+  },
+  "Wand of Polymorph": {
+    "translation": "Baguette de métamorphose",
+    "source": "human"
+  },
+  "Wand of Pyrotechnics": {
+    "translation": "Baguette de pyrotechnicien",
+    "source": "human"
+  },
+  "Wand of Scowls": {
+    "translation": "Baguette du grincheux",
+    "source": "human"
+  },
+  "Wand of Secrets": {
+    "translation": "Baguette des secrets",
+    "source": "human"
+  },
+  "Wand of Smiles": {
+    "translation": "Baguette du jovial",
+    "source": "human"
+  },
+  "Wand of Web": {
+    "translation": "Baguette des toiles",
+    "source": "human"
+  },
+  "Wand of Wonder": {
+    "translation": "Baguette des merveilles",
+    "source": "human"
+  },
+  "War Pick": {
+    "translation": "Pic de guerre",
+    "source": "human"
+  },
+  "Warhammer": {
+    "translation": "Marteau de guerre",
+    "source": "human"
+  },
+  "Wave": {
+    "translation": "Vague",
+    "source": "human"
+  },
+  "Weapon of Warning": {
+    "translation": "Arme vigilante",
+    "source": "human"
+  },
+  "Well of Many Worlds": {
+    "translation": "Puits des mondes",
+    "source": "human"
+  },
+  "Whelm": {
+    "translation": "Déluge",
+    "source": "human"
+  },
+  "Whip": {
+    "translation": "Fouet",
+    "source": "human"
+  },
+  "Wind Fan": {
+    "translation": "Éventail enchanté",
+    "source": "human"
+  },
+  "Winged Boots": {
+    "translation": "Bottes ailées",
+    "source": "human"
+  },
+  "Wings of Flying": {
+    "translation": "Cape de vol",
+    "source": "human"
+  }
+}

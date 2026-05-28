@@ -1,0 +1,694 @@
+{
+  "aberration": {
+    "translation": "aberration",
+    "source": "human"
+  },
+  "ability check": {
+    "translation": "test de caractéristique",
+    "source": "human"
+  },
+  "AC": {
+    "translation": "CA",
+    "source": "human"
+  },
+  "acid": {
+    "translation": "acide",
+    "source": "human"
+  },
+  "action": {
+    "translation": "action",
+    "source": "human"
+  },
+  "adamantine": {
+    "translation": "adamantine",
+    "source": "human"
+  },
+  "advantage": {
+    "translation": "avantage",
+    "source": "human"
+  },
+  "ammunition": {
+    "translation": "munitions",
+    "source": "human"
+  },
+  "armor class": {
+    "translation": "classe d'armure",
+    "source": "human"
+  },
+  "Attack": {
+    "translation": "Attaque",
+    "source": "human"
+  },
+  "attack roll": {
+    "translation": "jet d'attaque",
+    "source": "human"
+  },
+  "beast": {
+    "translation": "bête",
+    "source": "human"
+  },
+  "blinded": {
+    "translation": "aveuglé",
+    "source": "human"
+  },
+  "bludgeoning": {
+    "translation": "contondant",
+    "source": "human"
+  },
+  "bonus action": {
+    "translation": "action bonus",
+    "source": "human"
+  },
+  "burrow": {
+    "translation": "creusement",
+    "source": "human"
+  },
+  "cantrip": {
+    "translation": "sort mineur",
+    "source": "human"
+  },
+  "casting time": {
+    "translation": "temps d'incantation",
+    "source": "human"
+  },
+  "celestial": {
+    "translation": "céleste",
+    "source": "human"
+  },
+  "CHA": {
+    "translation": "CHA",
+    "source": "human"
+  },
+  "chaotic": {
+    "translation": "chaotique",
+    "source": "human"
+  },
+  "chaotic evil": {
+    "translation": "chaotique mauvais",
+    "source": "human"
+  },
+  "chaotic good": {
+    "translation": "chaotique bon",
+    "source": "human"
+  },
+  "chaotic neutral": {
+    "translation": "chaotique neutre",
+    "source": "human"
+  },
+  "Charisma": {
+    "translation": "Charisme",
+    "source": "human"
+  },
+  "charmed": {
+    "translation": "charmé",
+    "source": "human"
+  },
+  "climb": {
+    "translation": "escalade",
+    "source": "human"
+  },
+  "cold": {
+    "translation": "froid",
+    "source": "human"
+  },
+  "command word": {
+    "translation": "mot de commande",
+    "source": "human"
+  },
+  "components": {
+    "translation": "composantes",
+    "source": "human"
+  },
+  "CON": {
+    "translation": "CON",
+    "source": "human"
+  },
+  "concentration": {
+    "translation": "concentration",
+    "source": "human"
+  },
+  "Constitution": {
+    "translation": "Constitution",
+    "source": "human"
+  },
+  "construct": {
+    "translation": "artificiel",
+    "source": "human"
+  },
+  "copper pieces": {
+    "translation": "pièces de cuivre",
+    "source": "human"
+  },
+  "cover": {
+    "translation": "abri",
+    "source": "human"
+  },
+  "cp": {
+    "translation": "pc",
+    "source": "human"
+  },
+  "critical hit": {
+    "translation": "coup critique",
+    "source": "human"
+  },
+  "damage roll": {
+    "translation": "jet de dégâts",
+    "source": "human"
+  },
+  "Dash": {
+    "translation": "Sprint",
+    "source": "human"
+  },
+  "deafened": {
+    "translation": "assourdi",
+    "source": "human"
+  },
+  "DEX": {
+    "translation": "DEX",
+    "source": "human"
+  },
+  "Dexterity": {
+    "translation": "Dextérité",
+    "source": "human"
+  },
+  "difficult terrain": {
+    "translation": "terrain difficile",
+    "source": "human"
+  },
+  "disadvantage": {
+    "translation": "désavantage",
+    "source": "human"
+  },
+  "Disengage": {
+    "translation": "Désengagement",
+    "source": "human"
+  },
+  "Dodge": {
+    "translation": "Esquive",
+    "source": "human"
+  },
+  "dragon": {
+    "translation": "dragon",
+    "source": "human"
+  },
+  "duration": {
+    "translation": "durée",
+    "source": "human"
+  },
+  "electrum pieces": {
+    "translation": "pièces d'électrum",
+    "source": "human"
+  },
+  "elemental": {
+    "translation": "élémentaire",
+    "source": "human"
+  },
+  "ep": {
+    "translation": "pe",
+    "source": "human"
+  },
+  "evil": {
+    "translation": "mauvais",
+    "source": "human"
+  },
+  "exhaustion": {
+    "translation": "épuisement",
+    "source": "human"
+  },
+  "expertise": {
+    "translation": "expertise",
+    "source": "human"
+  },
+  "feet": {
+    "translation": "pieds",
+    "source": "human"
+  },
+  "fey": {
+    "translation": "fée",
+    "source": "human"
+  },
+  "fiend": {
+    "translation": "fiélon",
+    "source": "human"
+  },
+  "finesse": {
+    "translation": "finesse",
+    "source": "human"
+  },
+  "fire": {
+    "translation": "feu",
+    "source": "human"
+  },
+  "fly": {
+    "translation": "vol",
+    "source": "human"
+  },
+  "foot": {
+    "translation": "pied",
+    "source": "human"
+  },
+  "force": {
+    "translation": "force",
+    "source": "human"
+  },
+  "free action": {
+    "translation": "action gratuite",
+    "source": "human"
+  },
+  "frightened": {
+    "translation": "effrayé",
+    "source": "human"
+  },
+  "Gargantuan": {
+    "translation": "Gigantesque",
+    "source": "human"
+  },
+  "giant": {
+    "translation": "géant",
+    "source": "human"
+  },
+  "gold pieces": {
+    "translation": "pièces d'or",
+    "source": "human"
+  },
+  "good": {
+    "translation": "bon",
+    "source": "human"
+  },
+  "gp": {
+    "translation": "po",
+    "source": "human"
+  },
+  "grappled": {
+    "translation": "empoigné",
+    "source": "human"
+  },
+  "half cover": {
+    "translation": "abri partiel",
+    "source": "human"
+  },
+  "heavy": {
+    "translation": "lourde",
+    "source": "human"
+  },
+  "Help": {
+    "translation": "Aide",
+    "source": "human"
+  },
+  "Hide": {
+    "translation": "Discrétion",
+    "source": "human"
+  },
+  "hit dice": {
+    "translation": "dés de vie",
+    "source": "human"
+  },
+  "hit points": {
+    "translation": "points de vie",
+    "source": "human"
+  },
+  "hover": {
+    "translation": "vol stationnaire",
+    "source": "human"
+  },
+  "HP": {
+    "translation": "PV",
+    "source": "human"
+  },
+  "Huge": {
+    "translation": "Très Grand",
+    "source": "human"
+  },
+  "humanoid": {
+    "translation": "humanoïde",
+    "source": "human"
+  },
+  "improvised weapon": {
+    "translation": "arme improvisée",
+    "source": "human"
+  },
+  "incapacitated": {
+    "translation": "incapacité",
+    "source": "human"
+  },
+  "Influence": {
+    "translation": "Influencer",
+    "source": "human"
+  },
+  "initiative": {
+    "translation": "initiative",
+    "source": "human"
+  },
+  "inspiration": {
+    "translation": "inspiration",
+    "source": "human"
+  },
+  "instantaneous": {
+    "translation": "instantané",
+    "source": "human"
+  },
+  "INT": {
+    "translation": "INT",
+    "source": "human"
+  },
+  "Intelligence": {
+    "translation": "Intelligence",
+    "source": "human"
+  },
+  "invisible": {
+    "translation": "invisible",
+    "source": "human"
+  },
+  "Large": {
+    "translation": "Grand",
+    "source": "human"
+  },
+  "lawful": {
+    "translation": "loyal",
+    "source": "human"
+  },
+  "lawful evil": {
+    "translation": "loyal mauvais",
+    "source": "human"
+  },
+  "lawful good": {
+    "translation": "loyal bon",
+    "source": "human"
+  },
+  "lawful neutral": {
+    "translation": "loyal neutre",
+    "source": "human"
+  },
+  "light": {
+    "translation": "légère",
+    "source": "human"
+  },
+  "lightning": {
+    "translation": "foudre",
+    "source": "human"
+  },
+  "loading": {
+    "translation": "rechargement",
+    "source": "human"
+  },
+  "long rest": {
+    "translation": "repos long",
+    "source": "human"
+  },
+  "magic action": {
+    "translation": "action magique",
+    "source": "human"
+  },
+  "magical": {
+    "translation": "magique",
+    "source": "human"
+  },
+  "material": {
+    "translation": "matérielle",
+    "source": "human"
+  },
+  "Medium": {
+    "translation": "Moyen",
+    "source": "human"
+  },
+  "monstrosity": {
+    "translation": "monstruosité",
+    "source": "human"
+  },
+  "movement": {
+    "translation": "déplacement",
+    "source": "human"
+  },
+  "necrotic": {
+    "translation": "nécrotique",
+    "source": "human"
+  },
+  "neutral": {
+    "translation": "neutre",
+    "source": "human"
+  },
+  "neutral evil": {
+    "translation": "neutre mauvais",
+    "source": "human"
+  },
+  "neutral good": {
+    "translation": "neutre bon",
+    "source": "human"
+  },
+  "ooze": {
+    "translation": "vase",
+    "source": "human"
+  },
+  "opportunity attack": {
+    "translation": "attaque d'opportunité",
+    "source": "human"
+  },
+  "paralyzed": {
+    "translation": "paralysé",
+    "source": "human"
+  },
+  "petrified": {
+    "translation": "pétrifié",
+    "source": "human"
+  },
+  "piercing": {
+    "translation": "perforant",
+    "source": "human"
+  },
+  "plant": {
+    "translation": "plante",
+    "source": "human"
+  },
+  "platinum pieces": {
+    "translation": "pièces de platine",
+    "source": "human"
+  },
+  "poison": {
+    "translation": "poison",
+    "source": "human"
+  },
+  "poisoned": {
+    "translation": "empoisonné",
+    "source": "human"
+  },
+  "pp": {
+    "translation": "pp",
+    "source": "human"
+  },
+  "prepared spell": {
+    "translation": "sort préparé",
+    "source": "human"
+  },
+  "proficiency bonus": {
+    "translation": "bonus de maîtrise",
+    "source": "human"
+  },
+  "proficient": {
+    "translation": "maîtrisé",
+    "source": "human"
+  },
+  "prone": {
+    "translation": "à terre",
+    "source": "human"
+  },
+  "psychic": {
+    "translation": "psychique",
+    "source": "human"
+  },
+  "radiant": {
+    "translation": "radiant",
+    "source": "human"
+  },
+  "range": {
+    "translation": "portée",
+    "source": "human"
+  },
+  "reach": {
+    "translation": "allonge",
+    "source": "human"
+  },
+  "reaction": {
+    "translation": "réaction",
+    "source": "human"
+  },
+  "Ready": {
+    "translation": "Préparer",
+    "source": "human"
+  },
+  "restrained": {
+    "translation": "entravé",
+    "source": "human"
+  },
+  "ritual": {
+    "translation": "rituel",
+    "source": "human"
+  },
+  "round": {
+    "translation": "round",
+    "source": "human"
+  },
+  "saving throw": {
+    "translation": "jet de sauvegarde",
+    "source": "human"
+  },
+  "Search": {
+    "translation": "Chercher",
+    "source": "human"
+  },
+  "short rest": {
+    "translation": "repos court",
+    "source": "human"
+  },
+  "silver pieces": {
+    "translation": "pièces d'argent",
+    "source": "human"
+  },
+  "silvered": {
+    "translation": "argentée",
+    "source": "human"
+  },
+  "slashing": {
+    "translation": "tranchant",
+    "source": "human"
+  },
+  "Small": {
+    "translation": "Petit",
+    "source": "human"
+  },
+  "somatic": {
+    "translation": "somatique",
+    "source": "human"
+  },
+  "sp": {
+    "translation": "pa",
+    "source": "human"
+  },
+  "speed": {
+    "translation": "vitesse",
+    "source": "human"
+  },
+  "spell": {
+    "translation": "sort",
+    "source": "human"
+  },
+  "spell attack bonus": {
+    "translation": "bonus d'attaque de sort",
+    "source": "human"
+  },
+  "spell save DC": {
+    "translation": "DD de sauvegarde du sort",
+    "source": "human"
+  },
+  "spell slot": {
+    "translation": "emplacement de sort",
+    "source": "human"
+  },
+  "spellbook": {
+    "translation": "grimoire",
+    "source": "human"
+  },
+  "spellcaster": {
+    "translation": "lanceur de sorts",
+    "source": "human"
+  },
+  "spellcasting ability": {
+    "translation": "caractéristique d'incantation",
+    "source": "human"
+  },
+  "spells": {
+    "translation": "sorts",
+    "source": "human"
+  },
+  "STR": {
+    "translation": "FOR",
+    "source": "human"
+  },
+  "Strength": {
+    "translation": "Force",
+    "source": "human"
+  },
+  "Study": {
+    "translation": "Étudier",
+    "source": "human"
+  },
+  "stunned": {
+    "translation": "étourdi",
+    "source": "human"
+  },
+  "swim": {
+    "translation": "nage",
+    "source": "human"
+  },
+  "target": {
+    "translation": "cible",
+    "source": "human"
+  },
+  "temporary hit points": {
+    "translation": "points de vie temporaires",
+    "source": "human"
+  },
+  "three-quarters cover": {
+    "translation": "abri supérieur",
+    "source": "human"
+  },
+  "thrown": {
+    "translation": "de lancer",
+    "source": "human"
+  },
+  "thunder": {
+    "translation": "tonnerre",
+    "source": "human"
+  },
+  "Tiny": {
+    "translation": "Très Petit",
+    "source": "human"
+  },
+  "total cover": {
+    "translation": "abri total",
+    "source": "human"
+  },
+  "true neutral": {
+    "translation": "neutre strict",
+    "source": "human"
+  },
+  "turn": {
+    "translation": "tour",
+    "source": "human"
+  },
+  "two-handed": {
+    "translation": "à deux mains",
+    "source": "human"
+  },
+  "unaligned": {
+    "translation": "sans alignement",
+    "source": "human"
+  },
+  "unconscious": {
+    "translation": "inconscient",
+    "source": "human"
+  },
+  "undead": {
+    "translation": "mort-vivant",
+    "source": "human"
+  },
+  "Use an Object": {
+    "translation": "Utiliser un objet",
+    "source": "human"
+  },
+  "verbal": {
+    "translation": "verbale",
+    "source": "human"
+  },
+  "versatile": {
+    "translation": "polyvalente",
+    "source": "human"
+  },
+  "WIS": {
+    "translation": "SAG",
+    "source": "human"
+  },
+  "Wisdom": {
+    "translation": "Sagesse",
+    "source": "human"
+  }
+}

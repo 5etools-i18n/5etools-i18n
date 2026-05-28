@@ -1,0 +1,45 @@
+# Main runtime configuration for the translator pipeline.
+# See README for full details on each field.
+
+source_repo: 5etools-mirror-3/5etools-src
+source_branch: main
+
+target_language: fr
+
+# Default translator settings — used unless overridden in `languages:` below.
+# Both the initial bulk run and incremental updates use whatever is configured
+# here (or per-language). Backend choice is a runtime decision, not phase-gated.
+translator:
+  backend: ollama # stub | ollama | anthropic
+  model: gemma4:31b-mlx # used by ollama
+  base_url:
+    http://localhost:11434 # ollama native API (the OpenAI-compat
+    # /v1 endpoint silently ignores num_ctx,
+    # so we use /api/chat directly)
+  # num_ctx: 8192                       # ollama KV context size; raise if
+  # prompts get larger
+  # api_key_env: ANTHROPIC_API_KEY      # used by anthropic
+  # anthropic_model: claude-sonnet-4-20250514
+
+# Per-language overrides. Any subset of the `translator:` keys can be set;
+# unspecified fields inherit from the default block above. A model that's
+# strong for one target language may be weaker for another, so we keep this
+# pluggable. Pick the best after running `scripts/compare_models.py`.
+languages:
+  fr:
+    # Candidate French models (uncomment one to make it the default for fr):
+    # model: mistral-small:24b => lots of errors
+    # model: qwen3.6:35b-mlx => lots of errors
+    # model: qwen3.5:35b-mlx # => quick and no errors
+    model: gemma4:31b-mlx # Very good but slow
+  # de:
+  #   model: qwen3:32b
+  # es:
+  #   model: mistral-small:24b
+  # pt:
+  #   model: mistral-small:24b
+  # ja:
+  #   model: qwen3:32b
+
+batch_size: 1 # entries per translator call (v1: one-by-one)
+retry_on_failure: 3

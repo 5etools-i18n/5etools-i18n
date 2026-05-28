@@ -1,0 +1,46 @@
+# Language-agnostic multi-stage build.
+#
+# Usage:
+#   docker build -f Dockerfile.i18n -t 5etools-fr .
+#   docker build -f Dockerfile.i18n --build-arg LANG=de -t 5etools-de .
+#   docker run -p 5050:80 5etools-fr
+#
+# Build args:
+#   LANG        target language code (default: fr)
+#   IMG_ROOT    URL for DEPLOYED_IMG_ROOT in js/utils.js
+#               (default: upstream 5etools-img on GitHub)
+#   VERSION     value for IS_DEPLOYED in js/utils.js (default: empty)
+#
+# Environment variables passed to build_site.py:
+#   NITROADS_ID  NitroAds account ID — if set, injects the ad script into
+#                every HTML page. Leave unset for ad-free builds.
+
+ARG LANG=fr
+ARG IMG_ROOT=https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/
+ARG VERSION=
+
+# ── builder ────────────────────────────────────────────────────────────────
+FROM python:3.12-slim AS builder
+
+ARG LANG
+ARG IMG_ROOT
+ARG VERSION
+ARG NITROADS_ID=
+
+ENV NITROADS_ID=${NITROADS_ID}
+
+WORKDIR /build
+# Copy repo (includes 5etools-src/ submodule content when built with --recurse-submodules)
+COPY . .
+
+RUN pip install --no-cache-dir -r i18n/requirements.txt && \
+    python i18n/scripts/build_site.py \
+        --lang  "${LANG}" \
+        --out   /dist \
+        ${IMG_ROOT:+--img-root "${IMG_ROOT}"} \
+        ${VERSION:+--version  "${VERSION}"}
+
+# ── final image ────────────────────────────────────────────────────────────
+FROM ghcr.io/5etools-mirror-3/5etools-img:latest
+
+COPY --from=builder /dist /var/www/localhost/htdocs/

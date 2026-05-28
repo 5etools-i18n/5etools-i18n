@@ -1,0 +1,474 @@
+{
+  "Aberrant Mind": {
+    "translation": "Aberrance",
+    "source": "human"
+  },
+  "Alchemist": {
+    "translation": "Alchimiste",
+    "source": "human"
+  },
+  "Arcana Domain": {
+    "translation": "Domaine des arcanes",
+    "source": "human"
+  },
+  "Arcane Archer": {
+    "translation": "Archer arcanique",
+    "source": "human"
+  },
+  "Arcane Trickster": {
+    "translation": "Escroc arcanique",
+    "source": "human"
+  },
+  "Armorer": {
+    "translation": "Armurier",
+    "source": "human"
+  },
+  "Artillerist": {
+    "translation": "Artilleur",
+    "source": "human"
+  },
+  "Ascendant Dragon": {
+    "translation": "Dragon ascendant",
+    "source": "human"
+  },
+  "Assassin": {
+    "translation": "Assassin",
+    "source": "human"
+  },
+  "Battle Master": {
+    "translation": "Maître de guerre",
+    "source": "human"
+  },
+  "Battle Smith": {
+    "translation": "Forgeron de guerre",
+    "source": "human"
+  },
+  "Beast Master": {
+    "translation": "Maître des bêtes",
+    "source": "human"
+  },
+  "Bladesinging": {
+    "translation": "Chantelame",
+    "source": "human"
+  },
+  "Cavalier": {
+    "translation": "Cavalier",
+    "source": "human"
+  },
+  "Champion": {
+    "translation": "Champion",
+    "source": "human"
+  },
+  "Chronurgy Magic": {
+    "translation": "Magie chronurgique",
+    "source": "human"
+  },
+  "Circle of Dreams": {
+    "translation": "Cercle des rêves",
+    "source": "human"
+  },
+  "Circle of Spores": {
+    "translation": "Cercle des spores",
+    "source": "human"
+  },
+  "Circle of Stars": {
+    "translation": "Cercle des astres",
+    "source": "human"
+  },
+  "Circle of the Land": {
+    "translation": "Cercle de la terre",
+    "source": "human"
+  },
+  "Circle of the Moon": {
+    "translation": "Cercle de la lune",
+    "source": "human"
+  },
+  "Circle of the Shepherd": {
+    "translation": "Cercle du berger",
+    "source": "human"
+  },
+  "Circle of Wildfire": {
+    "translation": "Cercle des fournaises",
+    "source": "human"
+  },
+  "Clockwork Soul": {
+    "translation": "Âme mécanique",
+    "source": "human"
+  },
+  "College of Creation": {
+    "translation": "Collège de la création",
+    "source": "human"
+  },
+  "College of Eloquence": {
+    "translation": "Collège de l'éloquence",
+    "source": "human"
+  },
+  "College of Glamour": {
+    "translation": "Collège de la séduction",
+    "source": "human"
+  },
+  "College of Lore": {
+    "translation": "Collège du savoir",
+    "source": "human"
+  },
+  "College of Spirits": {
+    "translation": "Collège des esprits",
+    "source": "human"
+  },
+  "College of Swords": {
+    "translation": "Collège des épées",
+    "source": "human"
+  },
+  "College of Valor": {
+    "translation": "Collège de la vaillance",
+    "source": "human"
+  },
+  "College of Whispers": {
+    "translation": "Collège des murmures",
+    "source": "human"
+  },
+  "Death Domain": {
+    "translation": "Domaine de la mort",
+    "source": "human"
+  },
+  "Divine Soul": {
+    "translation": "Âme divine",
+    "source": "human"
+  },
+  "Draconic Bloodline": {
+    "translation": "Lignée draconique",
+    "source": "human"
+  },
+  "Drakewarden": {
+    "translation": "Gardien de drake",
+    "source": "human"
+  },
+  "Echo Knight": {
+    "translation": "Chevalier de l'écho",
+    "source": "human"
+  },
+  "Eldritch Knight": {
+    "translation": "Chevalier occulte",
+    "source": "human"
+  },
+  "Fey Wanderer": {
+    "translation": "Vagabond féerique",
+    "source": "human"
+  },
+  "Forge Domain": {
+    "translation": "Domaine de la forge",
+    "source": "human"
+  },
+  "Gloom Stalker": {
+    "translation": "Traqueur des ténèbres",
+    "source": "human"
+  },
+  "Grave Domain": {
+    "translation": "Domaine de la tombe",
+    "source": "human"
+  },
+  "Graviturgy Magic": {
+    "translation": "Magie graviturgique",
+    "source": "human"
+  },
+  "Horizon Walker": {
+    "translation": "Arpenteur de l'horizon",
+    "source": "human"
+  },
+  "Hunter": {
+    "translation": "Chasseur",
+    "source": "human"
+  },
+  "Inquisitive": {
+    "translation": "Enquêteur",
+    "source": "human"
+  },
+  "Knowledge Domain": {
+    "translation": "Domaine du savoir",
+    "source": "human"
+  },
+  "Life Domain": {
+    "translation": "Domaine de la vie",
+    "source": "human"
+  },
+  "Light Domain": {
+    "translation": "Domaine de la lumière",
+    "source": "human"
+  },
+  "Lunar Sorcery": {
+    "translation": "Magie lunaire",
+    "source": "human"
+  },
+  "Mastermind": {
+    "translation": "Conspirateur",
+    "source": "human"
+  },
+  "Monster Slayer": {
+    "translation": "Tueur de monstres",
+    "source": "human"
+  },
+  "Nature Domain": {
+    "translation": "Domaine de la nature",
+    "source": "human"
+  },
+  "Oath of Conquest": {
+    "translation": "Serment de conquête",
+    "source": "human"
+  },
+  "Oath of Devotion": {
+    "translation": "Serment de dévotion",
+    "source": "human"
+  },
+  "Oath of Glory": {
+    "translation": "Serment de gloire",
+    "source": "human"
+  },
+  "Oath of Redemption": {
+    "translation": "Serment de rédemption",
+    "source": "human"
+  },
+  "Oath of the Ancients": {
+    "translation": "Serment des anciens",
+    "source": "human"
+  },
+  "Oath of the Crown": {
+    "translation": "Serment de la couronne",
+    "source": "human"
+  },
+  "Oath of the Watchers": {
+    "translation": "Serment des guetteurs",
+    "source": "human"
+  },
+  "Oath of Vengeance": {
+    "translation": "Serment de vengeance",
+    "source": "human"
+  },
+  "Oathbreaker": {
+    "translation": "Parjure",
+    "source": "human"
+  },
+  "Order Domain": {
+    "translation": "Domaine de l'ordre",
+    "source": "human"
+  },
+  "Order of Scribes": {
+    "translation": "Ordre des scribes",
+    "source": "human"
+  },
+  "Path of the Ancestral Guardian": {
+    "translation": "Voie du gardien ancestral",
+    "source": "human"
+  },
+  "Path of the Battlerager": {
+    "translation": "Voie du fou de guerre",
+    "source": "human"
+  },
+  "Path of the Beast": {
+    "translation": "Voie de la bête",
+    "source": "human"
+  },
+  "Path of the Berserker": {
+    "translation": "Voie du berserker",
+    "source": "human"
+  },
+  "Path of the Giant": {
+    "translation": "Voie du géant",
+    "source": "human"
+  },
+  "Path of the Storm Herald": {
+    "translation": "Voie du héraut des tempêtes",
+    "source": "human"
+  },
+  "Path of the Totem Warrior": {
+    "translation": "Voie du guerrier totem",
+    "source": "human"
+  },
+  "Path of the Zealot": {
+    "translation": "Voie du zélote",
+    "source": "human"
+  },
+  "Path of Wild Magic": {
+    "translation": "Voie de la magie sauvage",
+    "source": "human"
+  },
+  "Peace Domain": {
+    "translation": "Domaine de la paix",
+    "source": "human"
+  },
+  "Phantom": {
+    "translation": "Phantôme",
+    "source": "human"
+  },
+  "Psi Warrior": {
+    "translation": "Soldat psi",
+    "source": "human"
+  },
+  "Purple Dragon Knight": {
+    "translation": "Chevalier du dragon pourpre",
+    "source": "human"
+  },
+  "Rune Knight": {
+    "translation": "Chevalier runique",
+    "source": "human"
+  },
+  "Samurai": {
+    "translation": "Samouraï",
+    "source": "human"
+  },
+  "School of Abjuration": {
+    "translation": "École d'abjuration",
+    "source": "human"
+  },
+  "School of Conjuration": {
+    "translation": "École d'invocation",
+    "source": "human"
+  },
+  "School of Divination": {
+    "translation": "École de divination",
+    "source": "human"
+  },
+  "School of Enchantment": {
+    "translation": "École d'enchantement",
+    "source": "human"
+  },
+  "School of Evocation": {
+    "translation": "École d'évocation",
+    "source": "human"
+  },
+  "School of Illusion": {
+    "translation": "École d'illusion",
+    "source": "human"
+  },
+  "School of Necromancy": {
+    "translation": "École de nécromancie",
+    "source": "human"
+  },
+  "School of Transmutation": {
+    "translation": "École de transmutation",
+    "source": "human"
+  },
+  "Scout": {
+    "translation": "Éclaireur",
+    "source": "human"
+  },
+  "Shadow Magic": {
+    "translation": "Magie des ombres",
+    "source": "human"
+  },
+  "Soulknife": {
+    "translation": "Âme acérée",
+    "source": "human"
+  },
+  "Storm Sorcery": {
+    "translation": "Sorcellerie des tempêtes",
+    "source": "human"
+  },
+  "Swarmkeeper": {
+    "translation": "Gardien des nuées",
+    "source": "human"
+  },
+  "Swashbuckler": {
+    "translation": "Bretteur",
+    "source": "human"
+  },
+  "Tempest Domain": {
+    "translation": "Domaine de la tempête",
+    "source": "human"
+  },
+  "The Archfey": {
+    "translation": "L'Archifée",
+    "source": "human"
+  },
+  "The Celestial": {
+    "translation": "Le Céleste",
+    "source": "human"
+  },
+  "The Fathomless": {
+    "translation": "L'Insondable",
+    "source": "human"
+  },
+  "The Fiend": {
+    "translation": "Le Fiélon",
+    "source": "human"
+  },
+  "The Genie": {
+    "translation": "Le Génie",
+    "source": "human"
+  },
+  "The Great Old One": {
+    "translation": "Le Grand Ancien",
+    "source": "human"
+  },
+  "The Hexblade": {
+    "translation": "La Lame maudite",
+    "source": "human"
+  },
+  "The Undead": {
+    "translation": "Le Mort-vivant",
+    "source": "human"
+  },
+  "The Undying": {
+    "translation": "L'Immortel",
+    "source": "human"
+  },
+  "Thief": {
+    "translation": "Voleur",
+    "source": "human"
+  },
+  "Trickery Domain": {
+    "translation": "Domaine de la duperie",
+    "source": "human"
+  },
+  "Twilight Domain": {
+    "translation": "Domaine du crépuscule",
+    "source": "human"
+  },
+  "War Domain": {
+    "translation": "Domaine de la guerre",
+    "source": "human"
+  },
+  "War Magic": {
+    "translation": "Magie de guerre",
+    "source": "human"
+  },
+  "Way of Mercy": {
+    "translation": "Voie de la miséricorde",
+    "source": "human"
+  },
+  "Way of Shadow": {
+    "translation": "Voie de l'ombre",
+    "source": "human"
+  },
+  "Way of the Astral Self": {
+    "translation": "Voie de l'astre intérieur",
+    "source": "human"
+  },
+  "Way of the Drunken Master": {
+    "translation": "Voie du maître ivre",
+    "source": "human"
+  },
+  "Way of the Four Elements": {
+    "translation": "Voie des quatre éléments",
+    "source": "human"
+  },
+  "Way of the Kensei": {
+    "translation": "Voie du kensei",
+    "source": "human"
+  },
+  "Way of the Long Death": {
+    "translation": "Voie de la longue mort",
+    "source": "human"
+  },
+  "Way of the Open Hand": {
+    "translation": "Voie de la paume",
+    "source": "human"
+  },
+  "Way of the Sun Soul": {
+    "translation": "Voie de l'âme solaire",
+    "source": "human"
+  },
+  "Wild Magic": {
+    "translation": "Magie sauvage",
+    "source": "human"
+  }
+}

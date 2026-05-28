@@ -1,0 +1,1950 @@
+{
+  "Abi-Dalzim's Horrid Wilting": {
+    "translation": "Flétrissure épouvantable d'Abi-Dalzim",
+    "source": "human"
+  },
+  "Absorb Elements": {
+    "translation": "Absorption des éléments",
+    "source": "human"
+  },
+  "Acid Splash": {
+    "translation": "Aspersion acide",
+    "source": "human"
+  },
+  "Aganazzar's Scorcher": {
+    "translation": "Flambée d'Aganazzar",
+    "source": "human"
+  },
+  "Aid": {
+    "translation": "Aide",
+    "source": "human"
+  },
+  "Alarm": {
+    "translation": "Alarme",
+    "source": "human"
+  },
+  "Alter Self": {
+    "translation": "Modification d'apparence",
+    "source": "human"
+  },
+  "Animal Friendship": {
+    "translation": "Amitié avec les animaux",
+    "source": "human"
+  },
+  "Animal Messenger": {
+    "translation": "Messager animal",
+    "source": "human"
+  },
+  "Animal Shapes": {
+    "translation": "Métamorphose animale",
+    "source": "human"
+  },
+  "Animate Dead": {
+    "translation": "Animation des morts",
+    "source": "human"
+  },
+  "Animate Objects": {
+    "translation": "Animation des objets",
+    "source": "human"
+  },
+  "Antilife Shell": {
+    "translation": "Coquille antivie",
+    "source": "human"
+  },
+  "Antimagic Field": {
+    "translation": "Champ antimagie",
+    "source": "human"
+  },
+  "Antipathy/Sympathy": {
+    "translation": "Aversion/Attirance",
+    "source": "human"
+  },
+  "Arcane Eye": {
+    "translation": "Oeil du mage",
+    "source": "human"
+  },
+  "Arcane Gate": {
+    "translation": "Portail arcanique",
+    "source": "human"
+  },
+  "Arcane Lock": {
+    "translation": "Verrou magique",
+    "source": "human"
+  },
+  "Armor of Agathys": {
+    "translation": "Armure d'Agathys",
+    "source": "human"
+  },
+  "Arms of Hadar": {
+    "translation": "Tentacules de Hadar",
+    "source": "human"
+  },
+  "Ashardalon's Stride": {
+    "translation": "Foulée d'Ashardalon",
+    "source": "human"
+  },
+  "Astral Projection": {
+    "translation": "Projection astrale",
+    "source": "human"
+  },
+  "Augury": {
+    "translation": "Augure",
+    "source": "human"
+  },
+  "Aura of Life": {
+    "translation": "Aura de vie",
+    "source": "human"
+  },
+  "Aura of Purity": {
+    "translation": "Aura de pureté",
+    "source": "human"
+  },
+  "Aura of Vitality": {
+    "translation": "Aura de vitalité",
+    "source": "human"
+  },
+  "Awaken": {
+    "translation": "Éveil",
+    "source": "human"
+  },
+  "Bane": {
+    "translation": "Imprécation",
+    "source": "human"
+  },
+  "Banishing Smite": {
+    "translation": "Châtiment du ban",
+    "source": "human"
+  },
+  "Banishment": {
+    "translation": "Bannissement",
+    "source": "human"
+  },
+  "Barkskin": {
+    "translation": "Peau d'écorce",
+    "source": "human"
+  },
+  "Beacon of Hope": {
+    "translation": "Lueur d'espoir",
+    "source": "human"
+  },
+  "Beast Bond": {
+    "translation": "Lien avec une bête",
+    "source": "human"
+  },
+  "Beast Sense": {
+    "translation": "Sens animal",
+    "source": "human"
+  },
+  "Bestow Curse": {
+    "translation": "Malédiction",
+    "source": "human"
+  },
+  "Bigby's Hand": {
+    "translation": "Main de Bigby",
+    "source": "human"
+  },
+  "Blade Barrier": {
+    "translation": "Barrière de lames",
+    "source": "human"
+  },
+  "Blade of Disaster": {
+    "translation": "Lame du désastre",
+    "source": "human"
+  },
+  "Blade Ward": {
+    "translation": "Protection contre les armes",
+    "source": "human"
+  },
+  "Bless": {
+    "translation": "Bénédiction",
+    "source": "human"
+  },
+  "Blight": {
+    "translation": "Flétrissement",
+    "source": "human"
+  },
+  "Blinding Smite": {
+    "translation": "Châtiment aveuglant",
+    "source": "human"
+  },
+  "Blindness/Deafness": {
+    "translation": "Cécité/Surdité",
+    "source": "human"
+  },
+  "Blink": {
+    "translation": "Clignotement",
+    "source": "human"
+  },
+  "Blur": {
+    "translation": "Flou",
+    "source": "human"
+  },
+  "Bones of the Earth": {
+    "translation": "Ossements de la Terre",
+    "source": "human"
+  },
+  "Booming Blade": {
+    "translation": "Lame retentissante",
+    "source": "human"
+  },
+  "Branding Smite": {
+    "translation": "Châtiment révélateur",
+    "source": "human"
+  },
+  "Burning Hands": {
+    "translation": "Mains brûlantes",
+    "source": "human"
+  },
+  "Call Lightning": {
+    "translation": "Appel de la foudre",
+    "source": "human"
+  },
+  "Calm Emotions": {
+    "translation": "Apaisement des émotions",
+    "source": "human"
+  },
+  "Catapult": {
+    "translation": "Catapulte",
+    "source": "human"
+  },
+  "Catnap": {
+    "translation": "Sieste",
+    "source": "human"
+  },
+  "Cause Fear": {
+    "translation": "Frayeur",
+    "source": "human"
+  },
+  "Ceremony": {
+    "translation": "Cérémonie",
+    "source": "human"
+  },
+  "Chain Lightning": {
+    "translation": "Chaîne d'éclairs",
+    "source": "human"
+  },
+  "Chaos Bolt": {
+    "translation": "Éclair de chaos",
+    "source": "human"
+  },
+  "Charm Monster": {
+    "translation": "Charme-monstre",
+    "source": "human"
+  },
+  "Charm Person": {
+    "translation": "Charme-personne",
+    "source": "human"
+  },
+  "Chill Touch": {
+    "translation": "Contact glacial",
+    "source": "human"
+  },
+  "Chromatic Orb": {
+    "translation": "Orbe chromatique",
+    "source": "human"
+  },
+  "Circle of Death": {
+    "translation": "Cercle de mort",
+    "source": "human"
+  },
+  "Circle of Power": {
+    "translation": "Cercle de pouvoir",
+    "source": "human"
+  },
+  "Clairvoyance": {
+    "translation": "Clairvoyance",
+    "source": "human"
+  },
+  "Clone": {
+    "translation": "Clone",
+    "source": "human"
+  },
+  "Cloud of Daggers": {
+    "translation": "Nuée de dagues",
+    "source": "human"
+  },
+  "Cloudkill": {
+    "translation": "Brume mortelle",
+    "source": "human"
+  },
+  "Color Spray": {
+    "translation": "Couleurs dansantes",
+    "source": "human"
+  },
+  "Command": {
+    "translation": "Injonction",
+    "source": "human"
+  },
+  "Commune": {
+    "translation": "Communion",
+    "source": "human"
+  },
+  "Commune with Nature": {
+    "translation": "Communion avec la nature",
+    "source": "human"
+  },
+  "Compelled Duel": {
+    "translation": "Duel forcé",
+    "source": "human"
+  },
+  "Comprehend Languages": {
+    "translation": "Compréhension des langues",
+    "source": "human"
+  },
+  "Compulsion": {
+    "translation": "Compulsion",
+    "source": "human"
+  },
+  "Cone of Cold": {
+    "translation": "Cône de froid",
+    "source": "human"
+  },
+  "Confusion": {
+    "translation": "Confusion",
+    "source": "human"
+  },
+  "Conjure Animals": {
+    "translation": "Invocation d'animaux",
+    "source": "human"
+  },
+  "Conjure Barrage": {
+    "translation": "Hérissement de projectiles",
+    "source": "human"
+  },
+  "Conjure Celestial": {
+    "translation": "Invocation de céleste",
+    "source": "human"
+  },
+  "Conjure Elemental": {
+    "translation": "Invocation d'élémentaire",
+    "source": "human"
+  },
+  "Conjure Fey": {
+    "translation": "Invocation de fée",
+    "source": "human"
+  },
+  "Conjure Minor Elementals": {
+    "translation": "Invocation d'élémentaires mineurs",
+    "source": "human"
+  },
+  "Conjure Shadows": {
+    "translation": "Invocation d'ombres",
+    "source": "human"
+  },
+  "Conjure Volley": {
+    "translation": "Invocation de volée",
+    "source": "human"
+  },
+  "Conjure Woodland Beings": {
+    "translation": "Invocation d'êtres sylvestres",
+    "source": "human"
+  },
+  "Contact Other Plane": {
+    "translation": "Contact avec les plans",
+    "source": "human"
+  },
+  "Contagion": {
+    "translation": "Contagion",
+    "source": "human"
+  },
+  "Contingency": {
+    "translation": "Anticipation",
+    "source": "human"
+  },
+  "Continual Flame": {
+    "translation": "Flamme éternelle",
+    "source": "human"
+  },
+  "Control Flames": {
+    "translation": "Contrôle des flammes",
+    "source": "human"
+  },
+  "Control Water": {
+    "translation": "Contrôle de l'eau",
+    "source": "human"
+  },
+  "Control Weather": {
+    "translation": "Contrôle du climat",
+    "source": "human"
+  },
+  "Control Winds": {
+    "translation": "Contrôle des vents",
+    "source": "human"
+  },
+  "Cordon of Arrows": {
+    "translation": "Cordon de flèches",
+    "source": "human"
+  },
+  "Counterspell": {
+    "translation": "Contresort",
+    "source": "human"
+  },
+  "Create Bonfire": {
+    "translation": "Embrasement",
+    "source": "human"
+  },
+  "Create Food and Water": {
+    "translation": "Création de nourriture et d'eau",
+    "source": "human"
+  },
+  "Create Homunculus": {
+    "translation": "Création d'homoncule",
+    "source": "human"
+  },
+  "Create or Destroy Water": {
+    "translation": "Création ou destruction d'eau",
+    "source": "human"
+  },
+  "Create Undead": {
+    "translation": "Création de mort-vivant",
+    "source": "human"
+  },
+  "Creation": {
+    "translation": "Création",
+    "source": "human"
+  },
+  "Crown of Madness": {
+    "translation": "Couronne du dément",
+    "source": "human"
+  },
+  "Crown of Stars": {
+    "translation": "Couronne d'étoiles",
+    "source": "human"
+  },
+  "Crusader's Mantle": {
+    "translation": "Aura du croisé",
+    "source": "human"
+  },
+  "Cure Wounds": {
+    "translation": "Soins",
+    "source": "human"
+  },
+  "Dancing Lights": {
+    "translation": "Lumières dansantes",
+    "source": "human"
+  },
+  "Danse Macabre": {
+    "translation": "Danse macabre",
+    "source": "human"
+  },
+  "Darkness": {
+    "translation": "Ténèbres",
+    "source": "human"
+  },
+  "Darkvision": {
+    "translation": "Vision dans le noir",
+    "source": "human"
+  },
+  "Dawn": {
+    "translation": "Aube",
+    "source": "human"
+  },
+  "Daylight": {
+    "translation": "Lumière du jour",
+    "source": "human"
+  },
+  "Death Ward": {
+    "translation": "Protection contre la mort",
+    "source": "human"
+  },
+  "Delayed Blast Fireball": {
+    "translation": "Boule de feu à retardement",
+    "source": "human"
+  },
+  "Demiplane": {
+    "translation": "Demi-plan",
+    "source": "human"
+  },
+  "Destructive Wave": {
+    "translation": "Vague destructrice",
+    "source": "human"
+  },
+  "Detect Evil and Good": {
+    "translation": "Détection du mal et du bien",
+    "source": "human"
+  },
+  "Detect Magic": {
+    "translation": "Détection de la magie",
+    "source": "human"
+  },
+  "Detect Poison and Disease": {
+    "translation": "Détection du poison et des maladies",
+    "source": "human"
+  },
+  "Detect Thoughts": {
+    "translation": "Détection des pensées",
+    "source": "human"
+  },
+  "Dimension Door": {
+    "translation": "Porte dimensionnelle",
+    "source": "human"
+  },
+  "Disguise Self": {
+    "translation": "Déguisement",
+    "source": "human"
+  },
+  "Disintegrate": {
+    "translation": "Désintégration",
+    "source": "human"
+  },
+  "Dispel Evil and Good": {
+    "translation": "Dissipation du mal et du bien",
+    "source": "human"
+  },
+  "Dispel Magic": {
+    "translation": "Dissipation de la magie",
+    "source": "human"
+  },
+  "Dissonant Whispers": {
+    "translation": "Murmures dissonants",
+    "source": "human"
+  },
+  "Divination": {
+    "translation": "Divination",
+    "source": "human"
+  },
+  "Divine Favor": {
+    "translation": "Faveur divine",
+    "source": "human"
+  },
+  "Divine Word": {
+    "translation": "Parole divine",
+    "source": "human"
+  },
+  "Dominate Beast": {
+    "translation": "Domination d'animal",
+    "source": "human"
+  },
+  "Dominate Monster": {
+    "translation": "Domination de monstre",
+    "source": "human"
+  },
+  "Dominate Person": {
+    "translation": "Domination de personne",
+    "source": "human"
+  },
+  "Draconic Transformation": {
+    "translation": "Transformation draconique",
+    "source": "human"
+  },
+  "Dragon's Breath": {
+    "translation": "Souffle du dragon",
+    "source": "human"
+  },
+  "Drawmij's Instant Summons": {
+    "translation": "Convocations instantanées de Drawmij",
+    "source": "human"
+  },
+  "Dream": {
+    "translation": "Songe",
+    "source": "human"
+  },
+  "Dream of the Blue Veil": {
+    "translation": "Songe du voile bleu",
+    "source": "human"
+  },
+  "Druid Grove": {
+    "translation": "Bosquet des druides",
+    "source": "human"
+  },
+  "Druidcraft": {
+    "translation": "Druidisme",
+    "source": "human"
+  },
+  "Dust Devil": {
+    "translation": "Tourbillon de poussière",
+    "source": "human"
+  },
+  "Earth Tremor": {
+    "translation": "Secousse sismique",
+    "source": "human"
+  },
+  "Earthbind": {
+    "translation": "Attraction terrestre",
+    "source": "human"
+  },
+  "Earthquake": {
+    "translation": "Tremblement de terre",
+    "source": "human"
+  },
+  "Eldritch Blast": {
+    "translation": "Décharge occulte",
+    "source": "human"
+  },
+  "Elemental Bane": {
+    "translation": "Fléau élémentaire",
+    "source": "human"
+  },
+  "Elemental Missile": {
+    "translation": "Projectile élémentaire",
+    "source": "human"
+  },
+  "Elemental Weapon": {
+    "translation": "Arme élémentaire",
+    "source": "human"
+  },
+  "Enemies Abound": {
+    "translation": "Ennemis à foison",
+    "source": "human"
+  },
+  "Enervation": {
+    "translation": "Énervation",
+    "source": "human"
+  },
+  "Enhance Ability": {
+    "translation": "Amélioration de caractéristique",
+    "source": "human"
+  },
+  "Enlarge/Reduce": {
+    "translation": "Agrandissement/Rapetissement",
+    "source": "human"
+  },
+  "Ensnaring Strike": {
+    "translation": "Frappe piégeuse",
+    "source": "human"
+  },
+  "Entangle": {
+    "translation": "Enchevêtrement",
+    "source": "human"
+  },
+  "Enthrall": {
+    "translation": "Discours captivant",
+    "source": "human"
+  },
+  "Erupting Earth": {
+    "translation": "Éruption de terre",
+    "source": "human"
+  },
+  "Etherealness": {
+    "translation": "Forme éthérée",
+    "source": "human"
+  },
+  "Evard's Black Tentacles": {
+    "translation": "Tentacules noirs d'Evard",
+    "source": "human"
+  },
+  "Expeditious Retreat": {
+    "translation": "Repli expéditif",
+    "source": "human"
+  },
+  "Eyebite": {
+    "translation": "Mauvais oeil",
+    "source": "human"
+  },
+  "Fabricate": {
+    "translation": "Fabrication",
+    "source": "human"
+  },
+  "Faerie Fire": {
+    "translation": "Lueurs féeriques",
+    "source": "human"
+  },
+  "False Life": {
+    "translation": "Simulacre de vie",
+    "source": "human"
+  },
+  "Far Step": {
+    "translation": "Foulée dimensionnelle",
+    "source": "human"
+  },
+  "Fear": {
+    "translation": "Terreur",
+    "source": "human"
+  },
+  "Feather Fall": {
+    "translation": "Feuille morte",
+    "source": "human"
+  },
+  "Feeblemind": {
+    "translation": "Esprit faible",
+    "source": "human"
+  },
+  "Feign Death": {
+    "translation": "État cadavérique",
+    "source": "human"
+  },
+  "Find Familiar": {
+    "translation": "Appel de familier",
+    "source": "human"
+  },
+  "Find Greater Steed": {
+    "translation": "Appel de destrier supérieur",
+    "source": "human"
+  },
+  "Find Steed": {
+    "translation": "Appel de destrier",
+    "source": "human"
+  },
+  "Find the Path": {
+    "translation": "Orientation",
+    "source": "human"
+  },
+  "Find Traps": {
+    "translation": "Détection des pièges",
+    "source": "human"
+  },
+  "Finger of Death": {
+    "translation": "Doigt de mort",
+    "source": "human"
+  },
+  "Fire Bolt": {
+    "translation": "Trait de feu",
+    "source": "human"
+  },
+  "Fire Shield": {
+    "translation": "Bouclier de feu",
+    "source": "human"
+  },
+  "Fire Storm": {
+    "translation": "Tempête de feu",
+    "source": "human"
+  },
+  "Fireball": {
+    "translation": "Boule de feu",
+    "source": "human"
+  },
+  "Fizban's Platinum Shield": {
+    "translation": "Bouclier de platine de Fizban",
+    "source": "human"
+  },
+  "Flame Arrows": {
+    "translation": "Flèches enflammées",
+    "source": "human"
+  },
+  "Flame Blade": {
+    "translation": "Lame de feu",
+    "source": "human"
+  },
+  "Flame Strike": {
+    "translation": "Colonne de flamme",
+    "source": "human"
+  },
+  "Flaming Sphere": {
+    "translation": "Sphère de feu",
+    "source": "human"
+  },
+  "Flesh to Stone": {
+    "translation": "Pétrification",
+    "source": "human"
+  },
+  "Fly": {
+    "translation": "Vol",
+    "source": "human"
+  },
+  "Fog Cloud": {
+    "translation": "Nappe de brouillard",
+    "source": "human"
+  },
+  "Forbiddance": {
+    "translation": "Interdiction",
+    "source": "human"
+  },
+  "Forcecage": {
+    "translation": "Cage de force",
+    "source": "human"
+  },
+  "Foresight": {
+    "translation": "Prémonition",
+    "source": "human"
+  },
+  "Freedom of Movement": {
+    "translation": "Liberté de mouvement",
+    "source": "human"
+  },
+  "Friends": {
+    "translation": "Faux amis",
+    "source": "human"
+  },
+  "Frostbite": {
+    "translation": "Gelure",
+    "source": "human"
+  },
+  "Gaseous Form": {
+    "translation": "Forme gazeuse",
+    "source": "human"
+  },
+  "Gate": {
+    "translation": "Portail",
+    "source": "human"
+  },
+  "Geas": {
+    "translation": "Quête",
+    "source": "human"
+  },
+  "Gentle Repose": {
+    "translation": "Doux repos",
+    "source": "human"
+  },
+  "Giant Insect": {
+    "translation": "Insecte géant",
+    "source": "human"
+  },
+  "Glibness": {
+    "translation": "Bagou",
+    "source": "human"
+  },
+  "Globe of Invulnerability": {
+    "translation": "Globe d'invulnérabilité",
+    "source": "human"
+  },
+  "Glyph of Warding": {
+    "translation": "Glyphe de garde",
+    "source": "human"
+  },
+  "Goodberry": {
+    "translation": "Baies nourricières",
+    "source": "human"
+  },
+  "Grasping Vine": {
+    "translation": "Liane avide",
+    "source": "human"
+  },
+  "Grease": {
+    "translation": "Graisse",
+    "source": "human"
+  },
+  "Greater Invisibility": {
+    "translation": "Invisibilité suprême",
+    "source": "human"
+  },
+  "Greater Restoration": {
+    "translation": "Restauration suprême",
+    "source": "human"
+  },
+  "Green-Flame Blade": {
+    "translation": "Lame des flammes vertes",
+    "source": "human"
+  },
+  "Guardian of Faith": {
+    "translation": "Gardien de la foi",
+    "source": "human"
+  },
+  "Guardian of Nature": {
+    "translation": "Gardien de la nature",
+    "source": "human"
+  },
+  "Guards and Wards": {
+    "translation": "Protections et sceaux",
+    "source": "human"
+  },
+  "Guidance": {
+    "translation": "Assistance",
+    "source": "human"
+  },
+  "Guiding Bolt": {
+    "translation": "Rayon traçant",
+    "source": "human"
+  },
+  "Gust": {
+    "translation": "Saute de vent",
+    "source": "human"
+  },
+  "Gust of Wind": {
+    "translation": "Bourrasque",
+    "source": "human"
+  },
+  "Hail of Thorns": {
+    "translation": "Grêle d'épines",
+    "source": "human"
+  },
+  "Hallow": {
+    "translation": "Sanctification",
+    "source": "human"
+  },
+  "Hallucinatory Terrain": {
+    "translation": "Terrain hallucinatoire",
+    "source": "human"
+  },
+  "Harm": {
+    "translation": "Contamination",
+    "source": "human"
+  },
+  "Haste": {
+    "translation": "Hâte",
+    "source": "human"
+  },
+  "Heal": {
+    "translation": "Guérison",
+    "source": "human"
+  },
+  "Healing Spirit": {
+    "translation": "Esprit guérisseur",
+    "source": "human"
+  },
+  "Healing Word": {
+    "translation": "Mot de guérison",
+    "source": "human"
+  },
+  "Heat Metal": {
+    "translation": "Métal brûlant",
+    "source": "human"
+  },
+  "Hellish Rebuke": {
+    "translation": "Représailles infernales",
+    "source": "human"
+  },
+  "Heroes' Feast": {
+    "translation": "Festin des héros",
+    "source": "human"
+  },
+  "Heroism": {
+    "translation": "Héroïsme",
+    "source": "human"
+  },
+  "Hex": {
+    "translation": "Maléfice",
+    "source": "human"
+  },
+  "Hold Monster": {
+    "translation": "Immobilisation de monstre",
+    "source": "human"
+  },
+  "Hold Person": {
+    "translation": "Immobilisation de personne",
+    "source": "human"
+  },
+  "Holy Aura": {
+    "translation": "Aura sacrée",
+    "source": "human"
+  },
+  "Holy Weapon": {
+    "translation": "Arme sacrée",
+    "source": "human"
+  },
+  "Hunger of Hadar": {
+    "translation": "Voracité de Hadar",
+    "source": "human"
+  },
+  "Hunter's Mark": {
+    "translation": "Marque du chasseur",
+    "source": "human"
+  },
+  "Hypnotic Pattern": {
+    "translation": "Motif hypnotique",
+    "source": "human"
+  },
+  "Ice Knife": {
+    "translation": "Couteau de glace",
+    "source": "human"
+  },
+  "Ice Storm": {
+    "translation": "Tempête de grêle",
+    "source": "human"
+  },
+  "Identify": {
+    "translation": "Identification",
+    "source": "human"
+  },
+  "Illusory Dragon": {
+    "translation": "Dragon illusoire",
+    "source": "human"
+  },
+  "Illusory Script": {
+    "translation": "Texte illusoire",
+    "source": "human"
+  },
+  "Immolation": {
+    "translation": "Immolation ardente",
+    "source": "human"
+  },
+  "Imprisonment": {
+    "translation": "Emprisonnement",
+    "source": "human"
+  },
+  "Incendiary Cloud": {
+    "translation": "Nuage incendiaire",
+    "source": "human"
+  },
+  "Infernal Calling": {
+    "translation": "Assignation infernale",
+    "source": "human"
+  },
+  "Infestation": {
+    "translation": "Infestation",
+    "source": "human"
+  },
+  "Inflict Wounds": {
+    "translation": "Blessure",
+    "source": "human"
+  },
+  "Insect Plague": {
+    "translation": "Fléau d'insectes",
+    "source": "human"
+  },
+  "Intellect Fortress": {
+    "translation": "Forteresse mentale",
+    "source": "human"
+  },
+  "Investiture of Flame": {
+    "translation": "Sacre des flammes",
+    "source": "human"
+  },
+  "Investiture of Ice": {
+    "translation": "Sacre de la glace",
+    "source": "human"
+  },
+  "Investiture of Stone": {
+    "translation": "Sacre de la pierre",
+    "source": "human"
+  },
+  "Investiture of Wind": {
+    "translation": "Sacre du vent",
+    "source": "human"
+  },
+  "Invisibility": {
+    "translation": "Invisibilité",
+    "source": "human"
+  },
+  "Invulnerability": {
+    "translation": "Invulnérabilité",
+    "source": "human"
+  },
+  "Jump": {
+    "translation": "Saut",
+    "source": "human"
+  },
+  "Knock": {
+    "translation": "Déblocage",
+    "source": "human"
+  },
+  "Legend Lore": {
+    "translation": "Mythes et légendes",
+    "source": "human"
+  },
+  "Leomund's Secret Chest": {
+    "translation": "Coffre secret de Léomund",
+    "source": "human"
+  },
+  "Leomund's Tiny Hut": {
+    "translation": "Petite hutte de Léomund",
+    "source": "human"
+  },
+  "Lesser Restoration": {
+    "translation": "Restauration partielle",
+    "source": "human"
+  },
+  "Levitate": {
+    "translation": "Lévitation",
+    "source": "human"
+  },
+  "Life Transference": {
+    "translation": "Transfert de vie",
+    "source": "human"
+  },
+  "Light": {
+    "translation": "Lumière",
+    "source": "human"
+  },
+  "Lightning Arrow": {
+    "translation": "Flèche de foudre",
+    "source": "human"
+  },
+  "Lightning Bolt": {
+    "translation": "Éclair",
+    "source": "human"
+  },
+  "Lightning Lure": {
+    "translation": "Ferrage fulgurant",
+    "source": "human"
+  },
+  "Locate Animals or Plants": {
+    "translation": "Localisation d'animaux ou de plantes",
+    "source": "human"
+  },
+  "Locate Creature": {
+    "translation": "Localisation de créature",
+    "source": "human"
+  },
+  "Locate Object": {
+    "translation": "Localisation d'objet",
+    "source": "human"
+  },
+  "Longstrider": {
+    "translation": "Grande foulée",
+    "source": "human"
+  },
+  "Maddening Darkness": {
+    "translation": "Ténèbres oppressantes",
+    "source": "human"
+  },
+  "Maelstrom": {
+    "translation": "Maelström",
+    "source": "human"
+  },
+  "Mage Armor": {
+    "translation": "Armure du mage",
+    "source": "human"
+  },
+  "Mage Hand": {
+    "translation": "Main du mage",
+    "source": "human"
+  },
+  "Magic Circle": {
+    "translation": "Cercle magique",
+    "source": "human"
+  },
+  "Magic Jar": {
+    "translation": "Possession",
+    "source": "human"
+  },
+  "Magic Missile": {
+    "translation": "Projectile magique",
+    "source": "human"
+  },
+  "Magic Mouth": {
+    "translation": "Bouche magique",
+    "source": "human"
+  },
+  "Magic Stone": {
+    "translation": "Pierre magique",
+    "source": "human"
+  },
+  "Magic Weapon": {
+    "translation": "Arme magique",
+    "source": "human"
+  },
+  "Major Image": {
+    "translation": "Image majeure",
+    "source": "human"
+  },
+  "Mass Cure Wounds": {
+    "translation": "Soins de groupe",
+    "source": "human"
+  },
+  "Mass Heal": {
+    "translation": "Guérison de groupe",
+    "source": "human"
+  },
+  "Mass Healing Word": {
+    "translation": "Mot de guérison de groupe",
+    "source": "human"
+  },
+  "Mass Polymorph": {
+    "translation": "Métamorphose de groupe",
+    "source": "human"
+  },
+  "Mass Suggestion": {
+    "translation": "Suggestion de groupe",
+    "source": "human"
+  },
+  "Maximilian's Earthen Grasp": {
+    "translation": "Poigne terreuse de Maximilien",
+    "source": "human"
+  },
+  "Maze": {
+    "translation": "Dédale",
+    "source": "human"
+  },
+  "Meld into Stone": {
+    "translation": "Fusion dans la pierre",
+    "source": "human"
+  },
+  "Melf's Acid Arrow": {
+    "translation": "Flèche acide de Melf",
+    "source": "human"
+  },
+  "Melf's Minute Meteors": {
+    "translation": "Minuscules météores de Melf",
+    "source": "human"
+  },
+  "Mending": {
+    "translation": "Réparation",
+    "source": "human"
+  },
+  "Mental Prison": {
+    "translation": "Prison mentale",
+    "source": "human"
+  },
+  "Message": {
+    "translation": "Message",
+    "source": "human"
+  },
+  "Meteor Swarm": {
+    "translation": "Nuée de météores",
+    "source": "human"
+  },
+  "Mighty Fortress": {
+    "translation": "Forteresse majestueuse",
+    "source": "human"
+  },
+  "Mind Blank": {
+    "translation": "Esprit impénétrable",
+    "source": "human"
+  },
+  "Mind Sliver": {
+    "translation": "Piqûre mentale",
+    "source": "human"
+  },
+  "Mind Spike": {
+    "translation": "Épine mentale",
+    "source": "human"
+  },
+  "Minor Illusion": {
+    "translation": "Illusion mineure",
+    "source": "human"
+  },
+  "Mirage Arcane": {
+    "translation": "Mirage",
+    "source": "human"
+  },
+  "Mirror Image": {
+    "translation": "Image miroir",
+    "source": "human"
+  },
+  "Mislead": {
+    "translation": "Double illusoire",
+    "source": "human"
+  },
+  "Misty Step": {
+    "translation": "Foulée brumeuse",
+    "source": "human"
+  },
+  "Modify Memory": {
+    "translation": "Modification de mémoire",
+    "source": "human"
+  },
+  "Mold Earth": {
+    "translation": "Façonnage de la terre",
+    "source": "human"
+  },
+  "Moonbeam": {
+    "translation": "Rayon de lune",
+    "source": "human"
+  },
+  "Mordenkainen's Faithful Hound": {
+    "translation": "Chien de garde de Mordenkainen",
+    "source": "human"
+  },
+  "Mordenkainen's Magnificent Mansion": {
+    "translation": "Manoir somptueux de Mordenkainen",
+    "source": "human"
+  },
+  "Mordenkainen's Private Sanctum": {
+    "translation": "Sanctuaire privé de Mordenkainen",
+    "source": "human"
+  },
+  "Mordenkainen's Sword": {
+    "translation": "Épée de Mordenkainen",
+    "source": "human"
+  },
+  "Move Earth": {
+    "translation": "Glissement de terrain",
+    "source": "human"
+  },
+  "Nathair's Mischief": {
+    "translation": "Espièglerie de Nathair",
+    "source": "human"
+  },
+  "Negative Energy Flood": {
+    "translation": "Déluge d'énergie négative",
+    "source": "human"
+  },
+  "Nondetection": {
+    "translation": "Antidétection",
+    "source": "human"
+  },
+  "Nystul's Magic Aura": {
+    "translation": "Aura magique de Nystul",
+    "source": "human"
+  },
+  "Opposite Winds": {
+    "translation": "Vents contraires",
+    "source": "human"
+  },
+  "Otiluke's Freezing Sphere": {
+    "translation": "Sphère glacée d'Otiluke",
+    "source": "human"
+  },
+  "Otiluke's Resilient Sphere": {
+    "translation": "Sphère résiliente d'Otiluke",
+    "source": "human"
+  },
+  "Otto's Irresistible Dance": {
+    "translation": "Danse irrésistible d'Otto",
+    "source": "human"
+  },
+  "Pass without Trace": {
+    "translation": "Passage sans trace",
+    "source": "human"
+  },
+  "Passwall": {
+    "translation": "Passe-muraille",
+    "source": "human"
+  },
+  "Phantasmal Force": {
+    "translation": "Force fantasmagorique",
+    "source": "human"
+  },
+  "Phantasmal Killer": {
+    "translation": "Assassin imaginaire",
+    "source": "human"
+  },
+  "Phantom Steed": {
+    "translation": "Monture fantôme",
+    "source": "human"
+  },
+  "Planar Ally": {
+    "translation": "Allié planaire",
+    "source": "human"
+  },
+  "Planar Binding": {
+    "translation": "Entrave planaire",
+    "source": "human"
+  },
+  "Plane Shift": {
+    "translation": "Changement de plan",
+    "source": "human"
+  },
+  "Plant Growth": {
+    "translation": "Croissance végétale",
+    "source": "human"
+  },
+  "Poison Spray": {
+    "translation": "Bouffée de poison",
+    "source": "human"
+  },
+  "Polymorph": {
+    "translation": "Métamorphose",
+    "source": "human"
+  },
+  "Power Word Heal": {
+    "translation": "Mot de pouvoir guérisseur",
+    "source": "human"
+  },
+  "Power Word Kill": {
+    "translation": "Mot de pouvoir mortel",
+    "source": "human"
+  },
+  "Power Word Pain": {
+    "translation": "Mot de pouvoir douloureux",
+    "source": "human"
+  },
+  "Power Word Stun": {
+    "translation": "Mot de pouvoir étourdissant",
+    "source": "human"
+  },
+  "Prayer of Healing": {
+    "translation": "Prière de guérison",
+    "source": "human"
+  },
+  "Prestidigitation": {
+    "translation": "Prestidigitation",
+    "source": "human"
+  },
+  "Primal Savagery": {
+    "translation": "Sauvagerie primitive",
+    "source": "human"
+  },
+  "Primordial Ward": {
+    "translation": "Protection primordiale",
+    "source": "human"
+  },
+  "Prismatic Spray": {
+    "translation": "Embruns prismatiques",
+    "source": "human"
+  },
+  "Prismatic Wall": {
+    "translation": "Mur prismatique",
+    "source": "human"
+  },
+  "Produce Flame": {
+    "translation": "Flammes",
+    "source": "human"
+  },
+  "Programmed Illusion": {
+    "translation": "Illusion programmée",
+    "source": "human"
+  },
+  "Project Image": {
+    "translation": "Image projetée",
+    "source": "human"
+  },
+  "Protection from Energy": {
+    "translation": "Protection contre l'énergie",
+    "source": "human"
+  },
+  "Protection from Evil and Good": {
+    "translation": "Protection contre le mal et le bien",
+    "source": "human"
+  },
+  "Protection from Poison": {
+    "translation": "Protection contre le poison",
+    "source": "human"
+  },
+  "Psychic Scream": {
+    "translation": "Hurlement psychique",
+    "source": "human"
+  },
+  "Purify Food and Drink": {
+    "translation": "Purification de la nourriture et de l'eau",
+    "source": "human"
+  },
+  "Pyrotechnics": {
+    "translation": "Pyrotechnie",
+    "source": "human"
+  },
+  "Raise Dead": {
+    "translation": "Rappel à la vie",
+    "source": "human"
+  },
+  "Rary's Telepathic Bond": {
+    "translation": "Lien télépathique de Rary",
+    "source": "human"
+  },
+  "Raulothim's Psychic Lance": {
+    "translation": "Lance psychique de Raulothim",
+    "source": "human"
+  },
+  "Ray of Enfeeblement": {
+    "translation": "Rayon affaiblissant",
+    "source": "human"
+  },
+  "Ray of Frost": {
+    "translation": "Rayon de givre",
+    "source": "human"
+  },
+  "Ray of Sickness": {
+    "translation": "Rayon empoisonné",
+    "source": "human"
+  },
+  "Regenerate": {
+    "translation": "Régénération",
+    "source": "human"
+  },
+  "Reincarnate": {
+    "translation": "Réincarnation",
+    "source": "human"
+  },
+  "Remove Curse": {
+    "translation": "Délivrance des malédictions",
+    "source": "human"
+  },
+  "Resistance": {
+    "translation": "Résistance",
+    "source": "human"
+  },
+  "Resurrection": {
+    "translation": "Résurrection",
+    "source": "human"
+  },
+  "Reverse Gravity": {
+    "translation": "Inversion de la gravité",
+    "source": "human"
+  },
+  "Revivify": {
+    "translation": "Retour à la vie",
+    "source": "human"
+  },
+  "Rime's Binding Ice": {
+    "translation": "Entraves de givre",
+    "source": "human"
+  },
+  "Rope Trick": {
+    "translation": "Corde enchantée",
+    "source": "human"
+  },
+  "Sacred Flame": {
+    "translation": "Flamme sacrée",
+    "source": "human"
+  },
+  "Sanctuary": {
+    "translation": "Sanctuaire",
+    "source": "human"
+  },
+  "Scatter": {
+    "translation": "Dispersion",
+    "source": "human"
+  },
+  "Scorching Ray": {
+    "translation": "Rayon ardent",
+    "source": "human"
+  },
+  "Scrying": {
+    "translation": "Scrutation",
+    "source": "human"
+  },
+  "Searing Smite": {
+    "translation": "Châtiment calcinant",
+    "source": "human"
+  },
+  "See Invisibility": {
+    "translation": "Détection de l'invisibilité",
+    "source": "human"
+  },
+  "Seeming": {
+    "translation": "Apparence trompeuse",
+    "source": "human"
+  },
+  "Sending": {
+    "translation": "Communication à distance",
+    "source": "human"
+  },
+  "Sequester": {
+    "translation": "Dissimulation suprême",
+    "source": "human"
+  },
+  "Shadow Blade": {
+    "translation": "Lame d'ombres",
+    "source": "human"
+  },
+  "Shadow of Moil": {
+    "translation": "Ombre d'égarement",
+    "source": "human"
+  },
+  "Shape Water": {
+    "translation": "Façonnage de l'eau",
+    "source": "human"
+  },
+  "Shapechange": {
+    "translation": "Changement de forme",
+    "source": "human"
+  },
+  "Shatter": {
+    "translation": "Fracassement",
+    "source": "human"
+  },
+  "Shield": {
+    "translation": "Bouclier",
+    "source": "human"
+  },
+  "Shield of Faith": {
+    "translation": "Bouclier de la foi",
+    "source": "human"
+  },
+  "Shillelagh": {
+    "translation": "Crosse des druides",
+    "source": "human"
+  },
+  "Shocking Grasp": {
+    "translation": "Poigne électrique",
+    "source": "human"
+  },
+  "Sickening Radiance": {
+    "translation": "Rayonnement écoeurant",
+    "source": "human"
+  },
+  "Silence": {
+    "translation": "Silence",
+    "source": "human"
+  },
+  "Silent Image": {
+    "translation": "Image silencieuse",
+    "source": "human"
+  },
+  "Simulacrum": {
+    "translation": "Simulacre",
+    "source": "human"
+  },
+  "Skill Empowerment": {
+    "translation": "Amélioration de compétences",
+    "source": "human"
+  },
+  "Skywrite": {
+    "translation": "Libellé aérien",
+    "source": "human"
+  },
+  "Sleep": {
+    "translation": "Sommeil",
+    "source": "human"
+  },
+  "Sleet Storm": {
+    "translation": "Tempête de neige",
+    "source": "human"
+  },
+  "Slow": {
+    "translation": "Lenteur",
+    "source": "human"
+  },
+  "Snare": {
+    "translation": "Collet",
+    "source": "human"
+  },
+  "Snilloc's Snowball Swarm": {
+    "translation": "Nuée de boules de neige de Snilloc",
+    "source": "human"
+  },
+  "Soul Cage": {
+    "translation": "Cage des âmes",
+    "source": "human"
+  },
+  "Spare the Dying": {
+    "translation": "Stabilisation",
+    "source": "human"
+  },
+  "Speak with Animals": {
+    "translation": "Communication avec les animaux",
+    "source": "human"
+  },
+  "Speak with Dead": {
+    "translation": "Communication avec les morts",
+    "source": "human"
+  },
+  "Speak with Plants": {
+    "translation": "Communication avec les plantes",
+    "source": "human"
+  },
+  "Spider Climb": {
+    "translation": "Pattes d'araignée",
+    "source": "human"
+  },
+  "Spike Growth": {
+    "translation": "Croissance d'épines",
+    "source": "human"
+  },
+  "Spirit Guardians": {
+    "translation": "Esprits gardiens",
+    "source": "human"
+  },
+  "Spirit Shroud": {
+    "translation": "Linceul spirituel",
+    "source": "human"
+  },
+  "Spiritual Weapon": {
+    "translation": "Arme spirituelle",
+    "source": "human"
+  },
+  "Staggering Smite": {
+    "translation": "Châtiment débilitant",
+    "source": "human"
+  },
+  "Steel Wind Strike": {
+    "translation": "Frappe du vent d'acier",
+    "source": "human"
+  },
+  "Stinking Cloud": {
+    "translation": "Nuage nauséabond",
+    "source": "human"
+  },
+  "Stone Shape": {
+    "translation": "Façonnage de la pierre",
+    "source": "human"
+  },
+  "Stoneskin": {
+    "translation": "Peau de pierre",
+    "source": "human"
+  },
+  "Storm of Vengeance": {
+    "translation": "Tempête vengeresse",
+    "source": "human"
+  },
+  "Storm Sphere": {
+    "translation": "Sphère de tempête",
+    "source": "human"
+  },
+  "Suggestion": {
+    "translation": "Suggestion",
+    "source": "human"
+  },
+  "Summon Aberration": {
+    "translation": "Convocation d'aberration",
+    "source": "human"
+  },
+  "Summon Beast": {
+    "translation": "Convocation de bête",
+    "source": "human"
+  },
+  "Summon Celestial": {
+    "translation": "Convocation de céleste",
+    "source": "human"
+  },
+  "Summon Construct": {
+    "translation": "Convocation d'artificiel",
+    "source": "human"
+  },
+  "Summon Draconic Spirit": {
+    "translation": "Convocation d'esprit draconique",
+    "source": "human"
+  },
+  "Summon Elemental": {
+    "translation": "Convocation d'élémentaire",
+    "source": "human"
+  },
+  "Summon Fey": {
+    "translation": "Convocation de fée",
+    "source": "human"
+  },
+  "Summon Fiend": {
+    "translation": "Convocation de fiélon",
+    "source": "human"
+  },
+  "Summon Greater Demon": {
+    "translation": "Convocation de démon majeur",
+    "source": "human"
+  },
+  "Summon Lesser Demons": {
+    "translation": "Convocation de démons mineurs",
+    "source": "human"
+  },
+  "Summon Shadowspawn": {
+    "translation": "Convocation d'ombreux",
+    "source": "human"
+  },
+  "Summon Undead": {
+    "translation": "Convocation de mort-vivant",
+    "source": "human"
+  },
+  "Sunbeam": {
+    "translation": "Rayon de soleil",
+    "source": "human"
+  },
+  "Sunburst": {
+    "translation": "Éclat du soleil",
+    "source": "human"
+  },
+  "Swift Quiver": {
+    "translation": "Vif carquois",
+    "source": "human"
+  },
+  "Sword Burst": {
+    "translation": "Éruption de lames",
+    "source": "human"
+  },
+  "Symbol": {
+    "translation": "Symbole",
+    "source": "human"
+  },
+  "Synaptic Static": {
+    "translation": "Perturbations synaptiques",
+    "source": "human"
+  },
+  "Tasha's Caustic Brew": {
+    "translation": "Mixture caustique de Tasha",
+    "source": "human"
+  },
+  "Tasha's Hideous Laughter": {
+    "translation": "Fou rire de Tasha",
+    "source": "human"
+  },
+  "Tasha's Mind Whip": {
+    "translation": "Fouet mental de Tasha",
+    "source": "human"
+  },
+  "Tasha's Otherworldly Guise": {
+    "translation": "Costume d'Outremonde de Tasha",
+    "source": "human"
+  },
+  "Telekinesis": {
+    "translation": "Télékinésie",
+    "source": "human"
+  },
+  "Telepathy": {
+    "translation": "Télépathie",
+    "source": "human"
+  },
+  "Teleport": {
+    "translation": "Téléportation",
+    "source": "human"
+  },
+  "Teleportation Circle": {
+    "translation": "Cercle de téléportation",
+    "source": "human"
+  },
+  "Temple of the Gods": {
+    "translation": "Temple des dieux",
+    "source": "human"
+  },
+  "Tenser's Floating Disk": {
+    "translation": "Disque flottant de Tenser",
+    "source": "human"
+  },
+  "Tenser's Transformation": {
+    "translation": "Transformation de Tenser",
+    "source": "human"
+  },
+  "Thaumaturgy": {
+    "translation": "Thaumaturgie",
+    "source": "human"
+  },
+  "Thorn Whip": {
+    "translation": "Fouet épineux",
+    "source": "human"
+  },
+  "Thunder Step": {
+    "translation": "Foulée tonitruante",
+    "source": "human"
+  },
+  "Thunderclap": {
+    "translation": "Coup de tonnerre",
+    "source": "human"
+  },
+  "Thunderous Smite": {
+    "translation": "Châtiment tonitruant",
+    "source": "human"
+  },
+  "Thunderwave": {
+    "translation": "Vague tonnante",
+    "source": "human"
+  },
+  "Tidal Wave": {
+    "translation": "Raz-de-marée",
+    "source": "human"
+  },
+  "Time Stop": {
+    "translation": "Arrêt du temps",
+    "source": "human"
+  },
+  "Tiny Servant": {
+    "translation": "Serviteur miniature",
+    "source": "human"
+  },
+  "Toll the Dead": {
+    "translation": "Glas",
+    "source": "human"
+  },
+  "Tongues": {
+    "translation": "Don des langues",
+    "source": "human"
+  },
+  "Transmute Rock": {
+    "translation": "Transmutation de la pierre",
+    "source": "human"
+  },
+  "Transport via Plants": {
+    "translation": "Voie végétale",
+    "source": "human"
+  },
+  "Tree Stride": {
+    "translation": "Passage par les arbres",
+    "source": "human"
+  },
+  "True Polymorph": {
+    "translation": "Métamorphose suprême",
+    "source": "human"
+  },
+  "True Resurrection": {
+    "translation": "Résurrection suprême",
+    "source": "human"
+  },
+  "True Seeing": {
+    "translation": "Vision suprême",
+    "source": "human"
+  },
+  "True Strike": {
+    "translation": "Coup au but",
+    "source": "human"
+  },
+  "Tsunami": {
+    "translation": "Tsunami",
+    "source": "human"
+  },
+  "Unseen Servant": {
+    "translation": "Serviteur invisible",
+    "source": "human"
+  },
+  "Vampiric Touch": {
+    "translation": "Caresse du vampire",
+    "source": "human"
+  },
+  "Vicious Mockery": {
+    "translation": "Moquerie cruelle",
+    "source": "human"
+  },
+  "Vitriolic Sphere": {
+    "translation": "Sphère de vitriol",
+    "source": "human"
+  },
+  "Wall of Fire": {
+    "translation": "Mur de feu",
+    "source": "human"
+  },
+  "Wall of Force": {
+    "translation": "Mur de force",
+    "source": "human"
+  },
+  "Wall of Ice": {
+    "translation": "Mur de glace",
+    "source": "human"
+  },
+  "Wall of Light": {
+    "translation": "Mur de lumière",
+    "source": "human"
+  },
+  "Wall of Sand": {
+    "translation": "Mur de sable",
+    "source": "human"
+  },
+  "Wall of Stone": {
+    "translation": "Mur de pierre",
+    "source": "human"
+  },
+  "Wall of Thorns": {
+    "translation": "Mur d'épines",
+    "source": "human"
+  },
+  "Wall of Water": {
+    "translation": "Mur d'eau",
+    "source": "human"
+  },
+  "Warding Bond": {
+    "translation": "Lien de protection",
+    "source": "human"
+  },
+  "Warding Wind": {
+    "translation": "Vent protecteur",
+    "source": "human"
+  },
+  "Water Breathing": {
+    "translation": "Respiration aquatique",
+    "source": "human"
+  },
+  "Water Walk": {
+    "translation": "Marche sur l'onde",
+    "source": "human"
+  },
+  "Watery Sphere": {
+    "translation": "Sphère aqueuse",
+    "source": "human"
+  },
+  "Web": {
+    "translation": "Toile d'araignée",
+    "source": "human"
+  },
+  "Weird": {
+    "translation": "Ennemi subconscient",
+    "source": "human"
+  },
+  "Whirlwind": {
+    "translation": "Tourbillon",
+    "source": "human"
+  },
+  "Wind Walk": {
+    "translation": "Vent divin",
+    "source": "human"
+  },
+  "Wind Wall": {
+    "translation": "Mur de vent",
+    "source": "human"
+  },
+  "Wish": {
+    "translation": "Souhait",
+    "source": "human"
+  },
+  "Witch Bolt": {
+    "translation": "Trait ensorcelé",
+    "source": "human"
+  },
+  "Word of Radiance": {
+    "translation": "Mot de radiance",
+    "source": "human"
+  },
+  "Word of Recall": {
+    "translation": "Mot de retour",
+    "source": "human"
+  },
+  "Wrath of Nature": {
+    "translation": "Fureur de la nature",
+    "source": "human"
+  },
+  "Wrathful Smite": {
+    "translation": "Châtiment courroucé",
+    "source": "human"
+  },
+  "Zephyr Strike": {
+    "translation": "Frappe du zéphyr",
+    "source": "human"
+  },
+  "Zone of Truth": {
+    "translation": "Zone de vérité",
+    "source": "human"
+  }
+}

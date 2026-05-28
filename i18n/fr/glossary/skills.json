@@ -1,0 +1,16 @@
+{
+  "Arcana": {
+    "translation": "Arcanes",
+    "source": "llm",
+    "model": "ollama:qwen3.6:35b-mlx",
+    "translated_at": "2026-05-28T10:21:11+00:00",
+    "notes": "auto-filled during translation; review"
+  },
+  "History": {
+    "translation": "Histoire",
+    "source": "llm",
+    "model": "ollama:qwen3.6:35b-mlx",
+    "translated_at": "2026-05-28T10:21:11+00:00",
+    "notes": "auto-filled during translation; review"
+  }
+}

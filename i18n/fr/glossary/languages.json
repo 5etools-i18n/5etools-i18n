@@ -1,0 +1,38 @@
+{
+  "Celestial": {
+    "translation": "Céleste",
+    "source": "human"
+  },
+  "Deep Speech": {
+    "translation": "Profond",
+    "source": "human"
+  },
+  "Dwarvish": {
+    "translation": "Nain",
+    "source": "human"
+  },
+  "Elvish": {
+    "translation": "Elfique",
+    "source": "human"
+  },
+  "Giant": {
+    "translation": "Ogres, giants",
+    "source": "human"
+  },
+  "Gnomish": {
+    "translation": "Gnome",
+    "source": "human"
+  },
+  "Infernal": {
+    "translation": "Infernal",
+    "source": "human"
+  },
+  "Sylvan": {
+    "translation": "Sylvestre",
+    "source": "human"
+  },
+  "Undercommon": {
+    "translation": "Commun des profondeurs",
+    "source": "human"
+  }
+}

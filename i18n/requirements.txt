@@ -1,0 +1,4 @@
+PyYAML>=6.0
+requests>=2.31
+# Optional — only needed if `translator.backend: anthropic` is set in config.yml
+anthropic>=0.34

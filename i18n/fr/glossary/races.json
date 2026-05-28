@@ -1,0 +1,414 @@
+{
+  "Aarakocra": {
+    "translation": "Aarakocra",
+    "source": "human"
+  },
+  "Aasimar": {
+    "translation": "Aasimar",
+    "source": "human"
+  },
+  "Air Genasi": {
+    "translation": "Génasi de l'air",
+    "source": "human"
+  },
+  "Astral Elf": {
+    "translation": "Elfe astral",
+    "source": "human"
+  },
+  "Autognome": {
+    "translation": "Autognome",
+    "source": "human"
+  },
+  "Beasthide": {
+    "translation": "Peau de bête",
+    "source": "human"
+  },
+  "Bugbear": {
+    "translation": "Gobelours",
+    "source": "human"
+  },
+  "Centaur": {
+    "translation": "Centaure",
+    "source": "human"
+  },
+  "Changeling": {
+    "translation": "Changelin",
+    "source": "human"
+  },
+  "Chromatic": {
+    "translation": "Chromatique",
+    "source": "human"
+  },
+  "Dark Elf/Drow": {
+    "translation": "Elfe noir/Drow",
+    "source": "human"
+  },
+  "Deep Gnome": {
+    "translation": "Gnome des profondeurs",
+    "source": "human"
+  },
+  "Dhampir": {
+    "translation": "Dhampire",
+    "source": "human"
+  },
+  "Draconblood": {
+    "translation": "Sangdragon",
+    "source": "human"
+  },
+  "Dragonborn": {
+    "translation": "Drakéide",
+    "source": "human"
+  },
+  "Dragonmark of detection": {
+    "translation": "Dracogramme de la détection",
+    "source": "human"
+  },
+  "Dragonmark of finding": {
+    "translation": "Dracogramme de la découverte",
+    "source": "human"
+  },
+  "Dragonmark of handling": {
+    "translation": "Dracogramme du dressage",
+    "source": "human"
+  },
+  "Dragonmark of healing": {
+    "translation": "Dracogramme de la guérison",
+    "source": "human"
+  },
+  "Dragonmark of hospitality": {
+    "translation": "Dracogramme de l'hospitalité",
+    "source": "human"
+  },
+  "Dragonmark of making": {
+    "translation": "Dracogramme de la création",
+    "source": "human"
+  },
+  "Dragonmark of passage": {
+    "translation": "Dracogramme du passage",
+    "source": "human"
+  },
+  "Dragonmark of scribing": {
+    "translation": "Dracogramme de l'écriture",
+    "source": "human"
+  },
+  "Dragonmark of sentinel": {
+    "translation": "Dracogramme de la sentinelle",
+    "source": "human"
+  },
+  "Dragonmark of shadow": {
+    "translation": "Dracogramme de l'ombre",
+    "source": "human"
+  },
+  "Dragonmark of storm": {
+    "translation": "Dracogramme de la tempête",
+    "source": "human"
+  },
+  "Dragonmark of warding": {
+    "translation": "Dracogramme de la protection",
+    "source": "human"
+  },
+  "Duergar": {
+    "translation": "Duergar",
+    "source": "human"
+  },
+  "Dwarf": {
+    "translation": "Nain",
+    "source": "human"
+  },
+  "Earth Genasi": {
+    "translation": "Génasi de la terre",
+    "source": "human"
+  },
+  "Eladrin": {
+    "translation": "Éladrin",
+    "source": "human"
+  },
+  "Elf": {
+    "translation": "Elfe",
+    "source": "human"
+  },
+  "Fairy": {
+    "translation": "Fadette",
+    "source": "human"
+  },
+  "Fallen": {
+    "translation": "Déchu",
+    "source": "human"
+  },
+  "Firbolg": {
+    "translation": "Firbolg",
+    "source": "human"
+  },
+  "Fire Genasi": {
+    "translation": "Génasi du feu",
+    "source": "human"
+  },
+  "Forest Gnome": {
+    "translation": "Gnome des forêts",
+    "source": "human"
+  },
+  "Gem": {
+    "translation": "Diamantin",
+    "source": "human"
+  },
+  "Genasi": {
+    "translation": "Génasi",
+    "source": "human"
+  },
+  "Genasi, Air": {
+    "translation": "Génasi de l'air",
+    "source": "human"
+  },
+  "Genasi, Earth": {
+    "translation": "Génasi de la terre",
+    "source": "human"
+  },
+  "Genasi, Fire": {
+    "translation": "Génasi du feu",
+    "source": "human"
+  },
+  "Genasi, Water": {
+    "translation": "Génasi de l'eau",
+    "source": "human"
+  },
+  "Ghostwise": {
+    "translation": "Sagespectre",
+    "source": "human"
+  },
+  "Giff": {
+    "translation": "Giff",
+    "source": "human"
+  },
+  "Gith": {
+    "translation": "Gith",
+    "source": "human"
+  },
+  "Githyanki": {
+    "translation": "Githyanki",
+    "source": "human"
+  },
+  "Githzerai": {
+    "translation": "Githzerai",
+    "source": "human"
+  },
+  "Gnome": {
+    "translation": "Gnome",
+    "source": "human"
+  },
+  "Goblin": {
+    "translation": "Gobelin",
+    "source": "human"
+  },
+  "Goliath": {
+    "translation": "Goliath",
+    "source": "human"
+  },
+  "Hadozee": {
+    "translation": "Hadozi",
+    "source": "human"
+  },
+  "Half-elf": {
+    "translation": "Demi-elfe",
+    "source": "human"
+  },
+  "Half-orc": {
+    "translation": "Demi-orc",
+    "source": "human"
+  },
+  "Halfling": {
+    "translation": "Halfelin",
+    "source": "human"
+  },
+  "Harengon": {
+    "translation": "Conil",
+    "source": "human"
+  },
+  "Hexblood": {
+    "translation": "Sang maudit",
+    "source": "human"
+  },
+  "High Elf": {
+    "translation": "Haut elfe",
+    "source": "human"
+  },
+  "Hill Dwarf": {
+    "translation": "Nain des collines",
+    "source": "human"
+  },
+  "Hobgoblin": {
+    "translation": "Hobgobelin",
+    "source": "human"
+  },
+  "Human": {
+    "translation": "Humain",
+    "source": "human"
+  },
+  "Kalashtar": {
+    "translation": "Kalashtar",
+    "source": "human"
+  },
+  "Kender": {
+    "translation": "Kender",
+    "source": "human"
+  },
+  "Kenku": {
+    "translation": "Kenku",
+    "source": "human"
+  },
+  "Kobold": {
+    "translation": "Kobold",
+    "source": "human"
+  },
+  "Leonin": {
+    "translation": "Léonin",
+    "source": "human"
+  },
+  "Lightfoot": {
+    "translation": "Pied-léger",
+    "source": "human"
+  },
+  "Lizardfolk": {
+    "translation": "Homme-lézard",
+    "source": "human"
+  },
+  "Longtooth": {
+    "translation": "Longues dents",
+    "source": "human"
+  },
+  "Lotusden Halfling": {
+    "translation": "Halfelin de l'antre du lotus",
+    "source": "human"
+  },
+  "Loxodon": {
+    "translation": "Loxodon",
+    "source": "human"
+  },
+  "Metallic": {
+    "translation": "Métallique",
+    "source": "human"
+  },
+  "Minotaur": {
+    "translation": "Minotaure",
+    "source": "human"
+  },
+  "Mountain Dwarf": {
+    "translation": "Nain des montagnes",
+    "source": "human"
+  },
+  "Orc": {
+    "translation": "Orc",
+    "source": "human"
+  },
+  "Owlin": {
+    "translation": "Hiboulin",
+    "source": "human"
+  },
+  "Pallid Elf": {
+    "translation": "Elfe pâle",
+    "source": "human"
+  },
+  "Plasmoid": {
+    "translation": "Plasmoïde",
+    "source": "human"
+  },
+  "Protector": {
+    "translation": "Protecteur",
+    "source": "human"
+  },
+  "Ravenite": {
+    "translation": "Ravenite",
+    "source": "human"
+  },
+  "Reborn": {
+    "translation": "Ressuscité",
+    "source": "human"
+  },
+  "Rock Gnome": {
+    "translation": "Gnome des roches",
+    "source": "human"
+  },
+  "Satyr": {
+    "translation": "Satyre",
+    "source": "human"
+  },
+  "Scourge": {
+    "translation": "Fléau",
+    "source": "human"
+  },
+  "Sea Elf": {
+    "translation": "Elfe des mers",
+    "source": "human"
+  },
+  "Shadar-kai": {
+    "translation": "Shadar-kai",
+    "source": "human"
+  },
+  "Shifter": {
+    "translation": "Féral",
+    "source": "human"
+  },
+  "Simic hybrid": {
+    "translation": "Hybride simic",
+    "source": "human"
+  },
+  "Stout": {
+    "translation": "Robuste",
+    "source": "human"
+  },
+  "Swiftstride": {
+    "translation": "Longue foulée",
+    "source": "human"
+  },
+  "Tabaxi": {
+    "translation": "Tabaxi",
+    "source": "human"
+  },
+  "Thri-kreen": {
+    "translation": "Thri-kreen",
+    "source": "human"
+  },
+  "Tiefling": {
+    "translation": "Tieffelin",
+    "source": "human"
+  },
+  "Tortle": {
+    "translation": "Torte",
+    "source": "human"
+  },
+  "Triton": {
+    "translation": "Triton",
+    "source": "human"
+  },
+  "Vedalken": {
+    "translation": "Vedalken",
+    "source": "human"
+  },
+  "Verdan": {
+    "translation": "Verdan",
+    "source": "human"
+  },
+  "Warforged": {
+    "translation": "Forgelier",
+    "source": "human"
+  },
+  "Water Genasi": {
+    "translation": "Génasi de l'eau",
+    "source": "human"
+  },
+  "Wildhunt": {
+    "translation": "Traque sauvage",
+    "source": "human"
+  },
+  "Wood Elf": {
+    "translation": "Elfe des bois",
+    "source": "human"
+  },
+  "Yuan-ti": {
+    "translation": "Yuan-ti",
+    "source": "human"
+  },
+  "Yuan-ti Pureblood": {
+    "translation": "Yuan-ti sang-pur",
+    "source": "human"
+  }
+}

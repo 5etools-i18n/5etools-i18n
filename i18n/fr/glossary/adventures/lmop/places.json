@@ -1,0 +1,22 @@
+{
+  "Cragmaw Castle": {
+    "translation": "Château des Cragmaw",
+    "source": "human"
+  },
+  "Cragmaw Hideout": {
+    "translation": "Cachette des Cragmaw",
+    "source": "human"
+  },
+  "Redbrand Hideout": {
+    "translation": "Cachette des Fers Rouges",
+    "source": "human"
+  },
+  "Ruins of Thundertree": {
+    "translation": "Ruines d'Arbrefoudre",
+    "source": "human"
+  },
+  "Wave Echo Cave": {
+    "translation": "Caverne du Ressac",
+    "source": "human"
+  }
+}

@@ -1,0 +1,435 @@
+# ======================================================================
+#  5etools tag policy
+# ======================================================================
+#
+#  This file is the single source of truth for how every 5etools `{@tag}`
+#  should be treated by:
+#
+#    - the translation agent  (scripts/translate.py)
+#    - the renderer fork      (js/render-i18n.js, planned)
+#
+#  ------------------------------------------------------------------
+#  Background — what is a 5etools tag?
+#  ------------------------------------------------------------------
+#
+#  5etools text uses inline tags like `{@spell Fireball|PHB}` or
+#  `{@i italic words}` to create hyperlinks and inline formatting.
+#  The renderer walks the string, splits on `{@...}` segments, and
+#  dispatches each tag to a handler (see `js/render.js`).
+#
+#  Every tag has this generic shape:
+#
+#      {@<tag> <payload>}
+#
+#  The payload, when present, is split on unescaped `|` characters
+#  (with `\|` as the escape) into a list of "slots":
+#
+#      {@<tag> slot0 | slot1 | slot2 | ... }
+#
+#  The MEANING of each slot depends entirely on the tag. Some slots
+#  are mechanical keys (used to compute URLs / lookups) and MUST
+#  NEVER be modified by translation. Some slots are prose (visible to
+#  the reader) and MUST be translated.
+#
+#  ------------------------------------------------------------------
+#  The four tag categories
+#  ------------------------------------------------------------------
+#
+#  We bucket every tag into exactly one of these categories. The
+#  category determines the high-level translation rule:
+#
+#    A — FORMATTING WRAPPER
+#        The tag wraps prose that should be translated as-is (with
+#        nested tags handled recursively). Examples: @b, @i, @note,
+#        @comic, @help.
+#        Translator action: recurse into the payload, translate
+#        whatever is there as prose.
+#
+#    B — MECHANICAL / NUMERIC / RIBBON
+#        The tag carries dice expressions, DCs, action ribbons, or
+#        other purely mechanical content. The renderer often emits
+#        English boilerplate around it ("Saving Throw:", "Hit:").
+#        Translator action: LEAVE THE TAG ALONE. Localization of the
+#        English ribbon belongs in the renderer fork, not in data.
+#
+#    C — CONTENT LINK
+#        The tag is a hyperlink to a content entry (spell, item,
+#        creature, feat, etc.). Payload schema:
+#            <name> | <source> | <displayText> | <extras...>
+#        Slots 0 and 1 (name, source) are SACRED — they compute the
+#        URL hash. Slot 2 (displayText) is prose: translate it if
+#        present; the agent may also inject it when French grammar
+#        requires an inflected form. Slots 3+ are mechanical extras.
+#
+#    D — LABELED LINK
+#        Like category C, but the FIRST slot is the visible label
+#        and later slots are mechanical (filter parameters, book IDs,
+#        chapter/section/number tuples, URLs). Examples: @filter,
+#        @book, @adventure, @link, @5etools.
+#        Translator action: translate slot 0 ONLY; leave the rest.
+#
+#  ------------------------------------------------------------------
+#  Schema for each entry in this file
+#  ------------------------------------------------------------------
+#
+#  Each tag is keyed by its name WITH the leading "@" (so it can be
+#  matched directly against the lexer output). Fields:
+#
+#      category:       A | B | C | D            (required)
+#      prose_slots:    [int, ...]               (slot indices that are prose)
+#      glossary_file:  "<filename>"             (category C only, optional)
+#                                               relative to glossary/<lang>/
+#      alias_of:       "@othertag"              (this tag behaves identically
+#                                               to another; saves duplication)
+#      notes:          "..."                    (free-text human note)
+#      special:        true                     (parsing is non-standard; see
+#                                               translator code for handling)
+#
+#  Default `prose_slots` if omitted:
+#      Category A: [0]   (the wrapped content)
+#      Category B: []    (nothing is prose)
+#      Category C: [2]   (the displayText slot)
+#      Category D: [0]   (the label slot)
+#
+#  ------------------------------------------------------------------
+#  Per-slot translation rules (for prose slots)
+#  ------------------------------------------------------------------
+#
+#  When translating a prose slot:
+#    - Translate it as natural language (apply glossary if relevant).
+#    - For category C: if the glossary has a translation for slot 0
+#      (the name) AND slot 2 is empty, the agent MAY leave slot 2
+#      empty and let the renderer fork resolve it. The agent SHOULD
+#      inject an inflected form into slot 2 if French grammar
+#      requires it (plural, capitalization, contracted article).
+#      See doc Q1 in our design discussion.
+#    - For category A wrappers with multiple prose slots (e.g. @tip,
+#      @footnote, @homebrew), translate each one independently.
+#
+#  ------------------------------------------------------------------
+#  Things this policy does NOT cover
+#  ------------------------------------------------------------------
+#
+#    - HTML-emitting renderer ribbons ("Hit:", "Saving Throw:", etc.)
+#      Those are generated by `render.js` at render time. They are
+#      localized in `js/render-i18n.js` (the renderer fork), not here.
+#
+#    - Parser tables (ability abbreviations str->Force, ordinals
+#      1st->1er, damage type lookups). Same — they live in the
+#      renderer fork's locale file.
+#
+#    - JSON structural keys (`name`, `source`, `entries`, etc.).
+#      Those are handled by the translator's field walker, not the
+#      tag policy. See scripts/translate.py.
+#
+# ======================================================================
+
+
+# ----------------------------------------------------------------------
+# CATEGORY A — Formatting wrappers
+# ----------------------------------------------------------------------
+# These tags wrap prose in an HTML element. The wrapped content is
+# always translatable. Most have a single prose slot (the wrapped
+# text). A few accept extra non-prose arguments after a pipe.
+# ----------------------------------------------------------------------
+formatting:
+
+  # --- Simple inline formatting (one prose slot) ---
+  "@b":             {category: A, notes: "Bold."}
+  "@bold":          {category: A, alias_of: "@b"}
+  "@i":             {category: A, notes: "Italic. Common in flavor text."}
+  "@italic":        {category: A, alias_of: "@i"}
+  "@s":             {category: A, notes: "Strikethrough."}
+  "@strike":        {category: A, alias_of: "@s"}
+  "@s2":            {category: A, notes: "Double strikethrough."}
+  "@strikeDouble":  {category: A, alias_of: "@s2"}
+  "@u":             {category: A, notes: "Underline."}
+  "@underline":     {category: A, alias_of: "@u"}
+  "@u2":            {category: A, notes: "Double underline."}
+  "@underlineDouble": {category: A, alias_of: "@u2"}
+  "@sup":           {category: A, notes: "Superscript."}
+  "@sub":           {category: A, notes: "Subscript."}
+  "@kbd":           {category: A, notes: "Keyboard input. Rare."}
+  "@code":          {category: A, notes: "Inline code. Rare."}
+  "@note":          {category: A, notes: "Muted/italic side-note. Common in stat blocks."}
+  "@comic":         {category: A, notes: "Comic styling. Adventure intros."}
+  "@comicH1":       {category: A, notes: "Comic heading level 1."}
+  "@comicH2":       {category: A, notes: "Comic heading level 2."}
+  "@comicH3":       {category: A, notes: "Comic heading level 3."}
+  "@comicH4":       {category: A, notes: "Comic heading level 4."}
+  "@comicNote":     {category: A, notes: "Comic side-note."}
+
+  # --- Wrappers with extra non-prose arguments (multi-slot) ---
+  # Format: {@tag <prose>|<non-prose>}.
+  # Only the prose slot(s) are translated.
+  "@color":
+    category: A
+    prose_slots: [0]
+    notes: |
+      Format: {@color <text>|<hex-or-CSS-color>}. Translate text only;
+      leave the color code intact.
+  "@highlight":
+    category: A
+    prose_slots: [0]
+    notes: |
+      Format: {@highlight <text>|<color>}. Same rule as @color.
+  "@style":
+    category: A
+    prose_slots: [0]
+    notes: |
+      Format: {@style <text>|<class-name>}. The class-name is a
+      stylesheet key (semicolon-separated). Don't translate it.
+  "@font":
+    category: A
+    prose_slots: [0]
+    notes: |
+      Format: {@font <text>|<font-declaration>}. Font ID/URL must
+      be preserved verbatim.
+
+  # --- Wrappers with TWO or more prose slots ---
+  "@tip":
+    category: A
+    prose_slots: [0, 1]
+    notes: |
+      Format: {@tip <visible-text>|<tooltip-text>}. BOTH slots are
+      prose and must be translated.
+  "@help":
+    category: A
+    prose_slots: [0, 1]
+    notes: |
+      Format: {@help <visible-text>|<tooltip-title>}. BOTH prose.
+      Note slot 1 may be empty.
+  "@footnote":
+    category: A
+    prose_slots: [0, 1, 2]
+    notes: |
+      Format: {@footnote <visible-text>|<footnote-body>|<optional-title>}.
+      All three slots are prose. Translate each.
+  "@homebrew":
+    category: A
+    prose_slots: [0, 1]
+    notes: |
+      Format: {@homebrew <new-text>|<old-text>}. BOTH prose.
+      Used to show a homebrew replacement; either side may be empty.
+
+
+# ----------------------------------------------------------------------
+# CATEGORY B — Mechanical / numeric / ribbon tags
+# ----------------------------------------------------------------------
+# Contents are dice expressions, ability score abbreviations, DCs,
+# numeric ordinals, or action ribbons rendered by the engine.
+#
+# The translator MUST NOT modify any slot of these tags. Localized
+# ribbon text ("Hit:", "Saving Throw:", "Failure:") is the renderer
+# fork's job, not the data translation's job.
+# ----------------------------------------------------------------------
+mechanical:
+
+  # --- Dice / roll mechanics ---
+  "@dice":          {category: B, notes: "e.g. {@dice 2d6}, {@dice 2d6+5|fire damage}. The second pipe slot can be a display label and is sometimes prose, but we treat it as mechanical (matches renderer)."}
+  "@autodice":      {category: B}
+  "@damage":        {category: B}
+  "@d20":           {category: B}
+  "@hit":           {category: B, notes: "Attack bonus e.g. {@hit +5}."}
+  "@chance":        {category: B}
+  "@coinflip":      {category: B}
+  "@recharge":      {category: B}
+  "@scaledice":     {category: B}
+  "@scaledamage":   {category: B}
+  "@ability":       {category: B, notes: "{@ability str 16} = 'Strength 16'. Renderer formats."}
+  "@savingThrow":   {category: B}
+  "@skillCheck":    {category: B}
+  "@initiative":    {category: B}
+  "@dc":            {category: B, notes: "{@dc 15} -> 'DC 15' rendered. The 'DC' literal is renderer-side, not data-side."}
+  "@dcYourSpellSave": {category: B}
+
+  # --- Attack / save / response ribbons (renderer emits English) ---
+  "@atk":           {category: B, notes: "Renders e.g. 'Melee Weapon Attack:'. Localize in renderer fork."}
+  "@atkr":          {category: B, alias_of: "@atk"}
+  "@h":             {category: B, notes: "Renders '<i>Hit:</i> '. Localize in renderer fork."}
+  "@m":             {category: B, notes: "Renders '<i>Miss:</i> '. Renderer fork."}
+  "@hom":           {category: B, notes: "Renders '<i>Hit or Miss:</i> '. Renderer fork."}
+  "@hitYourSpellAttack": {category: B}
+  "@actSave":       {category: B, notes: "Renders '<i>Strength Saving Throw:</i>'. Renderer fork."}
+  "@actSaveSuccess": {category: B}
+  "@actSaveFail":   {category: B}
+  "@actSaveFailBy": {category: B}
+  "@actSaveSuccessOrFail": {category: B}
+  "@actTrigger":    {category: B}
+  "@actResponse":   {category: B}
+
+  # --- Misc mechanical ---
+  "@unit":          {category: B, notes: "{@unit 30|foot|feet} - renderer picks sing/plural. Localize in renderer."}
+  "@area":          {category: B, special: true, notes: "{@area <text>|<area-id>} - hyperlink to adventure area. Slot 0 is display text BUT the area system uses it as both display and target. Treated mechanical to be safe."}
+  "@loader":        {category: B, special: true, notes: "Homebrew loader button. Always literal."}
+
+
+# ----------------------------------------------------------------------
+# CATEGORY C — Content link tags
+# ----------------------------------------------------------------------
+# Format: {@<tag> <name> | <source> | <displayText> | <extras...>}
+#
+#   slot 0 (name):        lookup key, SACRED, never modify.
+#   slot 1 (source):      book code (PHB, XPHB, MM...), SACRED.
+#   slot 2 (displayText): prose label shown to reader (translate or
+#                         inject inflection when grammar requires).
+#   slot 3+ (extras):     tag-specific mechanical args.
+#
+# `glossary_file` is the JSON file (relative to glossary/<lang>/)
+# that holds translations for slot 0. The renderer fork uses the
+# same file to resolve the display name at render time.
+# ----------------------------------------------------------------------
+content_links:
+
+  # --- Spells / items / creatures (highest volume) ---
+  "@spell":     {category: C, glossary_file: spells.json}
+  "@item":      {category: C, glossary_file: items.json}
+  "@creature":  {category: C, glossary_file: creatures.json, notes: "Extras may include 'scaled=<cr>' for scaled-up versions; preserve verbatim."}
+
+  # --- Conditions / statuses / diseases ---
+  # All three share one resolver page in 5etools. Use the same glossary file.
+  "@condition": {category: C, glossary_file: conditions.json}
+  "@status":    {category: C, glossary_file: conditions.json, notes: "Renders identically to @condition; same target page."}
+  "@disease":   {category: C, glossary_file: conditions.json, notes: "Renders identically to @condition; same target page."}
+
+  # --- Character building ---
+  "@background": {category: C, glossary_file: backgrounds.json}
+  "@race":       {category: C, glossary_file: races.json}
+  "@language":   {category: C, glossary_file: languages.json}
+  "@class":
+    category: C
+    glossary_file: classes.json
+    notes: |
+      Extras may include subclass + feature locators:
+        {@class Barbarian|PHB|berserker|XPHB|3-0}
+      Slot 2 (displayText) is still the prose slot. Slots 3-5 are
+      mechanical sub-references — preserve verbatim.
+  "@subclass":     {category: C, glossary_file: subclasses.json, notes: "Tag uses subclass shortName (e.g., 'Berserker'). Heading uses full name (e.g., 'Path of the Berserker'). Our glossary keys the full name; resolver can look up by shortName via a side-index built at load time."}
+  "@classFeature":    {category: C, glossary_file: class_features.json}
+  "@subclassFeature": {category: C, glossary_file: subclass_features.json}
+
+  # --- Optional features (warlock invocations, fighting styles, ...) ---
+  "@optfeature": {category: C, glossary_file: optional_features.json}
+
+  # --- Feats / actions / skills / senses ---
+  "@feat":   {category: C, glossary_file: feats.json}
+  "@action": {category: C, glossary_file: actions.json}
+  "@skill":  {category: C, glossary_file: skills.json, notes: "5etools faux-page; data still uses the standard name|source schema."}
+  "@sense":  {category: C, glossary_file: senses.json, notes: "Faux-page like @skill."}
+
+  # --- Item properties / masteries (faux-pages, no own data file) ---
+  "@itemProperty": {category: C, glossary_file: null, notes: "Faux-page. Glossary not yet seeded; rare in narrative prose."}
+  "@itemMastery":  {category: C, glossary_file: null, notes: "Faux-page (2024 weapon masteries). Rare in narrative prose."}
+
+  # --- World content ---
+  "@object":      {category: C, glossary_file: objects.json}
+  "@vehicle":     {category: C, glossary_file: vehicles.json}
+  "@vehupgrade":  {category: C, glossary_file: vehicles.json, notes: "Same target page as @vehicle."}
+  "@deity":       {category: C, glossary_file: deities.json, notes: "Schema includes pantheon: name|pantheon|source|displayText. Pantheon is mechanical, do not translate."}
+  "@trap":        {category: C, glossary_file: hazards.json}
+  "@hazard":      {category: C, glossary_file: hazards.json}
+  "@variantrule": {category: C, glossary_file: variantrules.json}
+  "@table":       {category: C, glossary_file: tables.json}
+  "@reward":      {category: C, glossary_file: rewards.json, notes: "Epic boons, supernatural gifts."}
+  "@boon":        {category: C, glossary_file: boons.json}
+  "@cult":        {category: C, glossary_file: boons.json, notes: "Same target page as @boon."}
+
+  # --- Less common entity types (no glossary yet — surface as gaps) ---
+  "@psionic":    {category: C, glossary_file: null, notes: "UA mystic content; rarely tagged."}
+  "@charoption": {category: C, glossary_file: null, notes: "Character options page."}
+  "@recipe":     {category: C, glossary_file: null}
+  "@crochet":    {category: C, glossary_file: null, notes: "Homecrafts patterns."}
+  "@deck":       {category: C, glossary_file: null, notes: "Card decks (Deck of Many Things, etc.)."}
+  "@facility":   {category: C, glossary_file: null, notes: "Bastion facilities (2024)."}
+  "@legroup":    {category: C, glossary_file: null, notes: "Legendary groups (rendered)."}
+  "@legendaryGroup":
+    category: C
+    glossary_file: null
+    alias_of: "@legroup"
+    notes: |
+      Appears only inside bestiary/template.json as an internal template
+      reference. Semantically identical to @legroup; treated as an alias.
+  # --- Cards (individual cards within a deck) ---
+  # Payload: <name>|<set>|<source>|<displayText>
+  # The displayText is at slot 3 (not slot 2 as in most content links).
+  "@card":
+    category: C
+    glossary_file: null
+    prose_slots: [3]
+    notes: |
+      Individual playing cards (Deck of Many Things, etc.). Slot 0 (name),
+      slot 1 (set), slot 2 (source) are mechanical; slot 3 is displayText.
+      ~544 occurrences in adventure data, mostly in CoS / DiP / ToA.
+
+  # --- Fluff variants (point to fluff data for the same name) ---
+  # The name slot matches the corresponding base entity. They render
+  # like normal links but to a 'fluff' faux-page.
+  "@creatureFluff": {category: C, glossary_file: creatures.json, notes: "Resolves the same name as @creature; reuse the creatures glossary."}
+  "@raceFluff":     {category: C, glossary_file: races.json, notes: "Reuses @race glossary."}
+  "@crochetFluff":  {category: C, glossary_file: null}
+
+  # --- Citations (metadata, not user-facing) ---
+  "@cite": {category: C, glossary_file: null, notes: "Citations to source material. Treated as mechanical."}
+
+  # --- Custom-schema link tags ---
+  # These don't follow name|source|displayText|extras. They have
+  # their own UID format and are handled specially by the translator.
+  "@quickref":
+    category: C
+    glossary_file: null
+    special: true
+    notes: |
+      Custom schema (DataUtil.quickreference.unpackUid):
+          {@quickref <name>|<source>|<level>|<displayText>|<hash>}
+      The display text is at slot 3 (not 2). The translator should
+      treat slot 3 as the prose slot, slots 0-2 + 4 as mechanical.
+
+
+# ----------------------------------------------------------------------
+# CATEGORY D — Labeled link tags
+# ----------------------------------------------------------------------
+# Format: {@<tag> <label> | <target-or-key> | <extras...>}
+#
+#   slot 0 (label):     the visible link text — PROSE, translate it.
+#   slot 1+ (target/extras): page IDs, hashes, filter parameters,
+#                            URLs — SACRED, never modify.
+#
+# These tags appear less often than category C but they DO contain
+# prose. Leaving them untranslated will leak English into French
+# prose, so they MUST be handled.
+# ----------------------------------------------------------------------
+labeled_links:
+
+  "@filter":
+    category: D
+    notes: |
+      Format: {@filter <label>|<page>|<filter1>|<filter2>...}
+      Example: {@filter Warlock spells|spells|class=Warlock|level=1;2}
+      Translate the label; the page and every filter spec must be
+      preserved exactly (they're query-string fragments).
+  "@link":
+    category: D
+    notes: |
+      Format: {@link <label>|<url>}. Slot 1 is a URL. Slot 0 is prose.
+  "@5etools":
+    category: D
+    notes: |
+      Format: {@5etools <label>|<page>|<hash>}. Internal page link.
+  "@5etoolsImg":
+    category: D
+    notes: |
+      Format: {@5etoolsImg <label>|<image-path>}.
+  "@5etoolsAudio":
+    category: D
+    notes: |
+      Format: {@5etoolsAudio <label>|<audio-path>}.
+  "@book":
+    category: D
+    notes: |
+      Format: {@book <label>|<bookId>|<chapter>|<section>|<number>}.
+      Translate the label; everything else is structural.
+  "@adventure":
+    category: D
+    notes: |
+      Format: {@adventure <label>|<advId>|<chapter>|<section>|<number>}.
+      Same handling as @book.

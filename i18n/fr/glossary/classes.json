@@ -1,0 +1,54 @@
+{
+  "Artificer": {
+    "translation": "Artificier",
+    "source": "human"
+  },
+  "Barbarian": {
+    "translation": "Barbare",
+    "source": "human"
+  },
+  "Bard": {
+    "translation": "Barde",
+    "source": "human"
+  },
+  "Cleric": {
+    "translation": "Clerc",
+    "source": "human"
+  },
+  "Druid": {
+    "translation": "Druide",
+    "source": "human"
+  },
+  "Fighter": {
+    "translation": "Guerrier",
+    "source": "human"
+  },
+  "Monk": {
+    "translation": "Moine",
+    "source": "human"
+  },
+  "Paladin": {
+    "translation": "Paladin",
+    "source": "human"
+  },
+  "Ranger": {
+    "translation": "Rôdeur",
+    "source": "human"
+  },
+  "Rogue": {
+    "translation": "Roublard",
+    "source": "human"
+  },
+  "Sorcerer": {
+    "translation": "Ensorceleur",
+    "source": "human"
+  },
+  "Warlock": {
+    "translation": "Occultiste",
+    "source": "human"
+  },
+  "Wizard": {
+    "translation": "Magicien",
+    "source": "human"
+  }
+}

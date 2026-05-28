@@ -1,0 +1,62 @@
+name: Build and Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "i18n/**"
+      - "js/render-i18n.js"
+      - "Dockerfile.i18n"
+      - ".github/workflows/deploy-cf-pages.yml"
+
+  # Allow manual trigger from the Actions tab
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: "Language code to build (e.g. fr)"
+        required: false
+        default: "fr"
+
+concurrency:
+  group: "cf-pages"
+  cancel-in-progress: true
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install -r i18n/requirements.txt
+
+      - name: Build site
+        env:
+          NITROADS_ID: ${{ secrets.NITROADS_ID }}
+        run: |
+          LANG="${{ github.event.inputs.lang || 'fr' }}"
+          python i18n/scripts/build_site.py \
+            --lang  "${LANG}" \
+            --out   dist/${LANG} \
+            --img-root "https://raw.githubusercontent.com/5etools-mirror-3/5etools-img/main/" \
+            --version "${{ github.sha }}"
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: >
+            pages deploy dist/${{ github.event.inputs.lang || 'fr' }}
+            --project-name=5etools-fr
+            --commit-dirty=true

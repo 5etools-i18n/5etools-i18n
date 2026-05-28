@@ -1,0 +1,334 @@
+{
+  "Actor": {
+    "translation": "Comédien",
+    "source": "human"
+  },
+  "Alert": {
+    "translation": "Vigilant",
+    "source": "human"
+  },
+  "Artificer Initiate": {
+    "translation": "Artificier en herbe",
+    "source": "human"
+  },
+  "Athlete": {
+    "translation": "Athlète",
+    "source": "human"
+  },
+  "Bountiful Luck": {
+    "translation": "Chance abondante",
+    "source": "human"
+  },
+  "Charger": {
+    "translation": "Expert de la charge",
+    "source": "human"
+  },
+  "Chef": {
+    "translation": "Chef cuisinier",
+    "source": "human"
+  },
+  "Crossbow Expert": {
+    "translation": "Maître-arbalétrier",
+    "source": "human"
+  },
+  "Crusher": {
+    "translation": "Broyeur",
+    "source": "human"
+  },
+  "Defensive Duelist": {
+    "translation": "Duelliste défensif",
+    "source": "human"
+  },
+  "Dragon Fear": {
+    "translation": "Peur du dragon",
+    "source": "human"
+  },
+  "Dragon Hide": {
+    "translation": "Cuir de dragon",
+    "source": "human"
+  },
+  "Drow High Magic": {
+    "translation": "Haute magie drow",
+    "source": "human"
+  },
+  "Dual Wielder": {
+    "translation": "Combattant à deux armes",
+    "source": "human"
+  },
+  "Dungeon Delver": {
+    "translation": "Explorateur de donjons",
+    "source": "human"
+  },
+  "Durable": {
+    "translation": "Gaillard",
+    "source": "human"
+  },
+  "Dwarf Fortitude": {
+    "translation": "Vigueur naine",
+    "source": "human"
+  },
+  "Eldritch Adept": {
+    "translation": "Adepte occulte",
+    "source": "human"
+  },
+  "Elemental Adept": {
+    "translation": "Adepte élémentaire",
+    "source": "human"
+  },
+  "Elven Accuracy": {
+    "translation": "Précision elfique",
+    "source": "human"
+  },
+  "Ember of the Fire Giant": {
+    "translation": "Embrasement du géant du feu",
+    "source": "human"
+  },
+  "Fade away": {
+    "translation": "Effacement",
+    "source": "human"
+  },
+  "Fey Teleportation": {
+    "translation": "Téléportation féerique",
+    "source": "human"
+  },
+  "Fey Touched": {
+    "translation": "Faveur des fées",
+    "source": "human"
+  },
+  "Fighting Initiate": {
+    "translation": "Combattant de talent",
+    "source": "human"
+  },
+  "Flames of Phlegethos": {
+    "translation": "Flammes de Phlégéthos",
+    "source": "human"
+  },
+  "Fury of the Frost Giant": {
+    "translation": "Fureur du géant du givre",
+    "source": "human"
+  },
+  "Gift of the Chromatic Dragon": {
+    "translation": "Don des dragons chromatiques",
+    "source": "human"
+  },
+  "Gift of the Gem Dragon": {
+    "translation": "Don des dragons diamantins",
+    "source": "human"
+  },
+  "Gift of the Metallic Dragon": {
+    "translation": "Don des dragons métalliques",
+    "source": "human"
+  },
+  "Grappler": {
+    "translation": "Empoigneur",
+    "source": "human"
+  },
+  "Great Weapon Master": {
+    "translation": "Cogneur lourd",
+    "source": "human"
+  },
+  "Guile of the Cloud Giant": {
+    "translation": "Ruse du géant des nuages",
+    "source": "human"
+  },
+  "Gunner": {
+    "translation": "Artilleur",
+    "source": "human"
+  },
+  "Healer": {
+    "translation": "Soigneur",
+    "source": "human"
+  },
+  "Heavily Armored": {
+    "translation": "Protection lourde",
+    "source": "human"
+  },
+  "Heavy Armor Master": {
+    "translation": "Maître des armures lourdes",
+    "source": "human"
+  },
+  "Infernal Constitution": {
+    "translation": "Constitution infernale",
+    "source": "human"
+  },
+  "Inspiring Leader": {
+    "translation": "Figure de proue",
+    "source": "human"
+  },
+  "Keen Mind": {
+    "translation": "Esprit affûté",
+    "source": "human"
+  },
+  "Keenness of the Stone Giant": {
+    "translation": "Ténacité du géant de pierre",
+    "source": "human"
+  },
+  "Lightly Armored": {
+    "translation": "Protection légère",
+    "source": "human"
+  },
+  "Linguist": {
+    "translation": "Linguiste",
+    "source": "human"
+  },
+  "Lucky": {
+    "translation": "Chanceux",
+    "source": "human"
+  },
+  "Mage Slayer": {
+    "translation": "Tueur de mages",
+    "source": "human"
+  },
+  "Magic Initiate": {
+    "translation": "Initié à la magie",
+    "source": "human"
+  },
+  "Martial Adept": {
+    "translation": "Adepte martial",
+    "source": "human"
+  },
+  "Medium Armor Master": {
+    "translation": "Maître des armures intermédiaires",
+    "source": "human"
+  },
+  "Metamagic Adept": {
+    "translation": "Adepte de métamagie",
+    "source": "human"
+  },
+  "Mobile": {
+    "translation": "Mobile",
+    "source": "human"
+  },
+  "Moderately Armored": {
+    "translation": "Protection intermédiaire",
+    "source": "human"
+  },
+  "Mounted Combatant": {
+    "translation": "Combattant monté",
+    "source": "human"
+  },
+  "Observant": {
+    "translation": "Observateur",
+    "source": "human"
+  },
+  "Orcish Fury": {
+    "translation": "Fureur orc",
+    "source": "human"
+  },
+  "Piercer": {
+    "translation": "Perforateur",
+    "source": "human"
+  },
+  "Poisoner": {
+    "translation": "Empoisonneur",
+    "source": "human"
+  },
+  "Polearm Master": {
+    "translation": "Maître d'hast",
+    "source": "human"
+  },
+  "Prodigy": {
+    "translation": "Prodige",
+    "source": "human"
+  },
+  "Resilient": {
+    "translation": "Résilient",
+    "source": "human"
+  },
+  "Ritual Caster": {
+    "translation": "Magie rituelle",
+    "source": "human"
+  },
+  "Rune Shaper": {
+    "translation": "Façonneur de runes",
+    "source": "human"
+  },
+  "Savage Attacker": {
+    "translation": "Agresseur sauvage",
+    "source": "human"
+  },
+  "Second Chance": {
+    "translation": "Deuxième chance",
+    "source": "human"
+  },
+  "Sentinel": {
+    "translation": "Sentinelle",
+    "source": "human"
+  },
+  "Shadow Touched": {
+    "translation": "Faveur des ombres",
+    "source": "human"
+  },
+  "Sharpshooter": {
+    "translation": "Tireur d'élite",
+    "source": "human"
+  },
+  "Shield Master": {
+    "translation": "Maître des boucliers",
+    "source": "human"
+  },
+  "Skill Expert": {
+    "translation": "Expert",
+    "source": "human"
+  },
+  "Skilled": {
+    "translation": "Doué",
+    "source": "human"
+  },
+  "Skulker": {
+    "translation": "Discret",
+    "source": "human"
+  },
+  "Slasher": {
+    "translation": "Trancheur",
+    "source": "human"
+  },
+  "Soul of the Storm Giant": {
+    "translation": "Esprit du géant des tempêtes",
+    "source": "human"
+  },
+  "Spell Sniper": {
+    "translation": "Artillerie magique",
+    "source": "human"
+  },
+  "Squat Nimbleness": {
+    "translation": "Trapu mais agile",
+    "source": "human"
+  },
+  "Strike of the Giants": {
+    "translation": "Frappe des géants",
+    "source": "human"
+  },
+  "Tavern Brawler": {
+    "translation": "Bagarreur de tavernes",
+    "source": "human"
+  },
+  "Telekinetic": {
+    "translation": "Télékinésiste",
+    "source": "human"
+  },
+  "Telepathic": {
+    "translation": "Télépathe",
+    "source": "human"
+  },
+  "Tough": {
+    "translation": "Robuste",
+    "source": "human"
+  },
+  "Vigor of the Hill Giant": {
+    "translation": "Vigueur du géant des collines",
+    "source": "human"
+  },
+  "War Caster": {
+    "translation": "Mage de guerre",
+    "source": "human"
+  },
+  "Weapon Master": {
+    "translation": "Maître d'armes",
+    "source": "human"
+  },
+  "Wood Elf Magic": {
+    "translation": "Magie des elfes sylvestres",
+    "source": "human"
+  }
+}

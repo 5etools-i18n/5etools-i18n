@@ -1,0 +1,149 @@
+{
+  "_meta": {
+    "internalCopies": [
+      "subclass",
+      "subclassFeature"
+    ]
+  },
+  "class": [],
+  "subclass": [
+    {
+      "name": "Domaine du savoir",
+      "shortName": "Savoir",
+      "source": "PHB",
+      "className": "Cleric",
+      "classSource": "PHB",
+      "page": 59,
+      "reprintedAs": [
+        "Knowledge|Cleric|XPHB|FRHoF"
+      ],
+      "edition": "classic",
+      "additionalSpells": [
+        {
+          "prepared": {
+            "1": [
+              "command",
+              "identify"
+            ],
+            "3": [
+              "augury",
+              "suggestion"
+            ],
+            "5": [
+              "nondetection",
+              "speak with dead"
+            ],
+            "7": [
+              "arcane eye",
+              "confusion"
+            ],
+            "9": [
+              "legend lore",
+              "scrying"
+            ]
+          }
+        }
+      ],
+      "subclassFeatures": [
+        "Knowledge Domain|Cleric||Knowledge||1",
+        "Channel Divinity: Knowledge of the Ages|Cleric||Knowledge||2",
+        "Channel Divinity: Read Thoughts|Cleric||Knowledge||6",
+        "Potent Spellcasting|Cleric||Knowledge||8",
+        "Blessed Strikes|Cleric||Knowledge||8|TCE",
+        "Visions of the Past|Cleric||Knowledge||17"
+      ]
+    }
+  ],
+  "classFeature": [
+    {
+      "name": "Domaine divin",
+      "source": "PHB",
+      "page": 56,
+      "srd": true,
+      "basicRules": true,
+      "className": "Cleric",
+      "classSource": "PHB",
+      "level": 1,
+      "entries": [
+        "Choisissez un domaine lié à votre divinité dans la liste des domaines disponibles. Chaque domaine est détaillé dans sa propre caractéristique, et chacun fournit des exemples de divinités qui lui sont associées.Votre choix vous octroie les sorts de domaine et autres caractéristiques lorsque vous le choisissez dès le premier niveau. Il vous octroie également des moyens supplémentaires pour utiliser la Canalisation Divine lorsque vous obtenez cette caractéristique au 2ᵉ niveau, ainsi que des avantages additionnels aux niveaux 6ᵉ, 8ᵉ et 17ᵉ.",
+        {
+          "type": "entries",
+          "name": "Sorts de Domaine",
+          "entries": [
+            "Chaque domaine possède une liste de sorts — ses sorts de domaine — que vous obtenez aux niveaux de clerc indiqués dans la description du domaine. Une fois qu'un sort de domaine est acquis, il reste toujours préparé et ne compte pas parmi le nombre maximal de sorts que vous pouvez préparer chaque jour.",
+            "Si vous possédez un sort de domaine qui n'apparaît pas sur la liste des sorts de clerc, le sort reste néanmoins considéré comme un sort de clerc pour vous."
+          ]
+        }
+      ]
+    }
+  ],
+  "subclassFeature": [
+    {
+      "name": "Domaine du savoir",
+      "source": "PHB",
+      "page": 59,
+      "className": "Cleric",
+      "classSource": "PHB",
+      "subclassShortName": "Knowledge",
+      "subclassSource": "PHB",
+      "level": 1,
+      "entries": [
+        "Les dieux du savoir — dont {@deity Oghma}, {@deity Boccob|Greyhawk}, {@deity Gilean|Dragonlance}, {@deity Aureon|Eberron}, et {@deity Thoth|Egyptian} — accordent une valeur suprême à l'apprentissage et la compréhension.Certains enseignent que le savoir doit être recueilli et partagé dans les bibliothèques et universités, ou promeuvent la connaissance pratique des métiers et inventions.Some deities hoard knowledge and keep its secrets to themselves. Et certains promettent à leurs fidèles qu'ils acquerront un pouvoir considérable s'ils dévoilent les secrets du Multivers.Les fidèles de ces dieux étudient la connaissance ésotérique, collectionnent les anciens grimoires, explorent les lieux secrets de la terre et apprennent autant qu'ils le peuvent.Certains dieux du savoir promeuvent la connaissance pratique des métiers et de l'invention, y compris les divinités forgeron comme {@deity Gond}, {@deity Reorx|Dragonlance}, {@deity Onatar|Eberron}, {@deity Moradin|Nonhuman}, {@deity Hephaestus|Greek}, et {@deity Goibhniu|Celtic}.",
+        "À chaque niveau de clerc indiqué, vous ajoutez les sorts listés aux sorts que vous avez préparés.",
+        {
+          "type": "table",
+          "caption": "Sorts de Domaine du savoir",
+          "colLabels": [
+            "Niveau de Clerc",
+            "sorts"
+          ],
+          "colStyles": [
+            "col-2 text-center",
+            "col-10"
+          ],
+          "rows": [
+            [
+              "1er",
+              "{@spell command}, {@spell identify}"
+            ],
+            [
+              "3ème",
+              "{@spell augury}, {@spell suggestion}"
+            ],
+            [
+              "5ème",
+              "{@spell nondetection}, {@spell speak with dead}"
+            ],
+            [
+              "7ème",
+              "{@spell arcane eye}, {@spell confusion}"
+            ],
+            [
+              "9ème",
+              "{@spell legend lore}, {@spell scrying}"
+            ]
+          ]
+        },
+        {
+          "type": "refSubclassFeature",
+          "subclassFeature": "Blessings of Knowledge|Cleric||Knowledge||1"
+        }
+      ]
+    },
+    {
+      "name": "Bienfaits de la Connaissance",
+      "source": "PHB",
+      "page": 59,
+      "className": "Cleric",
+      "classSource": "PHB",
+      "subclassShortName": "Knowledge",
+      "subclassSource": "PHB",
+      "level": 1,
+      "header": 1,
+      "entries": [
+        "Au premier niveau, vous apprenez deux langues de votre choix. De plus, vous devenez maîtrisé dans le choix de deux des compétences suivantes : {@skill Arcana}, {@skill History}, {@skill Nature}, ou {@skill Religion}.",
+        "Votre bonus de maîtrise est doublé pour tout test de caractéristique que vous effectuez en utilisant l'une ou l'autre de ces compétences."
+      ]
+    }
+  ]
+}

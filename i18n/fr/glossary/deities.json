@@ -1,0 +1,30 @@
+{
+  "Goibhniu": {
+    "translation": "Goibhnu",
+    "source": "llm",
+    "model": "ollama:qwen3.6:35b-mlx",
+    "translated_at": "2026-05-28T10:20:59+00:00",
+    "notes": "auto-filled during translation; review"
+  },
+  "Hephaestus": {
+    "translation": "Héphaïstos",
+    "source": "llm",
+    "model": "ollama:qwen3.6:35b-mlx",
+    "translated_at": "2026-05-28T10:20:59+00:00",
+    "notes": "auto-filled during translation; review"
+  },
+  "Reorx": {
+    "translation": "Rœrxx",
+    "source": "llm",
+    "model": "ollama:qwen3.6:27b-mlx",
+    "translated_at": "2026-05-28T13:57:52+00:00",
+    "notes": "auto-filled during translation; review"
+  },
+  "Thoth": {
+    "translation": " et Thoth",
+    "source": "llm",
+    "model": "ollama:qwen3.6:35b-mlx",
+    "translated_at": "2026-05-28T11:03:54+00:00",
+    "notes": "auto-filled during translation; review"
+  }
+}
