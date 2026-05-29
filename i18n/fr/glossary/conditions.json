@@ -1,1 +1,310 @@
-{}
+{
+  "Arcane Blight": {
+    "translation": "Fléau arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:15",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Blinded": {
+    "translation": "Aveuglé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:15",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Blinding Sickness": {
+    "translation": "Maladie éblouissante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:16",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Bloodied": {
+    "translation": "Blessé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:16",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Blue Mist Fever": {
+    "translation": "Fièvre de brume bleue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:17",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Bluerot": {
+    "translation": "Pourriture bleue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:17",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Cackle Fever": {
+    "translation": "Fièvre du fou rire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:17",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Charmed": {
+    "translation": "Charmé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:17",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Concentration": {
+    "translation": "Maintien de concentration",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:18",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Deafened": {
+    "translation": "Sourd",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:18",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Exhaustion": {
+    "translation": "Épuisement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:18",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Filth Fever": {
+    "translation": "Fièvre de la saleté",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:19",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Flesh Rot": {
+    "translation": "Pourriture charnelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:19",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Frightened": {
+    "translation": "Effrayé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:19",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Frigid Woe": {
+    "translation": "Détresse glaciaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:20",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Ghoul Gut": {
+    "translation": "Intestins de goules",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:20",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Grackle-Lung": {
+    "translation": "Poumons de grâcle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:21",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Grappled": {
+    "translation": "Pris au corps",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:21",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Incapacitated": {
+    "translation": "Incapacité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:21",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Invisible": {
+    "translation": "Invisibilité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:22",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Lichen Plague": {
+    "translation": "Peste du lichen",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:22",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Mindfire": {
+    "translation": "Brûlure mentale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:22",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Mudpox": {
+    "translation": "Gale boueuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:23",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Paralyzed": {
+    "translation": "Incapacité totale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:23",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Petrified": {
+    "translation": "pétrifié",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:23",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Poisoned": {
+    "translation": "Empoisonné",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:23",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Prone": {
+    "translation": "À terre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:24",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Redface": {
+    "translation": "Visage rouge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:24",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Restrained": {
+    "translation": "Enchaîné",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:24",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Saprophytic Plague": {
+    "translation": "Peste saprophyte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:25",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Seizure": {
+    "translation": "Crise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:25",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Sewer Plague": {
+    "translation": "Peste des égouts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:25",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Shaking Plague": {
+    "translation": "Peste tremblante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:26",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Shivering Sickness": {
+    "translation": "Fièvre frissonnante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:26",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Sight Rot": {
+    "translation": "Pourriture visuelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:26",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Slimy Doom": {
+    "translation": "Doom gluant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:27",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Spider Eggs": {
+    "translation": "Œufs d'araignée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:27",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Stunned": {
+    "translation": "Étourdi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:27",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Super-Tetanus": {
+    "translation": "Tétanos superpuissant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:28",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Surprised": {
+    "translation": "Sorpris",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:28",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "The Gnawing Plague": {
+    "translation": "La Peste Rongeuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:29",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "The Rusting": {
+    "translation": "Rouille",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:29",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Throat Leeches": {
+    "translation": "Sangsues de gorge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:29",
+    "pipeline_sha": "e4533a7598fa"
+  },
+  "Unconscious": {
+    "translation": "Inconscient",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:23:30",
+    "pipeline_sha": "e4533a7598fa"
+  }
+}
