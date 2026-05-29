@@ -1,11 +1,60 @@
 {
+  "Aberrant Dragonmark": {
+    "translation": "Marque draconique aberrante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ability Score Improvement": {
+    "translation": "Amélioration des caractéristiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:20",
+    "pipeline_sha": "65b481a08314"
+  },
   "Actor": {
     "translation": "Comédien",
     "source": "human"
   },
+  "Adept of the Black Robes": {
+    "translation": "Expert des robes noires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Adept of the Red Robes": {
+    "translation": "Expert des robes rouges",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Adept of the White Robes": {
+    "translation": "Expert des robes blanches",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Agent of Order": {
+    "translation": "Agente de l'Ordre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:21",
+    "pipeline_sha": "65b481a08314"
+  },
   "Alert": {
     "translation": "Vigilant",
     "source": "human"
+  },
+  "Archery": {
+    "translation": "Tir d'archerie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:22",
+    "pipeline_sha": "65b481a08314"
   },
   "Artificer Initiate": {
     "translation": "Artificier en herbe",
@@ -15,9 +64,254 @@
     "translation": "Athlète",
     "source": "human"
   },
+  "Baleful Scion": {
+    "translation": "Descendant Sinistre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessed Warrior": {
+    "translation": "Guerrier Béni",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blind Fighting": {
+    "translation": "Vision aveugle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bloodlust": {
+    "translation": "Fureur sanguinaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bomber": {
+    "translation": "Bombardier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Blazing Dawn": {
+    "translation": "Don de l'aube ardente",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Bloodshed": {
+    "translation": "Don de Boucherie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Bountiful Health": {
+    "translation": "Don de Santé Abondante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Combat Prowess": {
+    "translation": "Don de la prouesse au combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Communication": {
+    "translation": "Don de la communication",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Desperate Resilience": {
+    "translation": "Don de Résistance Désespérée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Dimensional Travel": {
+    "translation": "Don de Voyage Dimensionnel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Energy Resistance": {
+    "translation": "Don de résistance à l'énergie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Exquisite Radiance": {
+    "translation": "Don de la Lumière Éclatante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Fate": {
+    "translation": "Don de Destinée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Fluid Forms": {
+    "translation": "Don des Formes Fluide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Fortitude": {
+    "translation": "Don de la Force",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Fortune's Favor": {
+    "translation": "Don de la Faveur du Destin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Irresistible Offense": {
+    "translation": "Don de l'Offensive Irrésistible",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Looming Shadows": {
+    "translation": "Don des Ombres Menaçantes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Misty Escape": {
+    "translation": "Don de la Fuite Brumeuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Poison Mastery": {
+    "translation": "Don de maîtrise du poison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Recovery": {
+    "translation": "Don de guérison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Revelry": {
+    "translation": "Don de la fête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Siberys": {
+    "translation": "Don de Sibéryus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Skill": {
+    "translation": "Don de compétence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Speed": {
+    "translation": "Don de Vitesse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Spell Recall": {
+    "translation": "Don de rappel des sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Terror": {
+    "translation": "Don de terreur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Bright Sun": {
+    "translation": "Don du Soleil radieux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Furious Storm": {
+    "translation": "Don du Tempête Furieuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Night Spirit": {
+    "translation": "Don du Spectre de la Nuit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Soul Drinker": {
+    "translation": "Don du Buveur d'Âmes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Truesight": {
+    "translation": "Don de vision vraie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:35",
+    "pipeline_sha": "65b481a08314"
+  },
   "Bountiful Luck": {
     "translation": "Chance abondante",
     "source": "human"
+  },
+  "Cartomancer": {
+    "translation": "Mage de cartes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:35",
+    "pipeline_sha": "65b481a08314"
   },
   "Charger": {
     "translation": "Expert de la charge",
@@ -27,6 +321,41 @@
     "translation": "Chef cuisinier",
     "source": "human"
   },
+  "Child of the Sun": {
+    "translation": "Enfant du Soleil",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cloying Mists": {
+    "translation": "Brouillards Suffocants",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cohort of Chaos": {
+    "translation": "Escouade du chaos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cold Caster": {
+    "translation": "Mage Glacial",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Crafter": {
+    "translation": "Artisan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:37",
+    "pipeline_sha": "65b481a08314"
+  },
   "Crossbow Expert": {
     "translation": "Maître-arbalétrier",
     "source": "human"
@@ -35,9 +364,37 @@
     "translation": "Broyeur",
     "source": "human"
   },
+  "Cult of the Dragon Initiate": {
+    "translation": "Initié du Culte du dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Defense": {
+    "translation": "Défense",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:38",
+    "pipeline_sha": "65b481a08314"
+  },
   "Defensive Duelist": {
     "translation": "Duelliste défensif",
     "source": "human"
+  },
+  "Delicious Pain": {
+    "translation": "Douleur Délicieuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divinely Favored": {
+    "translation": "Favori Divin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:38",
+    "pipeline_sha": "65b481a08314"
   },
   "Dragon Fear": {
     "translation": "Peur du dragon",
@@ -47,13 +404,34 @@
     "translation": "Cuir de dragon",
     "source": "human"
   },
+  "Dragonscarred": {
+    "translation": "Marqué par le dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:39",
+    "pipeline_sha": "65b481a08314"
+  },
   "Drow High Magic": {
     "translation": "Haute magie drow",
     "source": "human"
   },
+  "Druidic Warrior": {
+    "translation": "Guerrier Druidique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:39",
+    "pipeline_sha": "65b481a08314"
+  },
   "Dual Wielder": {
     "translation": "Combattant à deux armes",
     "source": "human"
+  },
+  "Dueling": {
+    "translation": "Combat à une main",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:40",
+    "pipeline_sha": "65b481a08314"
   },
   "Dungeon Delver": {
     "translation": "Explorateur de donjons",
@@ -66,6 +444,13 @@
   "Dwarf Fortitude": {
     "translation": "Vigueur naine",
     "source": "human"
+  },
+  "Dwarven Fortitude": {
+    "translation": "Robustesse naine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:40",
+    "pipeline_sha": "65b481a08314"
   },
   "Eldritch Adept": {
     "translation": "Adepte occulte",
@@ -83,9 +468,37 @@
     "translation": "Embrasement du géant du feu",
     "source": "human"
   },
+  "Emerald Enclave Fledgling": {
+    "translation": "Écuyer de l'Enclume Émeraude",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Enclave Magic": {
+    "translation": "Magie de l'Enclave",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:41",
+    "pipeline_sha": "65b481a08314"
+  },
   "Fade away": {
     "translation": "Effacement",
     "source": "human"
+  },
+  "Fade Away": {
+    "translation": "Fuir sans laisser de trace",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fairy Trickster": {
+    "translation": "Trompeur féerique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:42",
+    "pipeline_sha": "65b481a08314"
   },
   "Fey Teleportation": {
     "translation": "Téléportation féerique",
@@ -94,6 +507,13 @@
   "Fey Touched": {
     "translation": "Faveur des fées",
     "source": "human"
+  },
+  "Fey-Touched": {
+    "translation": "Touché féerique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:42",
+    "pipeline_sha": "65b481a08314"
   },
   "Fighting Initiate": {
     "translation": "Combattant de talent",
@@ -106,6 +526,13 @@
   "Fury of the Frost Giant": {
     "translation": "Fureur du géant du givre",
     "source": "human"
+  },
+  "Genie Magic": {
+    "translation": "Magies du Génie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:43",
+    "pipeline_sha": "65b481a08314"
   },
   "Gift of the Chromatic Dragon": {
     "translation": "Don des dragons chromatiques",
@@ -123,9 +550,107 @@
     "translation": "Empoigneur",
     "source": "human"
   },
+  "Great Weapon Fighting": {
+    "translation": "Maîtrise des armes lourdes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:43",
+    "pipeline_sha": "65b481a08314"
+  },
   "Great Weapon Master": {
     "translation": "Cogneur lourd",
     "source": "human"
+  },
+  "Greater Aberrant Mark": {
+    "translation": "Marque aberrante supérieure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Detection": {
+    "translation": "Marque supérieure de détection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Finding": {
+    "translation": "Marque supérieure de recherche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Handling": {
+    "translation": "Marque supérieure de manutention",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Healing": {
+    "translation": "Marque supérieure de guérison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Hospitality": {
+    "translation": "Marque supérieure d'hospitalité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Making": {
+    "translation": "Marque supérieure de fabrication",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Passage": {
+    "translation": "Marque supérieure du passage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Scribing": {
+    "translation": "Marque supérieure d'écriture",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Sentinel": {
+    "translation": "Marque supérieure du Sentinelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Shadow": {
+    "translation": "Marque d'Ombre Supérieure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Storm": {
+    "translation": "Marque de la Tempête supérieure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Mark of Warding": {
+    "translation": "Marque supérieure de protection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:48",
+    "pipeline_sha": "65b481a08314"
   },
   "Guile of the Cloud Giant": {
     "translation": "Ruse du géant des nuages",
@@ -134,6 +659,20 @@
   "Gunner": {
     "translation": "Artilleur",
     "source": "human"
+  },
+  "Harper Agent": {
+    "translation": "Agent des Harpels",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Harper Teamwork": {
+    "translation": "Travail d'équipe des Harpistes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:49",
+    "pipeline_sha": "65b481a08314"
   },
   "Healer": {
     "translation": "Soigneur",
@@ -151,9 +690,23 @@
     "translation": "Constitution infernale",
     "source": "human"
   },
+  "Initiate of High Sorcery": {
+    "translation": "Débutant de la Haute Magie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:49",
+    "pipeline_sha": "65b481a08314"
+  },
   "Inspiring Leader": {
     "translation": "Figure de proue",
     "source": "human"
+  },
+  "Interception": {
+    "translation": "Intervention",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:50",
+    "pipeline_sha": "65b481a08314"
   },
   "Keen Mind": {
     "translation": "Esprit affûté",
@@ -163,6 +716,34 @@
     "translation": "Ténacité du géant de pierre",
     "source": "human"
   },
+  "Knight of the Crown": {
+    "translation": "Chevalier de la Couronne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Knight of the Rose": {
+    "translation": "Chevalier de la rose",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Knight of the Sword": {
+    "translation": "Chevalier de l'Épée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Light Bringer": {
+    "translation": "Porteur de Lumière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:51",
+    "pipeline_sha": "65b481a08314"
+  },
   "Lightly Armored": {
     "translation": "Protection légère",
     "source": "human"
@@ -170,6 +751,27 @@
   "Linguist": {
     "translation": "Linguiste",
     "source": "human"
+  },
+  "Lordly Resolve": {
+    "translation": "Résolution seigneuriale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lords' Alliance Agent": {
+    "translation": "Agent de l'Alliance des Seigneurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Love Bites": {
+    "translation": "Baisers d'Amour",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:53",
+    "pipeline_sha": "65b481a08314"
   },
   "Lucky": {
     "translation": "Chanceux",
@@ -183,9 +785,100 @@
     "translation": "Initié à la magie",
     "source": "human"
   },
+  "Mark of Detection": {
+    "translation": "Marque de Détection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Finding": {
+    "translation": "Marque de la Recherche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Handling": {
+    "translation": "Marque de la Domptation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Healing": {
+    "translation": "Marque de Guérison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Hospitality": {
+    "translation": "Marque de l'Hospitalité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Making": {
+    "translation": "Marque de la Création",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Passage": {
+    "translation": "Marque du passage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Scribing": {
+    "translation": "Marque de l'Écriture",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Sentinel": {
+    "translation": "Marque du Sentinelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Shadow": {
+    "translation": "Marque de l'Ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Storm": {
+    "translation": "Marque de l'Orage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mark of Warding": {
+    "translation": "Marque de Protection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:57",
+    "pipeline_sha": "65b481a08314"
+  },
   "Martial Adept": {
     "translation": "Adepte martial",
     "source": "human"
+  },
+  "Martial Weapon Training": {
+    "translation": "Entraînement aux armes martiales",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:57",
+    "pipeline_sha": "65b481a08314"
   },
   "Medium Armor Master": {
     "translation": "Maître des armures intermédiaires",
@@ -207,6 +900,20 @@
     "translation": "Combattant monté",
     "source": "human"
   },
+  "Musician": {
+    "translation": "Musicien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mythal Touched": {
+    "translation": "Touché du mythe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:58",
+    "pipeline_sha": "65b481a08314"
+  },
   "Observant": {
     "translation": "Observateur",
     "source": "human"
@@ -215,9 +922,30 @@
     "translation": "Fureur orc",
     "source": "human"
   },
+  "Order's Resilience": {
+    "translation": "Résilience de l'Ordre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Outlands Envoy": {
+    "translation": "Envoy des Terres Extérieures",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:59",
+    "pipeline_sha": "65b481a08314"
+  },
   "Piercer": {
     "translation": "Perforateur",
     "source": "human"
+  },
+  "Planar Wanderer": {
+    "translation": "Vagabond Planétaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:59",
+    "pipeline_sha": "65b481a08314"
   },
   "Poisoner": {
     "translation": "Empoisonneur",
@@ -227,13 +955,76 @@
     "translation": "Maître d'hast",
     "source": "human"
   },
+  "Potent Dragonmark": {
+    "translation": "Marque draconique puissante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:00",
+    "pipeline_sha": "65b481a08314"
+  },
   "Prodigy": {
     "translation": "Prodige",
     "source": "human"
   },
+  "Protection": {
+    "translation": "Défense",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Purple Dragon Commandant": {
+    "translation": "Commandeur du dragon pourpre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Purple Dragon Rook": {
+    "translation": "Tour du dragon pourpre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Putrefy": {
+    "translation": "Purulence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Quicksmithing": {
+    "translation": "Forge rapide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rebuke": {
+    "translation": "Contre-dire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:02",
+    "pipeline_sha": "65b481a08314"
+  },
   "Resilient": {
     "translation": "Résilient",
     "source": "human"
+  },
+  "Revenant Blade": {
+    "translation": "Lame du revenant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Righteous Heritor": {
+    "translation": "Héritier Justicier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:03",
+    "pipeline_sha": "65b481a08314"
   },
   "Ritual Caster": {
     "translation": "Magie rituelle",
@@ -247,6 +1038,13 @@
     "translation": "Agresseur sauvage",
     "source": "human"
   },
+  "Scion of the Outer Planes": {
+    "translation": "Descendant des Plans Extérieurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:03",
+    "pipeline_sha": "65b481a08314"
+  },
   "Second Chance": {
     "translation": "Deuxième chance",
     "source": "human"
@@ -255,9 +1053,30 @@
     "translation": "Sentinelle",
     "source": "human"
   },
+  "Servo Crafting": {
+    "translation": "Création de serviteur mécanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:03",
+    "pipeline_sha": "65b481a08314"
+  },
   "Shadow Touched": {
     "translation": "Faveur des ombres",
     "source": "human"
+  },
+  "Shadow-Touched": {
+    "translation": "Touché d'Ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shadowmoor Hexer": {
+    "translation": "Hexeur de l'Ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:04",
+    "pipeline_sha": "65b481a08314"
   },
   "Sharpshooter": {
     "translation": "Tireur d'élite",
@@ -287,17 +1106,73 @@
     "translation": "Esprit du géant des tempêtes",
     "source": "human"
   },
+  "Speedy": {
+    "translation": "Rapide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:04",
+    "pipeline_sha": "65b481a08314"
+  },
   "Spell Sniper": {
     "translation": "Artillerie magique",
     "source": "human"
+  },
+  "Spellfire Adept": {
+    "translation": "Adepte du Feu-Sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spellfire Spark": {
+    "translation": "Étincelle de feu magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:05",
+    "pipeline_sha": "65b481a08314"
   },
   "Squat Nimbleness": {
     "translation": "Trapu mais agile",
     "source": "human"
   },
+  "Squire of Solamnia": {
+    "translation": "Écuyer de Solamnique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Street Justice": {
+    "translation": "Justice de rue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:06",
+    "pipeline_sha": "65b481a08314"
+  },
   "Strike of the Giants": {
     "translation": "Frappe des géants",
     "source": "human"
+  },
+  "Strixhaven Initiate": {
+    "translation": "Novice de Strixhaven",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Strixhaven Mascot": {
+    "translation": "Mascotte de Strixhaven",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Svirfneblin Magic": {
+    "translation": "Magie svirfnéblienne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:07",
+    "pipeline_sha": "65b481a08314"
   },
   "Tavern Brawler": {
     "translation": "Bagarreur de tavernes",
@@ -311,9 +1186,79 @@
     "translation": "Télépathe",
     "source": "human"
   },
+  "Thrown Weapon Fighting": {
+    "translation": "Combat avec des armes de lancer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tireless Reveler": {
+    "translation": "Fêtard infatigable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:08",
+    "pipeline_sha": "65b481a08314"
+  },
   "Tough": {
     "translation": "Robuste",
     "source": "human"
+  },
+  "Treacherous Allure": {
+    "translation": "Séduction Traîtresse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Two-Weapon Fighting": {
+    "translation": "Combat à deux armes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tyro of the Gauntlet": {
+    "translation": "Novice du Gantelet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unarmed Fighting": {
+    "translation": "Combat sans arme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vampire Hunter": {
+    "translation": "Chasseur de vampires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vampire Touched": {
+    "translation": "Touché de vampire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vampire's Plaything": {
+    "translation": "Jouet du vampire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vampiric Exultation": {
+    "translation": "Exaltation vampirique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:12",
+    "pipeline_sha": "65b481a08314"
   },
   "Vigor of the Hill Giant": {
     "translation": "Vigueur du géant des collines",
@@ -330,5 +1275,19 @@
   "Wood Elf Magic": {
     "translation": "Magie des elfes sylvestres",
     "source": "human"
+  },
+  "Zhentarim Ruffian": {
+    "translation": "Routier du Zhentilar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Zhentarim Tactics": {
+    "translation": "Tactiques du Zhentharim",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:13",
+    "pipeline_sha": "65b481a08314"
   }
 }

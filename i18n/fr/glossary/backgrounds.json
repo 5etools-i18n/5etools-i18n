@@ -1,4 +1,11 @@
 {
+  "Aberrant Heir": {
+    "translation": "Héritier Abérrant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:14",
+    "pipeline_sha": "65b481a08314"
+  },
   "Acolyte": {
     "translation": "Acolyte",
     "source": "human"
@@ -11,33 +18,208 @@
     "translation": "Archéologue",
     "source": "human"
   },
+  "Artisan": {
+    "translation": "Artificier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:15",
+    "pipeline_sha": "65b481a08314"
+  },
   "Astral drifter": {
     "translation": "Vagabond astral",
     "source": "human"
+  },
+  "Astral Drifter": {
+    "translation": "Dériveur astral",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:15",
+    "pipeline_sha": "65b481a08314"
   },
   "Athlete": {
     "translation": "Athlète",
     "source": "human"
   },
+  "Augen Trust (Spy)": {
+    "translation": "Confiance des Yeux (Espion)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Azorius Functionary": {
+    "translation": "Fonctionnaire d'Azorius",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Acolyte": {
+    "translation": "Acolyte de Baldurs Port",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Charlatan": {
+    "translation": "Charlatan de la Porte de Baldur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Criminal": {
+    "translation": "Criminel de la Porte Baldur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Entertainer": {
+    "translation": "Entertaineur de la Porte de Baldur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Folk Hero": {
+    "translation": "Héros du Peuple de Baldur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Guild Artisan": {
+    "translation": "Artisan de la Guilde des Portes Balduriennes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Hermit": {
+    "translation": "Hermite de Baldurs Port",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Noble": {
+    "translation": "Noble de Baldurs Port",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Outlander": {
+    "translation": "Exilé de la Porte de Baldur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Sage": {
+    "translation": "Sage de la Porte Baldur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Sailor": {
+    "translation": "Matelot de la Porte de Baldur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Soldier": {
+    "translation": "Soldat de Baldurs Port",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Baldur's Gate Urchin": {
+    "translation": "Orphelin de Baldurs Port",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boros Legionnaire": {
+    "translation": "Légionnaire de la Légion Boros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Carouser": {
+    "translation": "Fêtard",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:23",
+    "pipeline_sha": "65b481a08314"
+  },
   "Celebrity adventurer's scion": {
     "translation": "Descendant d'aventurier célèbre",
     "source": "human"
+  },
+  "Celebrity Adventurer's Scion": {
+    "translation": "Descendant d'un aventurier célèbre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:23",
+    "pipeline_sha": "65b481a08314"
   },
   "Charlatan": {
     "translation": "Charlatan",
     "source": "human"
   },
+  "Chondathan Freebooter": {
+    "translation": "Pirate chontathien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:24",
+    "pipeline_sha": "65b481a08314"
+  },
   "City watch": {
     "translation": "Membre du guet",
     "source": "human"
+  },
+  "City Watch": {
+    "translation": "Garde de la ville",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:24",
+    "pipeline_sha": "65b481a08314"
   },
   "Clan crafter": {
     "translation": "Artisan de clan",
     "source": "human"
   },
+  "Clan Crafter": {
+    "translation": "Artisan du Clan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:24",
+    "pipeline_sha": "65b481a08314"
+  },
   "Cloistered scholar": {
     "translation": "Académicien cloîtré",
     "source": "human"
+  },
+  "Cloistered Scholar": {
+    "translation": "Savant Cloîtré",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cobalt Scholar (Sage)": {
+    "translation": "Érudite de Cobalt (Savant)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:25",
+    "pipeline_sha": "65b481a08314"
   },
   "Courtier": {
     "translation": "Courtisan",
@@ -46,6 +228,41 @@
   "Criminal": {
     "translation": "Criminel",
     "source": "human"
+  },
+  "Custom Background": {
+    "translation": "Arrière-plan personnalisé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dead Magic Dweller": {
+    "translation": "Demeurant de la mort magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dimir Operative": {
+    "translation": "Opérant de Dimir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dragon Cultist": {
+    "translation": "Culte du dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Emerald Enclave Caretaker": {
+    "translation": "Gardien de la Confrérie d'Émeraude",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:28",
+    "pipeline_sha": "65b481a08314"
   },
   "Entertainer": {
     "translation": "Artiste",
@@ -59,13 +276,41 @@
     "translation": "Agent de faction",
     "source": "human"
   },
+  "Faction Agent": {
+    "translation": "Agent de faction",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:28",
+    "pipeline_sha": "65b481a08314"
+  },
   "Failed merchant": {
     "translation": "Marchand raté",
     "source": "human"
   },
+  "Failed Merchant": {
+    "translation": "Marchand Défaillant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:28",
+    "pipeline_sha": "65b481a08314"
+  },
   "Far traveler": {
     "translation": "Grand voyageur",
     "source": "human"
+  },
+  "Far Traveler": {
+    "translation": "Voyageur lointain",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Farmer": {
+    "translation": "Paysan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:29",
+    "pipeline_sha": "65b481a08314"
   },
   "Feylost": {
     "translation": "Égaré féerique",
@@ -75,9 +320,23 @@
     "translation": "Pêcheur",
     "source": "human"
   },
+  "Flaming Fist Mercenary": {
+    "translation": "Mercenaire du Poing Enflammé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:30",
+    "pipeline_sha": "65b481a08314"
+  },
   "Folk hero": {
     "translation": "Héros du peuple",
     "source": "human"
+  },
+  "Folk Hero": {
+    "translation": "Héros du peuple",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:30",
+    "pipeline_sha": "65b481a08314"
   },
   "Gambler": {
     "translation": "Joueur",
@@ -87,6 +346,13 @@
     "translation": "Gardien des portails",
     "source": "human"
   },
+  "Genie Touched": {
+    "translation": "Touché du Génie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:31",
+    "pipeline_sha": "65b481a08314"
+  },
   "Giant Foundling": {
     "translation": "Élevé par les géants",
     "source": "human"
@@ -95,21 +361,70 @@
     "translation": "Gladiateur",
     "source": "human"
   },
+  "Golgari Agent": {
+    "translation": "Agent de Golgari",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:31",
+    "pipeline_sha": "65b481a08314"
+  },
   "Grinner": {
     "translation": "Souriant",
     "source": "human"
+  },
+  "Gruul Anarch": {
+    "translation": "Anarchie Gruul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Guard": {
+    "translation": "Garde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Guide": {
+    "translation": "Sage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:32",
+    "pipeline_sha": "65b481a08314"
   },
   "Guild artisan": {
     "translation": "Artisan de guilde",
     "source": "human"
   },
+  "Guild Artisan": {
+    "translation": "Artiste de guilde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:32",
+    "pipeline_sha": "65b481a08314"
+  },
   "Guild merchant": {
     "translation": "Marchand de guilde",
     "source": "human"
   },
+  "Harper": {
+    "translation": "Harpes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:33",
+    "pipeline_sha": "65b481a08314"
+  },
   "Haunted one": {
     "translation": "Hanté",
     "source": "human"
+  },
+  "Haunted One": {
+    "translation": "L'Être Hanté",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:33",
+    "pipeline_sha": "65b481a08314"
   },
   "Haunted one__1": {
     "translation": "Hanté",
@@ -123,13 +438,160 @@
     "translation": "Agent de Maison",
     "source": "human"
   },
+  "House Agent": {
+    "translation": "Agent de la Maison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Cannith Heir": {
+    "translation": "Héritier de la Maison Cannith",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Deneith Heir": {
+    "translation": "Héritier de la maison Deneith",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Ghallanda Heir": {
+    "translation": "Héritier de la maison Ghallanda",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Jorasco Heir": {
+    "translation": "Héritier de la maison Jorasco",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Kundarak Heir": {
+    "translation": "Héritier de la maison Kundarak",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Lyrandar Heir": {
+    "translation": "Héritier de la maison Lyrandar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Medani Heir": {
+    "translation": "Héritier de la maison Médani",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Orien Heir": {
+    "translation": "Héritier de la maison Oriens",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Phiarlan Heir": {
+    "translation": "Héritier de la maison Phiarlan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Sivis Heir": {
+    "translation": "Héritier de la maison Sivis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Tharashk Heir": {
+    "translation": "Héritier de la maison Tharashk",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Thuranni Heir": {
+    "translation": "Héritier de la maison Thuranni",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "House Vadalis Heir": {
+    "translation": "Héritier de la maison Vadalis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ice Fisher": {
+    "translation": "Pêcheur de glace",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:41",
+    "pipeline_sha": "65b481a08314"
+  },
   "Inheritor": {
     "translation": "Héritier",
     "source": "human"
   },
+  "Initiate": {
+    "translation": "Novice",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Initiate (Dissenter)": {
+    "translation": "Novice (désidentaire)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Inquisitive": {
+    "translation": "Enquêteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Inquisitor": {
+    "translation": "Inquisiteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:43",
+    "pipeline_sha": "65b481a08314"
+  },
   "Invertigator": {
     "translation": "Investigateur",
     "source": "human"
+  },
+  "Investigator": {
+    "translation": "Enquêteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Izzet Engineer": {
+    "translation": "Ingénieur Izzet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:44",
+    "pipeline_sha": "65b481a08314"
   },
   "Knight": {
     "translation": "Chevalier",
@@ -139,13 +601,55 @@
     "translation": "Chevalier de Solamnie",
     "source": "human"
   },
+  "Knight of the Gauntlet": {
+    "translation": "Chevalier du Gantelet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:44",
+    "pipeline_sha": "65b481a08314"
+  },
   "Knight of the order": {
     "translation": "Chevalier de l'ordre",
     "source": "human"
   },
+  "Knight of the Order": {
+    "translation": "Chevalier de l'Ordre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lords' Alliance Vassal": {
+    "translation": "Vassel de l'Alliance des Seigneurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:46",
+    "pipeline_sha": "65b481a08314"
+  },
   "Lorehold student": {
     "translation": "Étudiant de Forsapience",
     "source": "human"
+  },
+  "Lorehold Student": {
+    "translation": "Étudiant du Lorehold",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lorwyn Expert": {
+    "translation": "Expert de Lorwyn",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Luxonborn (Acolyte)": {
+    "translation": "Né de Luxons (Acolyte)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:47",
+    "pipeline_sha": "65b481a08314"
   },
   "Mage of High Sorcery": {
     "translation": "Mage de la Haute sorcellerie",
@@ -159,9 +663,58 @@
     "translation": "Mercenaire vétéran",
     "source": "human"
   },
+  "Mercenary Veteran": {
+    "translation": "Vétéran mercenaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Merchant": {
+    "translation": "Marchand",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Moonwell Pilgrim": {
+    "translation": "Pèlerin du Puits Lunaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mulhorandi Tomb Raider": {
+    "translation": "Raid de Tombe Mulhorandien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Myriad Operative (Criminal)": {
+    "translation": "Opérateur Myriade (Criminel)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mythalkeeper": {
+    "translation": "Gardien du mythe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:50",
+    "pipeline_sha": "65b481a08314"
+  },
   "Noble": {
     "translation": "Noble",
     "source": "human"
+  },
+  "Orzhov Representative": {
+    "translation": "Représentant Orzov",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:51",
+    "pipeline_sha": "65b481a08314"
   },
   "Outlander": {
     "translation": "Sauvageon",
@@ -183,9 +736,72 @@
     "translation": "Étudiant de Prismari",
     "source": "human"
   },
+  "Prismari Student": {
+    "translation": "Étudiant de Prismari",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Purple Dragon Squire": {
+    "translation": "Écuyer du dragon pourpre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:52",
+    "pipeline_sha": "65b481a08314"
+  },
   "Quandrix student": {
     "translation": "Étudiant de Quandrix",
     "source": "human"
+  },
+  "Quandrix Student": {
+    "translation": "Étudiant du Quandrix",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rakdos Cultist": {
+    "translation": "Cultiste de Rakdos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rashemi Wanderer": {
+    "translation": "Vagabond Rashémi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Revelry Pirate (Sailor)": {
+    "translation": "Pirate de la fête (Matelot)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rewarded": {
+    "translation": "Récompensé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rival Intern": {
+    "translation": "Stagiaire Rivaux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ruined": {
+    "translation": "Détruit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:55",
+    "pipeline_sha": "65b481a08314"
   },
   "Rune Carver": {
     "translation": "Sculpteur de runes",
@@ -199,6 +815,34 @@
     "translation": "Marin",
     "source": "human"
   },
+  "Scribe": {
+    "translation": "Écrivain public",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Selesnya Initiate": {
+    "translation": "Disciple de la Séleynie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shadowmasters Exile": {
+    "translation": "Exil des maîtres de l'ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shadowmoor Expert": {
+    "translation": "Expert de Shadowmoore",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:57",
+    "pipeline_sha": "65b481a08314"
+  },
   "Shipwright": {
     "translation": "Charpentier",
     "source": "human"
@@ -206,6 +850,20 @@
   "Silverquill student": {
     "translation": "Étudiant de Plumargent",
     "source": "human"
+  },
+  "Silverquill Student": {
+    "translation": "Étudiant de la Plume d'Argent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Simic Scientist": {
+    "translation": "Scientifique Simique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:58",
+    "pipeline_sha": "65b481a08314"
   },
   "Smuggler": {
     "translation": "Contrebandier",
@@ -215,6 +873,13 @@
     "translation": "Soldat",
     "source": "human"
   },
+  "Spellfire Initiate": {
+    "translation": "Initié du Feu-Sorcier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:58",
+    "pipeline_sha": "65b481a08314"
+  },
   "Spy": {
     "translation": "Espion",
     "source": "human"
@@ -222,6 +887,13 @@
   "Urban bounty hunter": {
     "translation": "Chasseur de primes urbain",
     "source": "human"
+  },
+  "Urban Bounty Hunter": {
+    "translation": "Chasseur de primes urbain",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:18:59",
+    "pipeline_sha": "65b481a08314"
   },
   "Urchin": {
     "translation": "Enfant des rues",
@@ -231,13 +903,118 @@
     "translation": "Membre d'une tribu d'uthgardts",
     "source": "human"
   },
+  "Uthgardt Tribe Member": {
+    "translation": "Membre de la tribu Uthgardt",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vampire Devotee": {
+    "translation": "Dévot vampire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vampire Survivor": {
+    "translation": "Survivant Vampire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Variant City Watch (Investigator)": {
+    "translation": "Garde de la ville variante (Enquêteur)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Variant Criminal (Spy)": {
+    "translation": "Criminel de variante (Espion)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Variant Entertainer (Gladiator)": {
+    "translation": "Entertaineur variant (gladiateur)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Variant Guild Artisan (Guild Merchant)": {
+    "translation": "Artisan de guilde variant (Marchand de guilde)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Variant Noble (Knight)": {
+    "translation": "Noble variant (Chevalier)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Variant Noble (Retainers)": {
+    "translation": "Noble de variante (Suivants)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Variant Sailor (Pirate)": {
+    "translation": "Matelot variant (pirate)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vizier": {
+    "translation": "Visir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vizier (Dissenter)": {
+    "translation": "Visir (désaccordant)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:06",
+    "pipeline_sha": "65b481a08314"
+  },
   "Volstrucker agent": {
     "translation": "Agent du Volstrucker",
     "source": "human"
   },
+  "Volstrucker Agent": {
+    "translation": "Agent Volstruckérien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:06",
+    "pipeline_sha": "65b481a08314"
+  },
   "Waterdhavian noble": {
     "translation": "Noble waterdhavien",
     "source": "human"
+  },
+  "Waterdhavian Noble": {
+    "translation": "Noble de Waterdeep",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wayfarer": {
+    "translation": "Voyageur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:07",
+    "pipeline_sha": "65b481a08314"
   },
   "Wildspacer": {
     "translation": "Voyageur spacial",
@@ -247,8 +1024,29 @@
     "translation": "Forain de Charme-Lumière",
     "source": "human"
   },
+  "Witchlight Hand": {
+    "translation": "Main de la Sorcière-Lumière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:08",
+    "pipeline_sha": "65b481a08314"
+  },
   "Witherbloom student": {
     "translation": "Étudiant de Flestfleur",
     "source": "human"
+  },
+  "Witherbloom Student": {
+    "translation": "Étudiant de la Floraison Flétrie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Zhentarim Mercenary": {
+    "translation": "Mercenaire du Zhentilar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:09",
+    "pipeline_sha": "65b481a08314"
   }
 }

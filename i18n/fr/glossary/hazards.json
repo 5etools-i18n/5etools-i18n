@@ -1,1 +1,653 @@
-{}
+{
+  "Arcane Effluence": {
+    "translation": "Effluent Arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Avalanche": {
+    "translation": "Avalanche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Balance and Ruin": {
+    "translation": "Équilibre et ruine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bear Trap": {
+    "translation": "Piège à ours",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bile Lichen": {
+    "translation": "Lichens de bile",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blizzard": {
+    "translation": "Tempête de neige",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Brown Mold": {
+    "translation": "Moules brunes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Burning": {
+    "translation": "Brûlant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Calim Sandstorm": {
+    "translation": "Tempête de sable Calime",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Collapsing Roof": {
+    "translation": "Toit effondré",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Crossbow Trap": {
+    "translation": "Piège à arbalète",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Danse Macabre": {
+    "translation": "Danses macabres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dead Magic Zone": {
+    "translation": "Zone de magie morte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Death Fog Trap": {
+    "translation": "Piège de brouillard mortel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Deep Water": {
+    "translation": "Eaux profondes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dehydration": {
+    "translation": "Déshydratation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demon Ichor": {
+    "translation": "Ichor démoniaque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Desecrated Ground": {
+    "translation": "Sol profané",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Extreme Cold": {
+    "translation": "Froid extrême",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Extreme Heat": {
+    "translation": "Chaleur extrême",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Faceless Malice": {
+    "translation": "Malice sans visage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Falling": {
+    "translation": "Chute",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Falling into Water": {
+    "translation": "Chute dans l'eau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Falling Net": {
+    "translation": "Filet tombant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Falling onto a Creature": {
+    "translation": "Chute sur une créature",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Falling Portcullis": {
+    "translation": "Portail tombant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fiery Blast Trap": {
+    "translation": "Piège d'explosion enflammée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fire-Breathing Statue": {
+    "translation": "Statue crachant le feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fire-Casting Statue": {
+    "translation": "Statue lance-feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fireball Fungus": {
+    "translation": "Champignon Explosif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flame Storm": {
+    "translation": "Tempête de flammes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flaywind": {
+    "translation": "Vent écorcheur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Frigid Water": {
+    "translation": "Eau glaciale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Glittermoss": {
+    "translation": "Mousse étincelante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Green Slime": {
+    "translation": "Boue verte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hailstorm": {
+    "translation": "Tempête de grêle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heavy Precipitation": {
+    "translation": "Précipitations lourdes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hidden Pit": {
+    "translation": "Puits caché",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "High Altitude": {
+    "translation": "Haute altitude",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Howling Wind": {
+    "translation": "Vent hurlant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Icon of the Lower Aerial Kingdoms": {
+    "translation": "L'icône des Royaumes aériens inférieurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improvised Damage": {
+    "translation": "Dégâts improvisés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Inferno": {
+    "translation": "Enfers",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lightning Strikes": {
+    "translation": "Foudre dévastatrice",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magical Mirage": {
+    "translation": "Mirage magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Malfunctioning Phase Transference Emitter": {
+    "translation": "Émetteur de transphasage défectueux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Malnutrition": {
+    "translation": "Dénu trition",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Morbid Memory": {
+    "translation": "Souvenir morbide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Necrotic Tempest": {
+    "translation": "Tempête nécrosique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Net Trap": {
+    "translation": "Piège à filet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nonmagical Mirage": {
+    "translation": "Mirage non magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Path of Blades": {
+    "translation": "Chemin des lames",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pit Trap": {
+    "translation": "Piège à fosse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pits": {
+    "translation": "Fosses",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Planar Effects": {
+    "translation": "Effets planaires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poison Darts": {
+    "translation": "Dards empoisonnés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poison Needle": {
+    "translation": "Aiguille empoisonnée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poison Needle Trap": {
+    "translation": "Piège d'aiguille empoisonnée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poisoned Darts": {
+    "translation": "Dards empoisonnés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poisoned Needle": {
+    "translation": "Aiguille empoisonnée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poisoned Tempest": {
+    "translation": "Tempête empoisonnée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poisonous Gas": {
+    "translation": "Gaz toxique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Field": {
+    "translation": "Champ psionique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Quicksand": {
+    "translation": "Sable mouvant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Quicksand Pit": {
+    "translation": "Puits de sable mouvant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Razorvine": {
+    "translation": "Liannes tranchantes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "River Styx": {
+    "translation": "Rivière Styx",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rockslide": {
+    "translation": "Éboulement rocheux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rolling Sphere": {
+    "translation": "Sphère Rouleuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rolling Stone": {
+    "translation": "Pierre Rouleuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rot Grub": {
+    "translation": "Ver de pourriture",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Russet Mold": {
+    "translation": "Mousses rouilleuses",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Scything Blade Trap": {
+    "translation": "Piège à lames tranchantes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shadowbark": {
+    "translation": "Écorce-ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sinkhole": {
+    "translation": "Trou béant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sleep of Ages Trap": {
+    "translation": "Piège du Sommeil des Âges",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Slippery Ice": {
+    "translation": "Glace glissante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sphere of Annihilation": {
+    "translation": "Sphère d'Anéantissement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sphere of Crushing Doom": {
+    "translation": "Sphère d'écrasement funeste",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spiked Pit": {
+    "translation": "Fosse aux pointes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Strong Wind": {
+    "translation": "Vent violent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Suffocation": {
+    "translation": "Asphyxie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Surface of the Sun": {
+    "translation": "Soleil brûlant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Test of the Empty Moon": {
+    "translation": "Épreuve de la Lune Vide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Thin Ice": {
+    "translation": "Glace mince",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Thrym's Howl": {
+    "translation": "Le Hurlement de Thrym",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vicious Vine": {
+    "translation": "Liane Vengeresse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Webs": {
+    "translation": "Toiles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wild Magic Zone": {
+    "translation": "Zone de magie sauvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wildstorm": {
+    "translation": "Tempête sauvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Witchbriars": {
+    "translation": "Ronces de sorcière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Yellow Mold": {
+    "translation": "Mouille jaune",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Zlanic Chardalyn": {
+    "translation": "Chardaline de Zlanc",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:54",
+    "pipeline_sha": "65b481a08314"
+  }
+}

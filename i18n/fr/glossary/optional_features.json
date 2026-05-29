@@ -3,6 +3,34 @@
     "translation": "Décharge déchirante",
     "source": "human"
   },
+  "Ambush": {
+    "translation": "Embuscade",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Arcane Propulsion Armor": {
+    "translation": "Armure de propulsion arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Archery": {
+    "translation": "Tir d'archer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Armor of Magical Strength": {
+    "translation": "Armure de Force Magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:40",
+    "pipeline_sha": "65b481a08314"
+  },
   "Armor of Shadows": {
     "translation": "Armure d'ombres",
     "source": "human"
@@ -15,9 +43,30 @@
     "translation": "Aspect de la lune",
     "source": "human"
   },
+  "Bait and Switch": {
+    "translation": "Leurre et Substitution",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Banishing Arrow": {
+    "translation": "Flèche de renvoi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:41",
+    "pipeline_sha": "65b481a08314"
+  },
   "Beast Speech": {
     "translation": "Langage animal",
     "source": "human"
+  },
+  "Beguiling Arrow": {
+    "translation": "Flèche envoûtante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:41",
+    "pipeline_sha": "65b481a08314"
   },
   "Beguiling Influence": {
     "translation": "Présence captivante",
@@ -27,6 +76,20 @@
     "translation": "Murmures impérieux",
     "source": "human"
   },
+  "Blessed Warrior": {
+    "translation": "Guerrier Béni",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blind Fighting": {
+    "translation": "Vision aveugle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:42",
+    "pipeline_sha": "65b481a08314"
+  },
   "Bond of the Talisman": {
     "translation": "Lien du Talisman",
     "source": "human"
@@ -35,21 +98,140 @@
     "translation": "Livre des secrets anciens",
     "source": "human"
   },
+  "Boots of the Winding Path": {
+    "translation": "Bottes du chemin sinueux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Brace": {
+    "translation": "Parade",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Breath of Winter": {
+    "translation": "Souffle d'Hiver",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bursting Arrow": {
+    "translation": "Flèche Explosive",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Careful Spell": {
+    "translation": "Sortilège prudent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Celebrated in House": {
+    "translation": "Célébré dans la maison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:44",
+    "pipeline_sha": "65b481a08314"
+  },
   "Chains of Carceri": {
     "translation": "Chaînes des Carcères",
     "source": "human"
+  },
+  "Clench of the North Wind": {
+    "translation": "Poing du Vent du Nord",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:44",
+    "pipeline_sha": "65b481a08314"
   },
   "Cloak of Flies": {
     "translation": "Voile de mouches",
     "source": "human"
   },
+  "Cloud Rune": {
+    "translation": "Runes du nuage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Commander's Strike": {
+    "translation": "Attaque du commandant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Commanding Presence": {
+    "translation": "Présence Impérative",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Defense": {
+    "translation": "Défense",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:46",
+    "pipeline_sha": "65b481a08314"
+  },
   "Devil's Sight": {
     "translation": "Vision du diable",
     "source": "human"
   },
+  "Devouring Blade": {
+    "translation": "Lame Dévorante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Disarming Attack": {
+    "translation": "Attaque désarmante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Distant Spell": {
+    "translation": "Sort à distance",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Distracting Strike": {
+    "translation": "Frappe Distraite",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:47",
+    "pipeline_sha": "65b481a08314"
+  },
   "Dreadful Word": {
     "translation": "Mot d'effroi",
     "source": "human"
+  },
+  "Druidic Warrior": {
+    "translation": "Guerrier druide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dueling": {
+    "translation": "Duels",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:48",
+    "pipeline_sha": "65b481a08314"
   },
   "Eldritch Mind": {
     "translation": "Esprit occulte",
@@ -67,17 +249,129 @@
     "translation": "Lance occulte",
     "source": "human"
   },
+  "Elemental Attunement": {
+    "translation": "Attunelementaire élémentaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Empowered Spell": {
+    "translation": "Sortilège renforcé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Enfeebling Arrow": {
+    "translation": "Flèche Envenimante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Enhanced Arcane Focus": {
+    "translation": "Focalisation arcanique améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Enhanced Defense": {
+    "translation": "Défense renforcée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Enhanced Weapon": {
+    "translation": "Arme améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eternal Mountain Defense": {
+    "translation": "Défense de la Montagne Éternelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Evasive Footwork": {
+    "translation": "Manœuvre Évasives",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Extended Spell": {
+    "translation": "Sortilège prolongé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:52",
+    "pipeline_sha": "65b481a08314"
+  },
   "Eyes of the Rune Keeper": {
     "translation": "Oeil du gardien des runes",
     "source": "human"
+  },
+  "Fangs of the Fire Snake": {
+    "translation": "Crocs du Serpent de Feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:52",
+    "pipeline_sha": "65b481a08314"
   },
   "Far Scribe": {
     "translation": "Scribe des horizons",
     "source": "human"
   },
+  "Favored in House": {
+    "translation": "Privilégié dans la maison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Feinting Attack": {
+    "translation": "Attaque de feinte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:53",
+    "pipeline_sha": "65b481a08314"
+  },
   "Fiendish Vigor": {
     "translation": "Vigueur fiélonne",
     "source": "human"
+  },
+  "Fire Rune": {
+    "translation": "Runefeu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fist of Four Thunders": {
+    "translation": "Poing des quatre tonnerres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flames of the Phoenix": {
+    "translation": "Feu du Phénix",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Frost Rune": {
+    "translation": "Runefroid",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:54",
+    "pipeline_sha": "65b481a08314"
   },
   "Gaze of Two Minds": {
     "translation": "Perception transférée",
@@ -95,17 +389,94 @@
     "translation": "Don des immortels",
     "source": "human"
   },
+  "Gift of the Ever-Living Ones": {
+    "translation": "Don des Immortels",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:55",
+    "pipeline_sha": "65b481a08314"
+  },
   "Gift of the Protectors": {
     "translation": "Présent des sauveurs",
     "source": "human"
+  },
+  "Goading Attack": {
+    "translation": "Attaque provocatrice",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Gong of the Summit": {
+    "translation": "Cymbale du Sommet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Grappling Strike": {
+    "translation": "Frapper de prise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:56",
+    "pipeline_sha": "65b481a08314"
   },
   "Grasp of Hadar": {
     "translation": "Étreinte de Hadar",
     "source": "human"
   },
+  "Grasping Arrow": {
+    "translation": "Flèche saisissante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Great Weapon Fighting": {
+    "translation": "Maîtrise des armes lourdes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heightened Spell": {
+    "translation": "Sortilège renforcé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Helm of Awareness": {
+    "translation": "Casque de la Conscience",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hill Rune": {
+    "translation": "Runes de colline",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Homunculus Servant": {
+    "translation": "Serviteur homonculus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:58",
+    "pipeline_sha": "65b481a08314"
+  },
   "Improved Pact Weapon": {
     "translation": "Arme de pacte améliorée",
     "source": "human"
+  },
+  "Interception": {
+    "translation": "Intervention",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:58",
+    "pipeline_sha": "65b481a08314"
   },
   "Investment of the Chain Master": {
     "translation": "Engagement du maître des Chaînes",
@@ -115,13 +486,34 @@
     "translation": "Lance de léthargie",
     "source": "human"
   },
+  "Lessons of the First Ones": {
+    "translation": "Leçons des Premiers Êtres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:59",
+    "pipeline_sha": "65b481a08314"
+  },
   "Lifedrinker": {
     "translation": "Buveuse de vie",
     "source": "human"
   },
+  "Lunging Attack": {
+    "translation": "Attaque portée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:59",
+    "pipeline_sha": "65b481a08314"
+  },
   "Maddening Hex": {
     "translation": "Maléfice accablant",
     "source": "human"
+  },
+  "Maneuvering Attack": {
+    "translation": "Attaque manœuvrée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:16:59",
+    "pipeline_sha": "65b481a08314"
   },
   "Mask of Many Faces": {
     "translation": "Mille visages",
@@ -131,6 +523,20 @@
     "translation": "Maître des formes",
     "source": "human"
   },
+  "Menacing Attack": {
+    "translation": "Attaque Menaçante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mind Sharpener": {
+    "translation": "Aiguisement de l'esprit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:00",
+    "pipeline_sha": "65b481a08314"
+  },
   "Minions of Chaos": {
     "translation": "Sbires du chaos",
     "source": "human"
@@ -138,6 +544,13 @@
   "Mire the Mind": {
     "translation": "Avachissement",
     "source": "human"
+  },
+  "Mist Stance": {
+    "translation": "Posture du Brouillard",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:01",
+    "pipeline_sha": "65b481a08314"
   },
   "Misty Visions": {
     "translation": "Visions embrumées",
@@ -151,25 +564,221 @@
     "translation": "Saut d'Outremonde",
     "source": "human"
   },
+  "Pact of the Blade": {
+    "translation": "Féodal de l'Épée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pact of the Chain": {
+    "translation": "Alliance de la Chaîne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pact of the Talisman": {
+    "translation": "Alliance du talisman",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pact of the Tome": {
+    "translation": "Accord du Livre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Parry": {
+    "translation": "Esquive",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Piercing Arrow": {
+    "translation": "Flèche Perçante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Precision Attack": {
+    "translation": "Attaque de précision",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Preeminent in House": {
+    "translation": "Prépondérant dans la Maison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Protection": {
+    "translation": "Protection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:04",
+    "pipeline_sha": "65b481a08314"
+  },
   "Protection of the Talisman": {
     "translation": "Protection du Talisman",
     "source": "human"
+  },
+  "Pushing Attack": {
+    "translation": "Attaque de Poussée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Quick Toss": {
+    "translation": "Lancer Rapide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Quickened Spell": {
+    "translation": "Sortilège rapide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Radiant Weapon": {
+    "translation": "Arme radieuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rally": {
+    "translation": "Exhortation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:06",
+    "pipeline_sha": "65b481a08314"
   },
   "Rebuke of the Talisman": {
     "translation": "Réprimande du Talisman",
     "source": "human"
   },
+  "Recognized in House": {
+    "translation": "Reconnu au sein de la maison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:06",
+    "pipeline_sha": "65b481a08314"
+  },
   "Relentless Hex": {
     "translation": "Maléfice implacable",
     "source": "human"
+  },
+  "Repeating Shot": {
+    "translation": "Tir Répété",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:06",
+    "pipeline_sha": "65b481a08314"
   },
   "Repelling Blast": {
     "translation": "Décharge répulsive",
     "source": "human"
   },
+  "Replicate Magic Item": {
+    "translation": "Reproduire un objet magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Repulsion Shield": {
+    "translation": "Bouclier de Répulsion",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Resistant Armor": {
+    "translation": "Armure Résistante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Returning Weapon": {
+    "translation": "Arme Revenante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ride the Wind": {
+    "translation": "Monter sur le vent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Riposte": {
+    "translation": "Contre-attaque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "River of Hungry Flame": {
+    "translation": "Rivière de Flamme Affamée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rush of the Gale Spirits": {
+    "translation": "Souffle des Esprits de la Tempête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:10",
+    "pipeline_sha": "65b481a08314"
+  },
   "Sculptor of Flesh": {
     "translation": "Sculpteur de chair",
     "source": "human"
+  },
+  "Seeking Arrow": {
+    "translation": "Flèche chercheuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Seeking Spell": {
+    "translation": "Sortilège de recherche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shadow Arrow": {
+    "translation": "Flèche d'Ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shape the Flowing River": {
+    "translation": "Façonner la Rivière Fluviale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:11",
+    "pipeline_sha": "65b481a08314"
   },
   "Shroud of Shadow": {
     "translation": "Voile d'ombres",
@@ -179,6 +788,62 @@
     "translation": "Sombre présage",
     "source": "human"
   },
+  "Spell-Refueling Ring": {
+    "translation": "Anneau de ravitaillement en sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Stone Rune": {
+    "translation": "Runes de pierre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Storm Rune": {
+    "translation": "Runes de Tempête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Subtle Spell": {
+    "translation": "Sortilège discret",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Superior Technique": {
+    "translation": "Technique supérieure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sweeping Attack": {
+    "translation": "Attaque balayante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sweeping Cinder Strike": {
+    "translation": "Frappe de cendres balayante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tactical Assessment": {
+    "translation": "Évaluation tactique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:14",
+    "pipeline_sha": "65b481a08314"
+  },
   "Thief of Five Fates": {
     "translation": "Voleur des cinq destinées",
     "source": "human"
@@ -187,13 +852,62 @@
     "translation": "Lame assoiffée",
     "source": "human"
   },
+  "Thrown Weapon Fighting": {
+    "translation": "Combat avec les armes de jet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:15",
+    "pipeline_sha": "65b481a08314"
+  },
   "Tomb of Levistus": {
     "translation": "Tombe de Levistus",
     "source": "human"
   },
+  "Transmuted Spell": {
+    "translation": "Sort métamorphosé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:15",
+    "pipeline_sha": "65b481a08314"
+  },
   "Trickster's Escape": {
     "translation": "Fuite de l'escamoteur",
     "source": "human"
+  },
+  "Trip Attack": {
+    "translation": "Attaque de chute",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Twinned Spell": {
+    "translation": "Sortilège jumelé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Two-Weapon Fighting": {
+    "translation": "Combat à deux armes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unarmed Fighting": {
+    "translation": "Combat sans arme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unbroken Air": {
+    "translation": "Air Ininterrompu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:17",
+    "pipeline_sha": "65b481a08314"
   },
   "Undying Servitude": {
     "translation": "Servitude de la tombe",
@@ -206,6 +920,20 @@
   "Voice of the Chain Master": {
     "translation": "Voix du maître des Chaînes",
     "source": "human"
+  },
+  "Water Whip": {
+    "translation": "Fouet d'eau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wave of Rolling Earth": {
+    "translation": "Vague de Terre Rouleuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:17:18",
+    "pipeline_sha": "65b481a08314"
   },
   "Whispers of the Grave": {
     "translation": "Murmures de la tombe",

@@ -1,1 +1,86 @@
-{}
+{
+  "Demonic Boon of Balor": {
+    "translation": "Don démoniaque de Bolor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Baphomet": {
+    "translation": "Don démoniaque de Baphomet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Demogorgon": {
+    "translation": "Don démoniaque de Demogorgon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Fraz-Urb'luu": {
+    "translation": "Don démoniaque de Fraz-Urb'luu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Goristro": {
+    "translation": "Don démoniaque de goristre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Graz'zt": {
+    "translation": "Don démoniaque de Graz'zt",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Juiblex": {
+    "translation": "Don démoniaque de Juiblex",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Marilith": {
+    "translation": "Don démoniaque de la marilith",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Nalfeshnee": {
+    "translation": "Don démoniaque de nalfeschni",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Orcus": {
+    "translation": "Don démoniaque d'Orcus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Yeenoghu": {
+    "translation": "Don démoniaque de Yeenoghu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demonic Boon of Zuggtmoy": {
+    "translation": "Don démoniaque de Zuggtmoy",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:18",
+    "pipeline_sha": "65b481a08314"
+  }
+}

@@ -1,10 +1,2131 @@
 {
-    "Channel Divinity": {
-        "translation": "Canalisation Divine",
-        "source": "human"
-    },
-    "Divine Domain": {
-        "translation": "Domaine divin",
-        "source": "human"
-    }
+  "Ability Score Improvement": {
+    "translation": "Amélioration des caractéristiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Abjure Foes": {
+    "translation": "Défiance des Ennemis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Acrobatic Movement": {
+    "translation": "Mouvement acrobatique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Action Surge": {
+    "translation": "Surge d'action",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Action Surge (two uses)": {
+    "translation": "Surge d'action (deux utilisations)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Advanced Artifice": {
+    "translation": "Artificerie avancée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Arcane Apotheosis": {
+    "translation": "Apothéose Arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Arcane Recovery": {
+    "translation": "Récupération Arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Arcane Tradition": {
+    "translation": "Tradition Arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Arcane Tradition feature": {
+    "translation": "Tradition Arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Archdruid": {
+    "translation": "Grand druide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Artificer Specialist": {
+    "translation": "Spécialiste Artificier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Artificer Specialist Feature": {
+    "translation": "Spécialiste Artificier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Artificer Subclass": {
+    "translation": "Sous-classe Artificier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Aura Expansion": {
+    "translation": "Extension d'aura",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Aura improvements": {
+    "translation": "Améliorations d'aura",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Aura of Courage": {
+    "translation": "Aura de courage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Aura of Protection": {
+    "translation": "Aura de protection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Barbarian Subclass": {
+    "translation": "Sous-classe de barbare",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bard College": {
+    "translation": "Collège de barde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bard College feature": {
+    "translation": "Collège de barde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bard Subclass": {
+    "translation": "Sous-classe de barde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bardic Inspiration": {
+    "translation": "Inspiration bardique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bardic Inspiration (d10)": {
+    "translation": "Inspiration bardique (dé10)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bardic Inspiration (d12)": {
+    "translation": "Inspiration bardique (dé d'12)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bardic Inspiration (d8)": {
+    "translation": "Inspiration bardique (d8)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bardic Versatility": {
+    "translation": "Versatilité bardique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Battle Readiness": {
+    "translation": "Préparation au combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Beast Spells": {
+    "translation": "Sortilèges de bête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessed Strikes": {
+    "translation": "Frappe bénie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blindsense": {
+    "translation": "Sens aveugle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Body and Mind": {
+    "translation": "Corps et Esprit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bonus Proficiencies": {
+    "translation": "Compétences supplémentaires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bonus Unarmed Strike": {
+    "translation": "Attaque à mains nues bonus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Brutal Critical (1 die)": {
+    "translation": "Critique Brutale (dés supplémentaire)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Brutal Critical (2 dice)": {
+    "translation": "Critique Brutale (dés supplémentaires)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Brutal Critical (3 dice)": {
+    "translation": "Critique Brutale (dés de dégâts supplémentaires : 3 dés)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Brutal Strike": {
+    "translation": "Frappe Brutale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cantrip Formulas": {
+    "translation": "Formules de cantrips",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cantrip Versatility": {
+    "translation": "Versatilité des cantrips",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Channel Divinity": {
+    "translation": "Canalisation Divine",
+    "source": "human"
+  },
+  "Channel Divinity: Harness Divine Power": {
+    "translation": "Canal de divinité : Tirer la puissance divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Channel Divinity: Turn Undead": {
+    "translation": "Canalisation de divinité : Retournement des morts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cleansing Touch": {
+    "translation": "Touch purificateur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cleric Subclass": {
+    "translation": "Sous-classe de prêtre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Consumptive Power": {
+    "translation": "Puissance Consumante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Contact Patron": {
+    "translation": "Lien avec le patron",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Coordinated Strike": {
+    "translation": "Attaque coordonnée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Countercharm": {
+    "translation": "Contre-mélodie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cunning Action": {
+    "translation": "Action rusée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cunning Strike": {
+    "translation": "Frappe rusée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Danger Sense": {
+    "translation": "Sens du danger",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Daze (Cost: 2d6)": {
+    "translation": "Étourdissement (Coût : 2d6)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dedicated Weapon": {
+    "translation": "Arme dévouée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Deflect Attacks": {
+    "translation": "Dévier les attaques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Deflect Energy": {
+    "translation": "Dévier l'énergie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Deflect Missiles": {
+    "translation": "Dévier les projectiles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Deft Explorer": {
+    "translation": "Explorateur Adroit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Deft Explorer Improvement": {
+    "translation": "Amélioration de l'Explorateur Adroit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Destroy Undead (CR 1)": {
+    "translation": "Détruire les morts-vivants (CD 1)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Destroy Undead (CR 1/2)": {
+    "translation": "Détruire les morts-vivants (CD 1/2)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Destroy Undead (CR 2)": {
+    "translation": "Détruire les morts-vivants (CD 2)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Destroy Undead (CR 3)": {
+    "translation": "Détruire les morts-vivants (CD 3)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Destroy Undead (CR 4)": {
+    "translation": "Détruire les morts-vivants (CD 4)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Devious Strikes": {
+    "translation": "Attaques rusées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dexterous Attacks": {
+    "translation": "Attaques adroites",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Diamond Soul": {
+    "translation": "Âme de diamant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Disciplined Survivor": {
+    "translation": "Survivant Discipliné",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Domain": {
+    "translation": "Domaine divin",
+    "source": "human"
+  },
+  "Divine Domain feature": {
+    "translation": "Domaine divin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Health": {
+    "translation": "Santé divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Intervention": {
+    "translation": "Intervention divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Intervention Improvement": {
+    "translation": "Amélioration de l'intervention divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Order": {
+    "translation": "Ordre divin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Sense": {
+    "translation": "Sens divin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Smite": {
+    "translation": "Frappe divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Spark": {
+    "translation": "Étincelle divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Divine Strike": {
+    "translation": "Frappe divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Druid Circle": {
+    "translation": "Cercle de druide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Druid Circle feature": {
+    "translation": "Cercle de druide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Druid Subclass": {
+    "translation": "Sous-classe de druide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Druidic": {
+    "translation": "Druide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Invocation Options": {
+    "translation": "Options d'invocation arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Invocations": {
+    "translation": "Invocations d'arcane",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Master": {
+    "translation": "Maître d'Arcanes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Versatility": {
+    "translation": "Versatilité Eldritch",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Elemental Fury": {
+    "translation": "Fureur élémentaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Elusive": {
+    "translation": "Éludé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Empowered Spells": {
+    "translation": "Sortilèges renforcés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Empowered Strikes": {
+    "translation": "Attaques renforcées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Empty Body": {
+    "translation": "Corps vide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Epic Boon": {
+    "translation": "Don d'épique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Evasion": {
+    "translation": "Évitation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Expertise": {
+    "translation": "Maîtrise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Extra Attack": {
+    "translation": "Attaque supplémentaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Extra Attack (2)": {
+    "translation": "Attaque supplémentaire (x2)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Extra Attack (3)": {
+    "translation": "Attaque supplémentaire (3)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Extra Attack Improvement": {
+    "translation": "Amélioration de l'Attaque Multiple",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Faithful Steed": {
+    "translation": "Destrier fidèle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fast Movement": {
+    "translation": "Vitesse rapide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Favored Enemy": {
+    "translation": "Ennemi juré",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Favored Enemy and Natural Explorer improvements": {
+    "translation": "Ennemi de prédilection et Explorateur naturel améliorés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Favored Enemy improvement": {
+    "translation": "Amélioration de l'ennemi favori",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Favored Foe": {
+    "translation": "Cible de prédilection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Feral Instinct": {
+    "translation": "Instincts sauvages",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Feral Senses": {
+    "translation": "Sens Féroces",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fighter Subclass": {
+    "translation": "Sous-classe du guerrier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fighting Style": {
+    "translation": "Style de combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flash of Genius": {
+    "translation": "Éclair de génie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flexible Casting": {
+    "translation": "Lancer flexible",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flurry of Blows": {
+    "translation": "Voultée de coups",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Focused Aim": {
+    "translation": "Visée concentrée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Focused Casting": {
+    "translation": "Casting focalisé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Foe Slayer": {
+    "translation": "Chasseur de Faux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Font of Inspiration": {
+    "translation": "Source d'Inspiration",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Font of Magic": {
+    "translation": "Source de Magie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Greater Divine Intervention": {
+    "translation": "Intervention divine supérieure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heightened Focus": {
+    "translation": "Focalisation renforcée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Helpful": {
+    "translation": "Aide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hide in Plain Sight": {
+    "translation": "Se fondre dans la foule",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improved Blessed Strikes": {
+    "translation": "Frappeuses Bénies Améliorées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improved Brutal Strike": {
+    "translation": "Frappe brutale améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improved Critical": {
+    "translation": "Critique améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improved Cunning Strike": {
+    "translation": "Frappe rusée améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improved Defense": {
+    "translation": "Défense améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improved Divine Smite": {
+    "translation": "Divine Frappe Amélioré",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improved Elemental Fury": {
+    "translation": "Fureur élémentaire améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Indomitable": {
+    "translation": "Intrépide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Indomitable (three uses)": {
+    "translation": "Intrépide (trois utilisations)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:59:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Indomitable (two uses)": {
+    "translation": "Intrépide (deux utilisations)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Indomitable Improvement": {
+    "translation": "Amélioration indomptable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Indomitable Might": {
+    "translation": "Force Indomptable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Infuse Item": {
+    "translation": "Faire un don d'objet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Infusions Known": {
+    "translation": "Injections connues",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Innate Sorcery": {
+    "translation": "Sorcellerie innée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Inspiring Help": {
+    "translation": "Aide inspirante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Inspiring Help Improvement": {
+    "translation": "Aide Inspiratrice Améliorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Instinctive Pounce": {
+    "translation": "Élan Instinctif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Jack of All Trades": {
+    "translation": "Tous les métiers",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ki": {
+    "translation": "Énergie vitale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ki-Empowered Strikes": {
+    "translation": "Attaques renforcées par le ki",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ki-Fueled Attack": {
+    "translation": "Attaque alimentée par le ki",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Knock Out (Cost: 6d6)": {
+    "translation": "Assommer (Coût : 6d6)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Land's Stride": {
+    "translation": "Foulée Terrestre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lay on Hands": {
+    "translation": "Don de guérison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magic Item Adept": {
+    "translation": "Expert en objets magiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magic Item Master": {
+    "translation": "Maître des objets magiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magic Item Savant": {
+    "translation": "Savant des objets magiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magic Item Tinker": {
+    "translation": "Artificier d'objets magiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magical Cunning": {
+    "translation": "Ruse magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magical Guidance": {
+    "translation": "Guidance magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magical Inspiration": {
+    "translation": "Inspiration magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magical Secrets": {
+    "translation": "Sécrets magiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magical Tinkering": {
+    "translation": "Tentaculage magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magician": {
+    "translation": "Mage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Martial Archetype": {
+    "translation": "Archétype martial",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Martial Archetype feature": {
+    "translation": "Archétype martial",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Martial Arts": {
+    "translation": "Arts Martiales",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Martial Arts Die": {
+    "translation": "Dé de combat martiale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Martial Role": {
+    "translation": "Rôle martial",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Martial Versatility": {
+    "translation": "Versatilité martiale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Memorize Spell": {
+    "translation": "Mémoriser un sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Metamagic": {
+    "translation": "Magie métamagique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Metamagic Options": {
+    "translation": "Options de Métamagie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Monastic Tradition": {
+    "translation": "Tradition monastique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Monastic Tradition feature": {
+    "translation": "Tradition monastique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Monk Subclass": {
+    "translation": "Sous-classe de moine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Monk's Focus": {
+    "translation": "Focalisation du moine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystic Arcanum": {
+    "translation": "Arcanes mystiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystic Arcanum (6th level)": {
+    "translation": "Arcane Mystique (niveau 6)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystic Arcanum (7th level)": {
+    "translation": "Arcane mystique (niveau 7)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystic Arcanum (8th level)": {
+    "translation": "Arcane mystique (niveau 8)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystic Arcanum (9th level)": {
+    "translation": "Arcane mystique (niveau 9)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystic Order": {
+    "translation": "Ordre mystique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystic Order feature": {
+    "translation": "Ordre mystique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mystical Recovery": {
+    "translation": "Récupération mystique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Natural Explorer": {
+    "translation": "Explorateur de la nature",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Natural Explorer improvement": {
+    "translation": "Amélioration de l'Explorateur Naturel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nature's Veil": {
+    "translation": "Voile de la Nature",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Obscure (Cost: 3d6)": {
+    "translation": "Masquerade (Coût : 3d6)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Optional Rule: Firearm Proficiency": {
+    "translation": "Règle optionnelle : Maîtrise des armes à feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Otherworldly Patron": {
+    "translation": "Patron Autremonde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Otherworldly Patron feature": {
+    "translation": "Patron d'autremonde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pact Boon": {
+    "translation": "Don du Pacte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pact Magic": {
+    "translation": "Magie du Pacte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Paladin Subclass": {
+    "translation": "Sous-classe de paladin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Paladin's Smite": {
+    "translation": "Frappe du Paladin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Path feature": {
+    "translation": "Carrière de chemin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Path Feature": {
+    "translation": "Caractéristique de chemin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Patient Defense": {
+    "translation": "Défense patiente",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Perfect Focus": {
+    "translation": "Focalisation parfaite",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Perfect Self": {
+    "translation": "Soi Parfait",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Persistent Rage": {
+    "translation": "Fureur persistante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Poison (Cost: 1d6)": {
+    "translation": "Venin (Coût : 1d6)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Potent Cantrips": {
+    "translation": "Cantrip puissants",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Potent Psionics (1d8)": {
+    "translation": "Psyonique Puissante (1d8)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Potent Psionics (2d8)": {
+    "translation": "Psyonique Puissante (2d8)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Potent Spellcasting": {
+    "translation": "Incantation Puissante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Precise Hunter": {
+    "translation": "Chasseur précis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Primal Awareness": {
+    "translation": "Conscience Primitif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Primal Champion": {
+    "translation": "Champion Primitif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Primal Knowledge": {
+    "translation": "Savoir Primitif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Primal Order": {
+    "translation": "Ordre Primitif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Primal Path": {
+    "translation": "Voie Primitif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Primal Strike": {
+    "translation": "Frappe Primitif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Primeval Awareness": {
+    "translation": "Sens Primal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Protector": {
+    "translation": "Protecteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Body": {
+    "translation": "Corps Psionique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Disciplines and Talents": {
+    "translation": "Disciplines et talents psioniques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Mastery (1/Day)": {
+    "translation": "Maîtrise psionique (une fois par jour)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Mastery (2/Day)": {
+    "translation": "Maîtrise psionique (1/jour)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Mastery (3/Day)": {
+    "translation": "Maîtrise psionique (3/jour)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Mastery (4/Day)": {
+    "translation": "Maîtrise psionique (4/jour)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionics": {
+    "translation": "Psychisme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Purity of Body": {
+    "translation": "Pureté du corps",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Quickened Healing": {
+    "translation": "Guérison accélérée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Radiant Strikes": {
+    "translation": "Attaques radieuses",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rage": {
+    "translation": "Fureur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ranger Archetype": {
+    "translation": "Archétype de Ranger",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ranger Archetype feature": {
+    "translation": "Archétype de chasseur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ranger Subclass": {
+    "translation": "Sous-classe de Ranger",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Reckless Attack": {
+    "translation": "Attaque imprudente",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Relentless Hunter": {
+    "translation": "Chasseur implacable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Relentless Rage": {
+    "translation": "Fureur implacable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Reliable Talent": {
+    "translation": "Compétence éprouvée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Replicate Magic Item": {
+    "translation": "Reproduire un objet magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Restoring Touch": {
+    "translation": "Touch Restaurateur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ritual Adept": {
+    "translation": "Expert rituel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rogue Subclass": {
+    "translation": "Sous-classe de Voleur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Roguish Archetype": {
+    "translation": "Archétype de Voleur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Roguish Archetype feature": {
+    "translation": "Archétype de Voleur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Roving": {
+    "translation": "Errant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sacred Oath": {
+    "translation": "Serment sacré",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sacred Oath feature": {
+    "translation": "Serment sacré",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Scholar": {
+    "translation": "Savant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sear Undead": {
+    "translation": "Brûler les morts-vivants",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Second Wind": {
+    "translation": "Souffle de vie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Second Wind Improvement": {
+    "translation": "Amélioration du Souffle Secondaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Self-Restoration": {
+    "translation": "Auto-guérison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sharp Mind": {
+    "translation": "Esprit vif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sidekick Class": {
+    "translation": "Classe de compagnon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Signature Spells": {
+    "translation": "Sorts Signatureux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Slippery Mind": {
+    "translation": "Esprit fluide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Slow Fall": {
+    "translation": "Chute lente",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sneak Attack": {
+    "translation": "Attaque sournoise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Song of Rest (d10)": {
+    "translation": "Chant de repos (d10)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Song of Rest (d12)": {
+    "translation": "Chant de repos (d12)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Song of Rest (d6)": {
+    "translation": "Chant de repos (1 dés à six faces)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Song of Rest (d8)": {
+    "translation": "Chant de repos (d8)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sorcerer Subclass": {
+    "translation": "Sorcier Sous-classe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sorcerous Origin": {
+    "translation": "Origine sorcière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sorcerous Origin feature": {
+    "translation": "Origine sorcière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sorcerous Restoration": {
+    "translation": "Restoration sorcière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sorcerous Versatility": {
+    "translation": "Souplesse sorcière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sorcery Incarnate": {
+    "translation": "Incarnation de la Sorcellerie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sorcery Points": {
+    "translation": "Points de Sorcellerie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Soul of Artifice": {
+    "translation": "Âme de l'Artificier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spell Mastery": {
+    "translation": "Maîtrise des sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spell-Storing Item": {
+    "translation": "Objet de stockage des sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spellcasting": {
+    "translation": "Lancement de sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spellcasting Focus": {
+    "translation": "Focal magique de sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Steady Aim": {
+    "translation": "Visée assurée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Step of the Wind": {
+    "translation": "Pas du Vent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Stillness of Mind": {
+    "translation": "Calme de l'esprit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Strength of Mind": {
+    "translation": "Force de l'esprit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Stroke of Luck": {
+    "translation": "Coup de chance",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Studied Attacks": {
+    "translation": "Attaques Étudiées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Stunning Strike": {
+    "translation": "Frappe étourdissante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Subclass Feature": {
+    "translation": "Caractéristique de sous-classe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Subclass feature": {
+    "translation": "Caractéristique de sous-classe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Superior Defense": {
+    "translation": "Défense supérieure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Superior Inspiration": {
+    "translation": "Inspiration supérieure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tactical Master": {
+    "translation": "Maître tactique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tactical Mind": {
+    "translation": "Esprit tactique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tactical Shift": {
+    "translation": "Déplacement tactique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Telepathy": {
+    "translation": "Télépathie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Thaumaturge": {
+    "translation": "thaumaturge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:00:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "The Right Tool for the Job": {
+    "translation": "L'outil adéquat pour la tâche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Thieves' Cant": {
+    "translation": "Langage des voleurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Three Extra Attacks": {
+    "translation": "Trois attaques supplémentaires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Timeless Body": {
+    "translation": "Corps intemporel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tinker's Magic": {
+    "translation": "Magie de l'Artificier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tireless": {
+    "translation": "Inlassable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tongue of the Sun and Moon": {
+    "translation": "Langage du Soleil et de la Lune",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tool Expertise": {
+    "translation": "Expertise aux outils",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Trip (Cost: 1d6)": {
+    "translation": "Tirer au sol (Coût : 1d6)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Turn Undead": {
+    "translation": "Tourner les morts-vivants",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Two Extra Attacks": {
+    "translation": "Deux attaques supplémentaires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unarmored Defense": {
+    "translation": "Défense sans armure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unarmored Movement": {
+    "translation": "Déplacement sans armure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unarmored Movement improvement": {
+    "translation": "Amélioration du mouvement à nu-pieds",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Uncanny Dodge": {
+    "translation": "Esquive instinctive",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Uncanny Metabolism": {
+    "translation": "Métamorphose insensée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Using a Discipline": {
+    "translation": "Utiliser une discipline",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vanish": {
+    "translation": "Disparaître",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Warden": {
+    "translation": "Gardien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Warlock Subclass": {
+    "translation": "Sous-classe de Warlock",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Weapon Mastery": {
+    "translation": "Maîtrise des armes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wild Companion": {
+    "translation": "Compagnon Sauvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wild Resurgence": {
+    "translation": "Reflux Sauvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wild Shape": {
+    "translation": "Formes sauvages",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wild Shape Improvement": {
+    "translation": "Amélioration de la Forme Sauvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Withdraw (Cost: 1d6)": {
+    "translation": "Retraite (Coût : 1d6)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wizard Subclass": {
+    "translation": "Sous-classe de magicien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Words of Creation": {
+    "translation": "Paroles de Création",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:01:11",
+    "pipeline_sha": "65b481a08314"
+  }
 }

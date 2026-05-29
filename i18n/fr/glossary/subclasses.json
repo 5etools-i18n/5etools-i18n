@@ -3,9 +3,30 @@
     "translation": "Aberrance",
     "source": "human"
   },
+  "Aberrant Sorcery": {
+    "translation": "Sorcellerie Abérrante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Abjurer": {
+    "translation": "Sorcier abjuriste",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:25",
+    "pipeline_sha": "65b481a08314"
+  },
   "Alchemist": {
     "translation": "Alchimiste",
     "source": "human"
+  },
+  "Ambition Domain (PSA)": {
+    "translation": "Domaine de l'ambition",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:26",
+    "pipeline_sha": "65b481a08314"
   },
   "Arcana Domain": {
     "translation": "Domaine des arcanes",
@@ -18,6 +39,13 @@
   "Arcane Trickster": {
     "translation": "Escroc arcanique",
     "source": "human"
+  },
+  "Archfey Patron": {
+    "translation": "Patron des Fées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:26",
+    "pipeline_sha": "65b481a08314"
   },
   "Armorer": {
     "translation": "Armurier",
@@ -35,6 +63,13 @@
     "translation": "Assassin",
     "source": "human"
   },
+  "Banneret": {
+    "translation": "Bannière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:27",
+    "pipeline_sha": "65b481a08314"
+  },
   "Battle Master": {
     "translation": "Maître de guerre",
     "source": "human"
@@ -47,13 +82,34 @@
     "translation": "Maître des bêtes",
     "source": "human"
   },
+  "Bladesinger": {
+    "translation": "Maître des lames",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:27",
+    "pipeline_sha": "65b481a08314"
+  },
   "Bladesinging": {
     "translation": "Chantelame",
     "source": "human"
   },
+  "Cartographer": {
+    "translation": "Topographe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:27",
+    "pipeline_sha": "65b481a08314"
+  },
   "Cavalier": {
     "translation": "Cavalier",
     "source": "human"
+  },
+  "Celestial Patron": {
+    "translation": "Patron céleste",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:27",
+    "pipeline_sha": "65b481a08314"
   },
   "Champion": {
     "translation": "Champion",
@@ -83,13 +139,34 @@
     "translation": "Cercle de la lune",
     "source": "human"
   },
+  "Circle of the Sea": {
+    "translation": "Cercle de la Mer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:28",
+    "pipeline_sha": "65b481a08314"
+  },
   "Circle of the Shepherd": {
     "translation": "Cercle du berger",
     "source": "human"
   },
+  "Circle of the Stars": {
+    "translation": "Cercle des Étoiles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:28",
+    "pipeline_sha": "65b481a08314"
+  },
   "Circle of Wildfire": {
     "translation": "Cercle des fournaises",
     "source": "human"
+  },
+  "Clockwork Sorcery": {
+    "translation": "Sorcellerie Mécanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:29",
+    "pipeline_sha": "65b481a08314"
   },
   "Clockwork Soul": {
     "translation": "Âme mécanique",
@@ -98,6 +175,13 @@
   "College of Creation": {
     "translation": "Collège de la création",
     "source": "human"
+  },
+  "College of Dance": {
+    "translation": "Collège de la Danse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:29",
+    "pipeline_sha": "65b481a08314"
   },
   "College of Eloquence": {
     "translation": "Collège de l'éloquence",
@@ -119,6 +203,13 @@
     "translation": "Collège des épées",
     "source": "human"
   },
+  "College of the Moon": {
+    "translation": "Collège de la Lune",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:30",
+    "pipeline_sha": "65b481a08314"
+  },
   "College of Valor": {
     "translation": "Collège de la vaillance",
     "source": "human"
@@ -135,9 +226,23 @@
     "translation": "Âme divine",
     "source": "human"
   },
+  "Diviner": {
+    "translation": "Devin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:30",
+    "pipeline_sha": "65b481a08314"
+  },
   "Draconic Bloodline": {
     "translation": "Lignée draconique",
     "source": "human"
+  },
+  "Draconic Sorcery": {
+    "translation": "Sorcellerie draconique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:30",
+    "pipeline_sha": "65b481a08314"
   },
   "Drakewarden": {
     "translation": "Gardien de drake",
@@ -151,9 +256,23 @@
     "translation": "Chevalier occulte",
     "source": "human"
   },
+  "Evoker": {
+    "translation": "Évocateur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:30",
+    "pipeline_sha": "65b481a08314"
+  },
   "Fey Wanderer": {
     "translation": "Vagabond féerique",
     "source": "human"
+  },
+  "Fiend Patron": {
+    "translation": "Patron des Fiens",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:31",
+    "pipeline_sha": "65b481a08314"
   },
   "Forge Domain": {
     "translation": "Domaine de la forge",
@@ -171,6 +290,13 @@
     "translation": "Magie graviturgique",
     "source": "human"
   },
+  "Great Old One Patron": {
+    "translation": "Patron de l'Étrange Ancien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:31",
+    "pipeline_sha": "65b481a08314"
+  },
   "Horizon Walker": {
     "translation": "Arpenteur de l'horizon",
     "source": "human"
@@ -179,6 +305,13 @@
     "translation": "Chasseur",
     "source": "human"
   },
+  "Illusionist": {
+    "translation": "Sorcier de l'illusion",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:32",
+    "pipeline_sha": "65b481a08314"
+  },
   "Inquisitive": {
     "translation": "Enquêteur",
     "source": "human"
@@ -186,6 +319,13 @@
   "Knowledge Domain": {
     "translation": "Domaine du savoir",
     "source": "human"
+  },
+  "Knowledge Domain (PSA)": {
+    "translation": "Domaine de la Connaissance",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:32",
+    "pipeline_sha": "65b481a08314"
   },
   "Life Domain": {
     "translation": "Domaine de la vie",
@@ -235,6 +375,13 @@
     "translation": "Serment de la couronne",
     "source": "human"
   },
+  "Oath of the Noble Genies": {
+    "translation": "Serment des Génies Nobles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:33",
+    "pipeline_sha": "65b481a08314"
+  },
   "Oath of the Watchers": {
     "translation": "Serment des guetteurs",
     "source": "human"
@@ -254,6 +401,48 @@
   "Order of Scribes": {
     "translation": "Ordre des scribes",
     "source": "human"
+  },
+  "Order of the Avatar": {
+    "translation": "Ordre de l'Avatar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Order of the Awakened": {
+    "translation": "Ordre des Éveillés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Order of the Immortal": {
+    "translation": "Ordre de l'Immortel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Order of the Nomad": {
+    "translation": "Ordre du nomade",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Order of the Soul Knife": {
+    "translation": "Ordre du Couteau de l'Âme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Order of the Wu Jen": {
+    "translation": "Ordre du wu jen",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:35",
+    "pipeline_sha": "65b481a08314"
   },
   "Path of the Ancestral Guardian": {
     "translation": "Voie du gardien ancestral",
@@ -283,6 +472,20 @@
     "translation": "Voie du guerrier totem",
     "source": "human"
   },
+  "Path of the Wild Heart": {
+    "translation": "Voie du Cœur Sauvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Path of the World Tree": {
+    "translation": "Voie de l'Arbre-Monde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:36",
+    "pipeline_sha": "65b481a08314"
+  },
   "Path of the Zealot": {
     "translation": "Voie du zélote",
     "source": "human"
@@ -306,6 +509,20 @@
   "Purple Dragon Knight": {
     "translation": "Chevalier du dragon pourpre",
     "source": "human"
+  },
+  "Purple Dragon Knight (Banneret)": {
+    "translation": "Chevalier du dragon pourpre (Bannière)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pyromancer (PSK)": {
+    "translation": "Pyromancien (PSK)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:37",
+    "pipeline_sha": "65b481a08314"
   },
   "Rune Knight": {
     "translation": "Chevalier runique",
@@ -347,6 +564,13 @@
     "translation": "École de transmutation",
     "source": "human"
   },
+  "Scion of the Three": {
+    "translation": "Descendant des Trois",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:37",
+    "pipeline_sha": "65b481a08314"
+  },
   "Scout": {
     "translation": "Éclaireur",
     "source": "human"
@@ -355,13 +579,34 @@
     "translation": "Magie des ombres",
     "source": "human"
   },
+  "Solidarity Domain (PSA)": {
+    "translation": "Domain de la Solidarité (ASV)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:38",
+    "pipeline_sha": "65b481a08314"
+  },
   "Soulknife": {
     "translation": "Âme acérée",
     "source": "human"
   },
+  "Spellfire Sorcery": {
+    "translation": "Sorcellerie de feu magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:38",
+    "pipeline_sha": "65b481a08314"
+  },
   "Storm Sorcery": {
     "translation": "Sorcellerie des tempêtes",
     "source": "human"
+  },
+  "Strength Domain (PSA)": {
+    "translation": "Domain de la Force",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:39",
+    "pipeline_sha": "65b481a08314"
   },
   "Swarmkeeper": {
     "translation": "Gardien des nuées",
@@ -431,6 +676,34 @@
     "translation": "Magie de guerre",
     "source": "human"
   },
+  "Warrior of Mercy": {
+    "translation": "Guerrier de la Pitié",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Warrior of Shadow": {
+    "translation": "Guerrier de l'Ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Warrior of the Elements": {
+    "translation": "Guerrier des Éléments",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Warrior of the Open Hand": {
+    "translation": "Guerrier de la Main Ouverte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:40",
+    "pipeline_sha": "65b481a08314"
+  },
   "Way of Mercy": {
     "translation": "Voie de la miséricorde",
     "source": "human"
@@ -438,6 +711,13 @@
   "Way of Shadow": {
     "translation": "Voie de l'ombre",
     "source": "human"
+  },
+  "Way of the Ascendant Dragon": {
+    "translation": "Voie du dragon ascendant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:41",
+    "pipeline_sha": "65b481a08314"
   },
   "Way of the Astral Self": {
     "translation": "Voie de l'astre intérieur",
@@ -470,5 +750,26 @@
   "Wild Magic": {
     "translation": "Magie sauvage",
     "source": "human"
+  },
+  "Wild Magic Sorcery": {
+    "translation": "Sorcellerie sauvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Winter Walker": {
+    "translation": "Marcheur d'Hiver",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Zeal Domain (PSA)": {
+    "translation": "Domaine du Zèle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T13:11:42",
+    "pipeline_sha": "65b481a08314"
   }
 }

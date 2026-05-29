@@ -1,1 +1,485 @@
-{}
+{
+  "Acidic Bile Sprayer": {
+    "translation": "Pulvérisateur de bile acide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Apparatus of Kwalish": {
+    "translation": "Le Dispositif de Kwalish",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Arcane Artillery": {
+    "translation": "Artillerie Arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Astral Brig": {
+    "translation": "Brig astrale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Astral Skiff": {
+    "translation": "Skiffe astrale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Battle Balloon": {
+    "translation": "Ballon de combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bombard": {
+    "translation": "Bombarde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bones of Endless Toil": {
+    "translation": "Os du Labeur Infini",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Canian Armor": {
+    "translation": "Armure Canienne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Churning Hull": {
+    "translation": "Coque tourbillonnante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Clockwork Oars": {
+    "translation": "Rames mécaniques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Concussive Rounds": {
+    "translation": "Balles concussives",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Damselfly Ship": {
+    "translation": "Navire Libellule",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Death Vessel": {
+    "translation": "Vaisseau de la Mort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Defiant Sails": {
+    "translation": "Voiles Défiantes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Demon Grinder": {
+    "translation": "Broyeur de démons",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Devil's Ride": {
+    "translation": "Monture du Diable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dragon Sails": {
+    "translation": "Voiles du Dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ever-Full Sails": {
+    "translation": "Voiles Toujours Pleines",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Explosive Rounds": {
+    "translation": "Balles explosives",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flamethrower": {
+    "translation": "Lance-flammes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flying Fish Ship": {
+    "translation": "Navire-Poisson Volant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Frost-Locked Hull": {
+    "translation": "Coque gelée par le givre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Galley": {
+    "translation": "galère",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Gilded Death Armor": {
+    "translation": "Armure de la Mort dorée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Grasping Rounds": {
+    "translation": "Tours saisissantes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Guardian Figurehead": {
+    "translation": "Garde de proue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hammerhead Ship": {
+    "translation": "Navire Marteau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Infernal Screamer": {
+    "translation": "Cri infernal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Keelboat": {
+    "translation": "Chaloupe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lamprey Ship": {
+    "translation": "Navire Lamproie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Living Ship": {
+    "translation": "Navire vivant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Living Vessel": {
+    "translation": "Vase Vivant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Longship": {
+    "translation": "Drakkar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lyrandar Air Cruiser": {
+    "translation": "Cruiser aérien Lyrandar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lyrandar Skyskiff": {
+    "translation": "Skif air Lyrandar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mechanical Beholder": {
+    "translation": "Behémoth Mécanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nautiloid": {
+    "translation": "Nautiloïde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Necrotic Smoke Screen": {
+    "translation": "Écran de fumée nécrosique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nightspider": {
+    "translation": "Araignée de la Nuit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Planar Raider": {
+    "translation": "Raiders planaires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Red Dragon Figurehead": {
+    "translation": "Figure de proue du dragon rouge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Reinforced Hull": {
+    "translation": "Coque renforcée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rowboat": {
+    "translation": "Barque à rames",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sailing Ship": {
+    "translation": "Voilier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Scavenger": {
+    "translation": "Vautour",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Scorpion Ship": {
+    "translation": "Navire Scorpion",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Screaming Sails": {
+    "translation": "Voiles hurlantes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Scything Oars": {
+    "translation": "Rames faucheuses",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shrike Ship": {
+    "translation": "Vaisseau Shriek",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Smuggler's Banner": {
+    "translation": "Bannière du contrebandier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Soul Spike Armor": {
+    "translation": "Armure de la Pointe d'Âme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Space Galleon": {
+    "translation": "Galère spatiale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Squid Ship": {
+    "translation": "Navire Calamar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Stahlmaster": {
+    "translation": "Maître d'acier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Star Moth": {
+    "translation": "Moth des étoiles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Storm Giant Figurehead": {
+    "translation": "Figure de proue du géant des tempêtes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Strider Airship": {
+    "translation": "Aéronef Strideur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Styx Sprayer": {
+    "translation": "Vaporisateur du Styx",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tasha's Creeping Keelboat": {
+    "translation": "La péniche rampante de Tasha",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Taskmaster's Drums": {
+    "translation": "Tambours du Maître des Tâches",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Teleporter": {
+    "translation": "Téléporteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tormentor": {
+    "translation": "Tourmenteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Turtle Ship": {
+    "translation": "Navire Tortue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tyrant Ship": {
+    "translation": "Vaisseau tyran",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Venatrix": {
+    "translation": "Chasseresse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vigilant Watch": {
+    "translation": "Garde Vigilante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Warship": {
+    "translation": "Navire de guerre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wasp Ship": {
+    "translation": "Vaisseau Guêpe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:58",
+    "pipeline_sha": "65b481a08314"
+  }
+}

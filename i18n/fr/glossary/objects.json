@@ -1,1 +1,212 @@
-{}
+{
+  "Animated Ghaunadaur Statue": {
+    "translation": "Statue animée de Ghaunadaur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Automatic Ballista": {
+    "translation": "Baliste automatique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ballista": {
+    "translation": "Baliste",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boilerdrak": {
+    "translation": "Chaudière-dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cannon": {
+    "translation": "Canon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Captain A-Hole": {
+    "translation": "Capitaine Bide-Cul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Clockwork Trebuchet": {
+    "translation": "Trébuchet mécanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Decrepit Mangonel": {
+    "translation": "Mangoneau délabré",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Cannon": {
+    "translation": "Canon arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Cannon, Flamethrower": {
+    "translation": "Canon arcanique : lance-flammes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Cannon, Force Ballista": {
+    "translation": "Canon arcanique : Baliste de force",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eldritch Cannon, Protector": {
+    "translation": "Canon arcanique protecteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Enchanted Ballista": {
+    "translation": "Baliste enchantée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flamethrower Coach": {
+    "translation": "Entraîneur à lance-flammes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Forge Launcher": {
+    "translation": "Lance-forge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Generic Object": {
+    "translation": "Objet générique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Gnomeflinger": {
+    "translation": "Lance-gnomes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Gulthias Tree": {
+    "translation": "Arbre de Gulthias",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ice Troll Heart": {
+    "translation": "Cœur de troll des glaces",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Keg Launcher": {
+    "translation": "Lanceur de tonneaux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lightning Cannon": {
+    "translation": "Canon foudroyant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mangonel": {
+    "translation": "mangonneau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ram": {
+    "translation": "Bélier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Siege Tower": {
+    "translation": "Tour de siège",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spirit Blister": {
+    "translation": "Cloque spirituelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Storm Cannon": {
+    "translation": "Canon de la tempête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Suspended Cauldron": {
+    "translation": "Chaudron suspendu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "The Head": {
+    "translation": "La Tête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Trebuchet": {
+    "translation": "Trébuchet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unborn Palanquin": {
+    "translation": "Litière non-née",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:10",
+    "pipeline_sha": "65b481a08314"
+  }
+}

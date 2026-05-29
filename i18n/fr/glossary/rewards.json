@@ -1,1 +1,1808 @@
-{}
+{
+  "Ancient Seal": {
+    "translation": "Sceau Ancien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Arcane Study Charm": {
+    "translation": "Charme d'étude arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Athreos's Devotee": {
+    "translation": "Dévot d'Athréos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Athreos's Disciple": {
+    "translation": "Disciple d'Athréos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Athreos's Votary": {
+    "translation": "Votaire d'Athréos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Azorius Charm": {
+    "translation": "Charme d'Azorius",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Bloody Might": {
+    "translation": "Sceau de la Puissance Sanglante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Dumathoin": {
+    "translation": "Bienfait de Dumathoin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Health": {
+    "translation": "Bienfait de Santé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Lonely Genius": {
+    "translation": "Sceau du Génie Solitaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Magic Resistance": {
+    "translation": "Sceau de Résistance Magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Protection": {
+    "translation": "Sceau de la protection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of the Frostmaiden": {
+    "translation": "Bienfait de la Dame des Glaces",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of the Lone Champion": {
+    "translation": "Sceau du champion solitaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of the Morninglord": {
+    "translation": "Bienfait du Seigneur de l'Aube",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of the Solipsistic Mind": {
+    "translation": "Bienfait de l'Esprit Solipsiste",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Understanding": {
+    "translation": "Bienfait de Compréhension",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Unearned Riches": {
+    "translation": "Bienfait de richesses acquises sans effort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Valhalla": {
+    "translation": "Bienfait de Valhala",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Weapon Enhancement": {
+    "translation": "Sceau d'Amélioration des Armes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Blessing of Wound Closure": {
+    "translation": "Sceau de Fermeture des Plaies",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Combat Prowess": {
+    "translation": "Don de la prouesse au combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Dimensional Travel": {
+    "translation": "Don de voyage dimensionnel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Fate": {
+    "translation": "Don du Destin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Fortitude": {
+    "translation": "Don de la Force",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of High Magic": {
+    "translation": "Don de Haute Magie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Immortality": {
+    "translation": "Don d'Immortalité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Invincibility": {
+    "translation": "Don d'Invulnérabilité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Irresistible Offense": {
+    "translation": "Don de l'Offensive Irrésistible",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Luck": {
+    "translation": "Don de Chance",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Magic Resistance": {
+    "translation": "Don de résistance magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Peerless Aim": {
+    "translation": "Don de Visée Impériale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Perfect Health": {
+    "translation": "Don de santé parfaite",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Planar Travel": {
+    "translation": "Don de voyage planétaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Quick Casting": {
+    "translation": "Don de l'Incantation Rapide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Recovery": {
+    "translation": "Don de guérison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Resilience": {
+    "translation": "Don de Résistance",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Skill Proficiency": {
+    "translation": "Don de compétence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Speed": {
+    "translation": "Don de Vitesse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Spell Mastery": {
+    "translation": "Don de maîtrise des sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Spell Recall": {
+    "translation": "Don de rappel des sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Fire Soul": {
+    "translation": "Don de l'Âme du Feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Night Spirit": {
+    "translation": "Don du Esprit de la Nuit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Stormborn": {
+    "translation": "Don du Né-né",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of the Unfettered": {
+    "translation": "Don de l'Affranchi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Truesight": {
+    "translation": "Don de vision vraie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boon of Undetectability": {
+    "translation": "Don de l'indétectabilité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Boros Charm": {
+    "translation": "Charme de Boros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Broken Vow": {
+    "translation": "Vœu Brisé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Affliction": {
+    "translation": "Champion de l'Affliction",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Deception": {
+    "translation": "Champion de la Tromperie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Destiny": {
+    "translation": "Champion de la Destinée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Harvests": {
+    "translation": "Champion des Récoltes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Horizons": {
+    "translation": "Champion des horizons",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Slaughter": {
+    "translation": "Champion de la Boucherie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Storms": {
+    "translation": "Champion des Tempêtes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of the Dead": {
+    "translation": "Champion des Morts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of the Forge": {
+    "translation": "Champion du Forgeron",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of the Hunt": {
+    "translation": "Champion de la Chasse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of the Passage": {
+    "translation": "Champion du Passage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of the Polis": {
+    "translation": "Champion du Pôle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of the Sea": {
+    "translation": "Champion de la Mer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of the Sun": {
+    "translation": "Champion du Soleil",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Champion of Victory": {
+    "translation": "Vainqueur de la Victoire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Agelessness": {
+    "translation": "Amulette de l'Éternité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Air Bubbles": {
+    "translation": "Amulette de Bulles d'Air",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Animal Conjuring": {
+    "translation": "Amulette de conjuration animale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:19:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Argonnessen": {
+    "translation": "Amulette d'Argonnèsien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Ashtakala": {
+    "translation": "Amulette d'Ashtakala",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Balance": {
+    "translation": "Amulette de l'Équilibre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Biting Cold": {
+    "translation": "Amulette du froid mordant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Bounty": {
+    "translation": "Amulette de l'Abondance",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Cold Resistance": {
+    "translation": "Amulette de résistance au froid",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Cozmioko's Glory": {
+    "translation": "Amulette de la Gloire de Cozmioko",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Cure Wounds": {
+    "translation": "Amulette de Guérison des Blessures",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Darkvision": {
+    "translation": "Amulette de vision nocturne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Dhakaan": {
+    "translation": "Amulette de Dhakaan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Diabolical Inspiration": {
+    "translation": "Sceau de l'Inspiration diabolique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Druidcraft": {
+    "translation": "Amulette de druidisme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Euryale": {
+    "translation": "Amulette d'Euryale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Feather Falling": {
+    "translation": "Amulette de Chute Plumeuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Greater Conscription": {
+    "translation": "Amulette de conscription majeure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Hellish Rebuke": {
+    "translation": "Amulette de Réplique infernale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Heroism": {
+    "translation": "Amulette de l'héroïsme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Instant Tools": {
+    "translation": "Amulette des Outils Immédiats",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Invisibility": {
+    "translation": "Amulette d'invisibilité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Khyber": {
+    "translation": "Amulette de Khyber",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Lesser Conscription": {
+    "translation": "Amulette de la conscription mineure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Lightning Bolt": {
+    "translation": "Amulette de Foudre Éclair",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Many Things": {
+    "translation": "Amulette de nombreuses choses",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Many Tongues": {
+    "translation": "Amulette des mille langues",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Nine Lives": {
+    "translation": "Amulette des Neuf Vies",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Purplemancy": {
+    "translation": "Amulette de Pourpremanie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Restoration": {
+    "translation": "Amulette de Restauration",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Ruin": {
+    "translation": "Amulette de la ruine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Sending": {
+    "translation": "Amulette d'Envoi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Snowball Strike": {
+    "translation": "Amulette de Frappe du Bouleau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Adamant": {
+    "translation": "Amulette d'adamantin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Comet": {
+    "translation": "Amulette de la Comète",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Creeping Hand": {
+    "translation": "Amulette de la Main Rampante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Crystal Heart": {
+    "translation": "Amulette du Cœur de Cristal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Donjon": {
+    "translation": "Don de la Forteresse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Eldritch Eye": {
+    "translation": "Sceau de l'Œil Éldritch",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Fates": {
+    "translation": "Amulette des Destinées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Flames": {
+    "translation": "Amulette des flammes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Fool": {
+    "translation": "Sceau de l'Idiot",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Gem": {
+    "translation": "Sceau du joyau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Ghoul": {
+    "translation": "Amulette du Goule",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Heroes' Feast": {
+    "translation": "Amulette du Festin des Héros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Ice Troll": {
+    "translation": "Amulette du troll de glace",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Jester": {
+    "translation": "Sceau du bouffon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Key": {
+    "translation": "Sceau de la Clé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Knight": {
+    "translation": "Amulette du Chevalier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Maimed": {
+    "translation": "Amulette du Blessé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Mirage": {
+    "translation": "Amulette du mirage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Moon": {
+    "translation": "Amulette de la Lune",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Puzzle": {
+    "translation": "Sceau de l'Énigme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Rogue": {
+    "translation": "Sceau du Voleur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Sage": {
+    "translation": "Amulette du Sceptique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Skull": {
+    "translation": "Amulette du Crâne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Slayer": {
+    "translation": "Sceau du Tueur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Snow Walker": {
+    "translation": "Amulette du Marcheur des Neiges",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Star": {
+    "translation": "Amulette de l'Étoile",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Storm": {
+    "translation": "Amulette de l'Orage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Stumblenoodle": {
+    "translation": "Amulette du Noodle Trébuchant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Sun": {
+    "translation": "Amulette du Soleil",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Swollen Hag": {
+    "translation": "Amulette de la Sorcière Enflée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Talons": {
+    "translation": "Amulette des Griffes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Throne": {
+    "translation": "Amulette du Trône",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Traveler's Haven": {
+    "translation": "Amulette du Refuge des Voyageurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Void": {
+    "translation": "Sceau du Vide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of the Water Bearer": {
+    "translation": "Amulette du Porteur d'Eau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Treasure Sense": {
+    "translation": "Amulette de Sens du Trésor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Vicious Mockery": {
+    "translation": "Sceau de la Moquerie Méchante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Vitality": {
+    "translation": "Amulette de vitalité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Water Breathing": {
+    "translation": "Amulette de Respiration Aquatique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Charm of Xen'drik": {
+    "translation": "Sceau de Xéndric",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Clay No-Face's Charm": {
+    "translation": "Charme du Visage-de-Terre Sans-Masque de l'Argile",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Dahlver-Nar, He of the Many Teeth": {
+    "translation": "Don sombre de Dahlver-Nar le aux nombreuses dents",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Delban, the Star of Ice and Hate": {
+    "translation": "Don sombre de Delban, l'Étoile du Givre et de la Haine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Drizlash, the Nine-Eyed Spider": {
+    "translation": "Don sombre de Drizlash l'Araignée à neuf yeux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Fekre, Queen of Poxes": {
+    "translation": "Don sombre de Fekre, Reine des Épidémies",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Great Taar Haak, the Five-Headed Destroyer": {
+    "translation": "Don sombre de Grand Taar Haak le Détructeur à Cinq Têtes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Khirad, the Star of Secrets": {
+    "translation": "Don sombre de Khirad, l'Étoile des secrets",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Norganas, the Finger of Oblivion": {
+    "translation": "Don sombre de Norganas, le Doigt d'Oubli",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Savnok the Inscrutable": {
+    "translation": "Don sombre de Savnok l'Insondable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Seriach, the Hell Hound Whisperer": {
+    "translation": "Don sombre de Seriach le Chuchoteur des Chiens d'Enfer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Shami-Amourae, the Lady of Delights": {
+    "translation": "Don sombre de Shami-Amourae la Dame des Délices",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Sykane, the Soul Hungerer": {
+    "translation": "Don sombre de Sykane le Faim d'Âmes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Tarakamedes, the Grave Wyrm": {
+    "translation": "Don sombre de Tarakamèdes le Ver des Tombes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Vaund the Evasive": {
+    "translation": "Don sombre de Vaud l'Évanescent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Yog the Invincible": {
+    "translation": "Don sombre de Yogg l'Invincible",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Yrrga, the Eye of Shadows": {
+    "translation": "Don sombre de Yrrga, l'Œil des Ombres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Zantras, the Kingmaker": {
+    "translation": "Don sombre de Zantras le Roi-Créateur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dark Gift of Zrin-Hala, the Howling Storm": {
+    "translation": "Don sombre de Zrin-Hala la Tempête hurlante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:20:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dimir Charm": {
+    "translation": "Charme de Dimir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Draconic Familiar": {
+    "translation": "Compagnon draconique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Draconic Rebirth": {
+    "translation": "Rebâtard draconique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Draconic Senses": {
+    "translation": "Sens draconiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dragon Queen's Will": {
+    "translation": "Volonté de la Reine Dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Echo of Dragonsight": {
+    "translation": "Écho du Regard des dragons",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ephara's Devotee": {
+    "translation": "Dévot d'Ephra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ephara's Disciple": {
+    "translation": "Disciple d'Ephra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ephara's Votary": {
+    "translation": "Votaire d'Ephra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Erebos's Devotee": {
+    "translation": "Disciple d'Erebos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Erebos's Disciple": {
+    "translation": "Disciple d'Erebos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Erebos's Votary": {
+    "translation": "Votaire d'Erebos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Eyes of the Impossible": {
+    "translation": "Yeux de l'Impossible",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Favor of the Heroic Steed": {
+    "translation": "Grâce du destrier héroïque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Final Breath": {
+    "translation": "Dernier Souffle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Abhorrence": {
+    "translation": "Fragments d'Horreur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Attachment": {
+    "translation": "Fragments d'attachement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Deception": {
+    "translation": "Fragments de la Tromperie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Despondence": {
+    "translation": "Fragments de Désespoir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Intransigence": {
+    "translation": "Fragments d'Intransigeance",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Loathing": {
+    "translation": "Fragments de Haine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Melancholy": {
+    "translation": "Fragments de Mélancolie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Pity": {
+    "translation": "Fragments de pitié",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fragment of Rancor": {
+    "translation": "Fragments de la Colère",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Frightful Presence": {
+    "translation": "Présence terrifiante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Golgari Charm": {
+    "translation": "Charme de Golgari",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Gruul Charm": {
+    "translation": "Charme de Gruul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Habbakuk's Blessing": {
+    "translation": "Bénédiction de Habbakuk",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heliod's Devotee": {
+    "translation": "Dévot d'Hélios",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heliod's Disciple": {
+    "translation": "Disciple d'Hélios",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heliod's Votary": {
+    "translation": "Votaire d'Hélios",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "I'jin": {
+    "translation": "L'Ijinn",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Innocent Blood": {
+    "translation": "Sang Innocent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Iroas's Devotee": {
+    "translation": "Dévot d'Iroas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Iroas's Disciple": {
+    "translation": "Disciple d'Iroas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Iroas's Votary": {
+    "translation": "Votaire d'Iroas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Izzet Charm": {
+    "translation": "Charme Izzet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Joho's Charm": {
+    "translation": "Charme de Joho",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Karametra's Devotee": {
+    "translation": "Dévot de Karamétra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Karametra's Disciple": {
+    "translation": "Disciple de Karamétra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Karametra's Votary": {
+    "translation": "Votif de Karamétra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Keranos's Devotee": {
+    "translation": "Dévot de Keranos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Keranos's Disciple": {
+    "translation": "Disciple de Keranos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Keranos's Votary": {
+    "translation": "Votaire de Keranos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Klothys's Devotee": {
+    "translation": "Dévot de Klothys",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Klothys's Disciple": {
+    "translation": "Disciple de Klothys",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Klothys's Votary": {
+    "translation": "Votif de Klothys",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Kruphix's Devotee": {
+    "translation": "Dévot de Kruphix",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Kruphix's Disciple": {
+    "translation": "Disciple de Kruphix",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Kruphix's Votary": {
+    "translation": "Votif de Kruphix",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Kubazan": {
+    "translation": "Cubançon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Daanvi, the Perfect Order": {
+    "translation": "Charisme manifesté de Daanvi l'Ordre Parfait",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Dolurrh, the Realm of the Dead": {
+    "translation": "Charme Manifesté de Dolurrh, le Royaume des Morts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Fernia, the Sea of Fire": {
+    "translation": "Charisme manifesté de Fernia, la Mer du Feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Irian, the Eternal Dawn": {
+    "translation": "Charme manifesté d'Irian, l'Aube Éternelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Lamannia, the Twilight Forest": {
+    "translation": "Charme Manifesté de Lamannia, la Forêt Crépusculaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Mabar, the Endless Night": {
+    "translation": "Charme manifesté de Mabar la Nuit sans fin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Risia, the Plain of Ice": {
+    "translation": "Charme manifesté de Risia la Plaine des Glaces",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Shavarath, the Battleground": {
+    "translation": "Charme Manifesté de Shavarath, le Champ de Bataille",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Syrania, the Azure Sky": {
+    "translation": "Charme Manifesté de Syrania, le Ciel Azur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Thelanis, the Faerie Court": {
+    "translation": "Charme manifesté de Thélanis, la Cour féerique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Manifest Charm of Xoriat, the Realm of Delirium": {
+    "translation": "Charisme Manifesté de Xoriat, le Royaume du Délire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Moa": {
+    "translation": "Moas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mogis's Devotee": {
+    "translation": "Dévot de Mogis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mogis's Disciple": {
+    "translation": "Disciple de Mogis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mogis's Votary": {
+    "translation": "Votif de Mogis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nangnang": {
+    "translation": "Rire de Nangnang",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nylea's Devotee": {
+    "translation": "Dévot de Nylea",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nylea's Disciple": {
+    "translation": "Disciple de Nylea",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nylea's Votary": {
+    "translation": "Votaire de Nylea",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Obo'laka": {
+    "translation": "Obo'la",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Observatory Charm": {
+    "translation": "Charme de l'observatoire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Orzhov Charm": {
+    "translation": "Charme d'Orzov",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Papazotl": {
+    "translation": "Papa Zótl",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pharika's Devotee": {
+    "translation": "Dévot de Pharika",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pharika's Disciple": {
+    "translation": "Disciple de Pharika",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Pharika's Votary": {
+    "translation": "Votif de Pharika",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Phenax's Devotee": {
+    "translation": "Dévot de Phénix",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Phenax's Disciple": {
+    "translation": "Disciple de Phenax",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Phenax's Votary": {
+    "translation": "Votaire de Phenax",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Psionic Reach": {
+    "translation": "Portée Psionique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Purphoros's Devotee": {
+    "translation": "Disciple de Purphoros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Purphoros's Disciple": {
+    "translation": "Disciple de Purphoros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Purphoros's Votary": {
+    "translation": "Votif de Purphoros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rakdos Charm": {
+    "translation": "Charme de Rakdos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Reliquary Charm": {
+    "translation": "Charme du reliquaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sanctuary Charm": {
+    "translation": "Charme de Sanctuaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sanctum Charm": {
+    "translation": "Charme du Sanctuaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Scaled Toughness": {
+    "translation": "Robustesse Écailleuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Selesnya Charm": {
+    "translation": "Charme de Selesnya",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shagambi": {
+    "translation": "Chamagri",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:21:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Simic Charm": {
+    "translation": "Charme Simique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Strawbundle's Charm": {
+    "translation": "Charme de la Botte-de-Paille",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Thassa's Devotee": {
+    "translation": "Disciple de Thassa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Thassa's Disciple": {
+    "translation": "Disciple de Thassa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Thassa's Votary": {
+    "translation": "Votif de Thassa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "The Blessed of Corellon": {
+    "translation": "Le Béni de Corellon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Time of the Dragon": {
+    "translation": "Temps du dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tongue of the Dragon": {
+    "translation": "Langage du dragon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unkh": {
+    "translation": "Ankheg",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vlagomir's Spark": {
+    "translation": "Étincelle de Vlagomir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wongo": {
+    "translation": "Wongo",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Yuan-Ti Pureblood Transformation": {
+    "translation": "Transformation du Yuan-ti Sang-Pur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:22:06",
+    "pipeline_sha": "65b481a08314"
+  }
+}

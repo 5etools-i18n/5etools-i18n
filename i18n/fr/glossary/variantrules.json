@@ -1,1 +1,1563 @@
-{}
+{
+  "Ability Check": {
+    "translation": "Test de compétence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ability Score and Modifier": {
+    "translation": "Score et Modificateur de Caractéristique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Action": {
+    "translation": "action",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Action Options": {
+    "translation": "Options d'action",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Adamantine Weapons": {
+    "translation": "Armes en adamantin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Advantage": {
+    "translation": "Avantage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Adventure": {
+    "translation": "Aventure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Alien Technology": {
+    "translation": "Technologie extraterrestre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Alignment": {
+    "translation": "Alignement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ally": {
+    "translation": "Allié",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Alternatives to Epic Boons": {
+    "translation": "Variantes aux Privilèges Épiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Area of Effect": {
+    "translation": "Zone d'effet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Armor Class": {
+    "translation": "Classe d'armure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Armor Training": {
+    "translation": "Entraînement à l'armure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Attack Roll": {
+    "translation": "Jet d'attaque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Attitude": {
+    "translation": "Humeur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Attunement": {
+    "translation": "Liaison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Automatic Success": {
+    "translation": "Succès automatique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bonus Action": {
+    "translation": "Action bonus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Breaking Objects": {
+    "translation": "Casser des objets",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Bright Light": {
+    "translation": "Lumière vive",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Burrow Speed": {
+    "translation": "Vitesse de fouille",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Campaign": {
+    "translation": "Campagne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cantrip": {
+    "translation": "Tour de magie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Carrying Capacity": {
+    "translation": "Portée de charge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Challenge Rating": {
+    "translation": "Défi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Character Sheet": {
+    "translation": "Fiche de personnage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cleaving Through Creatures": {
+    "translation": "Trancher à travers les créatures",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Climb Speed": {
+    "translation": "Vitesse d'escalade",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Climbing": {
+    "translation": "Escalade",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Condition": {
+    "translation": "État",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cone [Area of Effect]": {
+    "translation": "Conique (Zone d'effet)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cover": {
+    "translation": "Couverture",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Crashing": {
+    "translation": "Écrasement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Crawling": {
+    "translation": "Ramper",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Creature": {
+    "translation": "Créature",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Creature Type": {
+    "translation": "Type de créature",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Crew": {
+    "translation": "Équipage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Critical Hit": {
+    "translation": "Coup critique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cube [Area of Effect]": {
+    "translation": "Cubique (Zone d'effet)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Curses": {
+    "translation": "Malédictions",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Customizing Ability Scores": {
+    "translation": "Personnalisation des caractéristiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Customizing Your Origin": {
+    "translation": "Personnalisation de votre origine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:39",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Cylinder [Area of Effect]": {
+    "translation": "Cylindre (Zone d'effet)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "D20 Test": {
+    "translation": "Test au d20",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Damage": {
+    "translation": "Dégâts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Damage Roll": {
+    "translation": "Lancer de dégâts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Damage Threshold": {
+    "translation": "Seuil de dégâts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Damage Types": {
+    "translation": "Types de dégâts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Darkness": {
+    "translation": "Obscurité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:42",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dead": {
+    "translation": "Mort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Death Saving Throw": {
+    "translation": "Jeton de salut contre la mort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Diagonals": {
+    "translation": "Les diagonales",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Difficult Terrain": {
+    "translation": "Terrain difficile",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Difficulty Class": {
+    "translation": "Cible de difficulté",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Dim Light": {
+    "translation": "Lumière tamisée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Disadvantage": {
+    "translation": "Désavantage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Building a Stronghold": {
+    "translation": "Activité de temps libre : Construction d'une forteresse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Buying a Magic Item": {
+    "translation": "Activité de temps libre : Acheter un objet magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Carousing": {
+    "translation": "Fête et débauche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Crafting": {
+    "translation": "Activité de temps libre : Fabrication",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Crafting a Magic Item": {
+    "translation": "Activité de temps libre : Création d'un objet magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Crafting an Item": {
+    "translation": "Activité de temps libre : Création d'un objet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:23:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Crime": {
+    "translation": "Activité de temps libre : Criminalité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Gaining Renown": {
+    "translation": "Activité de temps libre : Acquérir la renommée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Gambling": {
+    "translation": "Activité de temps libre : Jeux d'argent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Performing Sacred Rites": {
+    "translation": "Activité de temps libre : accomplir des rites sacrés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Pit Fighting": {
+    "translation": "Activité de temps libre : Combats d'arène",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Practicing a Profession": {
+    "translation": "Activité de temps libre : Pratiquer un métier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Recuperating": {
+    "translation": "Activité de temps libre : Se reposer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Relaxation": {
+    "translation": "Activité de temps libre : Détente",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Religious Service": {
+    "translation": "Activité de temps libre : Cérémonie religieuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Research": {
+    "translation": "Activité de temps libre : Recherche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Researching": {
+    "translation": "Activité de temps libre : Recherche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:25",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Running a Business": {
+    "translation": "Activité de temps libre : Gérer une entreprise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Scribing a Spell Scroll": {
+    "translation": "Activité de temps libre : Copie d'un rouleau magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Selling a Magic Item": {
+    "translation": "Activité de temps libre : Vente d'un objet magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:27",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Selling Magic Items": {
+    "translation": "Activité de temps libre : Vente d'objets magiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:28",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Sowing Rumors": {
+    "translation": "Activité de temps libre : Semer des rumeurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:29",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Training": {
+    "translation": "Activité de temps libre : Entraînement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:30",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Training to Gain Levels": {
+    "translation": "Activité de temps libre : Entraînement pour gagner des niveaux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Activity: Work": {
+    "translation": "Activité de temps libre : Travail",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:31",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Explore Territory": {
+    "translation": "Activité de franchise et temps libre : Explorer le territoire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Franchise Restructuring": {
+    "translation": "Activité de franchise et temps libre : restructuration du réseau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:33",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Headquarters Modification": {
+    "translation": "Activité de franchise et temps libre : modification du quartier général",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:34",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Marketeering": {
+    "translation": "Activité de franchise et temps libre : Marketing",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:35",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Philanthropic Enterprise": {
+    "translation": "Activité de franchise et temps libre : Entreprise philanthropique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:36",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Running a Franchise": {
+    "translation": "Activité de franchise en temps libre : gérer une franchise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Schmoozing": {
+    "translation": "Temps libre et activité de franchise : Séduire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:38",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Scrutineering": {
+    "translation": "Activité de franchise et temps libre : Enquête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Shady Business Practice": {
+    "translation": "Activité de franchise et temps libre : Pratique commerciale douteuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime and Franchise Activity: Team Building": {
+    "translation": "Activité de franchise et temps libre : construction d'équipe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Downtime Revisited": {
+    "translation": "Revisiter les temps libres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Emanation [Area of Effect]": {
+    "translation": "Émanation (Zone d'effet)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Emrakul's Madness": {
+    "translation": "La Folie d'Emrakul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:46",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Encounter": {
+    "translation": "Rencontre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:47",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Encounters at Sea": {
+    "translation": "Rencontres en mer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Encumbrance": {
+    "translation": "Encombrement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Enemy": {
+    "translation": "Ennemi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:49",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Equipment Sizes": {
+    "translation": "Tailles des équipements",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:50",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Experience Points": {
+    "translation": "Points d'expérience",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:51",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Expertise": {
+    "translation": "Compétence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Explosives": {
+    "translation": "Dynamite",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:53",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Facing": {
+    "translation": "Orientation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Falling": {
+    "translation": "Chute",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:54",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Familiars": {
+    "translation": "Compagnons familiers",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fear and Horror": {
+    "translation": "Peur et Horreur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fear and Stress": {
+    "translation": "Peur et stress",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Feats": {
+    "translation": "Compétences",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:56",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Firearms": {
+    "translation": "Armes à feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:57",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flanking": {
+    "translation": "Contournement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Fly Speed": {
+    "translation": "Vitesse de vol",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:58",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Flying": {
+    "translation": "Volant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Friendly [Attitude]": {
+    "translation": "Amical (Humeur)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:24:59",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Grappling": {
+    "translation": "Empoigner",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Haunted Traps": {
+    "translation": "Pièges hantés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:00",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hazard": {
+    "translation": "Péril",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Healing": {
+    "translation": "Soins",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:01",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heavily Obscured": {
+    "translation": "Obscurité totale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hero Points": {
+    "translation": "Points de héros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Heroic Inspiration": {
+    "translation": "Inspiration héroïque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "High Jump": {
+    "translation": "Saut en hauteur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hit Point Dice": {
+    "translation": "Dés de points de vie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hit Points": {
+    "translation": "Points de vie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hitting Cover": {
+    "translation": "Se mettre à couvert",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hostile [Attitude]": {
+    "translation": "Haineux (attitude)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Hover": {
+    "translation": "Voler",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Human Languages": {
+    "translation": "Langues humaines",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Illusions": {
+    "translation": "Illusions",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Immunity": {
+    "translation": "Innunité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Improvised Weapons": {
+    "translation": "Armes improvisées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Indifferent [Attitude]": {
+    "translation": "Désintéressé (Humeur)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Initiative": {
+    "translation": "Action de combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Initiative Variants": {
+    "translation": "Variantes d'initiative",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Injuries": {
+    "translation": "Blessures",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Inspiration": {
+    "translation": "Inspirations",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Jumping": {
+    "translation": "Sauts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Knocking Out a Creature": {
+    "translation": "Mettre un personnage hors de combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Level Advancement without XP": {
+    "translation": "Avancement de niveau sans expérience",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Lightly Obscured": {
+    "translation": "Légèrement obscurci",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Line [Area of Effect]": {
+    "translation": "Ligne (Zone d'effet)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Long Jump": {
+    "translation": "Saut en longueur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Long Rest": {
+    "translation": "Repos long",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Loyalty": {
+    "translation": "Fidélité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Madness": {
+    "translation": "Folie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:24",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Magical Effect": {
+    "translation": "Effet magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:25:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Massive Damage": {
+    "translation": "Dégâts massifs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:26:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Milestones": {
+    "translation": "Jalons",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:26:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mixing Potions": {
+    "translation": "Mélange de potions",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:27:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Monster": {
+    "translation": "Monstre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:27:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Morale": {
+    "translation": "Moralité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:28:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "More Difficult Identification": {
+    "translation": "Identification plus difficile",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:28:37",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Multiclassing": {
+    "translation": "Multiprédication",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:29:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Mysterious Islands": {
+    "translation": "Îles mystérieuses",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:29:45",
+    "pipeline_sha": "65b481a08314"
+  },
+  "New Ability Scores: Honor and Sanity": {
+    "translation": "Nouvelles caractéristiques : Honneur et Sanité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:30:41",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Nonplayer Character": {
+    "translation": "Personnage non joueur (PNJ)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:31:26",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Object": {
+    "translation": "Objet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:31:48",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Occupied Space": {
+    "translation": "Espace occupé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:32:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ocean Environs": {
+    "translation": "Environnements marins",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:32:55",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Officers and Crew": {
+    "translation": "Officiers et équipage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:33:32",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Optional Class Features": {
+    "translation": "Fonctionnalités de classe optionnelles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:34:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Passive Perception": {
+    "translation": "Perception passive",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:34:43",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Per Day": {
+    "translation": "Par jour",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:35:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Planar Effects": {
+    "translation": "Effets planaires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:35:40",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Player Character": {
+    "translation": "Personnage de joueur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:36:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Player Characters as Lycanthropes": {
+    "translation": "Personnages joueurs comme lycanthropes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:37:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Player Characters as Vampires": {
+    "translation": "Personnages joueurs comme vampires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:37:44",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Playing on a Grid": {
+    "translation": "Jouer sur une grille",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:38:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Plot Points": {
+    "translation": "Points d'intrigue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:38:52",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Possession": {
+    "translation": "Possession",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:02",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Proficiency": {
+    "translation": "Compétence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Proficiency Dice": {
+    "translation": "Dés de compétence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Prophet's Gambit": {
+    "translation": "Le Coup du Prophète",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:03",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Random Ships": {
+    "translation": "Navires aléatoires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Reaction": {
+    "translation": "Réaction",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Renown": {
+    "translation": "Réputation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:04",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Resistance": {
+    "translation": "Avantage sur les jets de sauvegarde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Rest Variants": {
+    "translation": "Variantes de repos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ritual": {
+    "translation": "Cérémonie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:05",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Round Down": {
+    "translation": "Arrondir à la baisse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Save": {
+    "translation": "Sauvegarde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Saving Throw": {
+    "translation": "Jet de sauvegarde",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:06",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Scroll Mishaps": {
+    "translation": "Malheurs des parchemins",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shape-Shifting": {
+    "translation": "Changement de forme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:07",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Shared Campaign Variant Rules": {
+    "translation": "Règles de campagne partagée (variantes)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ship Repairs": {
+    "translation": "Réparations de navires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:08",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ship Stat Blocks": {
+    "translation": "Statistiques des navires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ship-to-Ship Combat": {
+    "translation": "Combat entre navires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Ships in Combat": {
+    "translation": "Navires au combat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:09",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Short Rest": {
+    "translation": "Repos court",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sidekicks": {
+    "translation": "Compagnons",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Simultaneous Effects": {
+    "translation": "Effets simultanés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Size": {
+    "translation": "Taille",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:10",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Skill": {
+    "translation": "Compétence",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Skill Variants": {
+    "translation": "Variantes de compétences",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:11",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Skills with Different Abilities": {
+    "translation": "Compétences avec des capacités différentes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sleep": {
+    "translation": "Sommeil",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Speed": {
+    "translation": "Vitesse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:12",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spell": {
+    "translation": "Sortilège",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spell Attack": {
+    "translation": "Attaque de sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spell Points": {
+    "translation": "Points de sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:13",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spellcasting": {
+    "translation": "Lancement de sorts",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Spellcasting Focus": {
+    "translation": "Focal magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:14",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Sphere [Area of Effect]": {
+    "translation": "Sphère (Zone d'effet)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Stable": {
+    "translation": "Sûr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Stat Block": {
+    "translation": "Fiche de statistiques",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:15",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Superior Ship Upgrades": {
+    "translation": "Améliorations de navire supérieures",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:16",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Survivors": {
+    "translation": "Les Survivants",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Swim Speed": {
+    "translation": "Vitesse de nage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Swimming": {
+    "translation": "Nage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:17",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Target": {
+    "translation": "Cible",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Telepathy": {
+    "translation": "Télépathie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:18",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Teleportation": {
+    "translation": "Téléportation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Temporary Hit Points": {
+    "translation": "Points de vie temporaires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tool Proficiencies": {
+    "translation": "Compétences avec des outils",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:19",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Travel at Sea": {
+    "translation": "Voyage en mer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Tying Knots": {
+    "translation": "Attacher des nœuds",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:20",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unarmed Strike": {
+    "translation": "Attaque à mains nues",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Unoccupied Space": {
+    "translation": "Espace libre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Vulnerability": {
+    "translation": "Faiblesse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:21",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Wands That Don't Recharge": {
+    "translation": "Baguettes qui ne se rechargent pas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:22",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Weapon": {
+    "translation": "Arme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:23",
+    "pipeline_sha": "65b481a08314"
+  },
+  "Weapon Attack": {
+    "translation": "Attaque avec une arme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T14:39:24",
+    "pipeline_sha": "65b481a08314"
+  }
+}
