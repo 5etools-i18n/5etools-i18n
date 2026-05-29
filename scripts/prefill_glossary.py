@@ -161,6 +161,19 @@ CATEGORY_STYLES: dict[str, tuple[str, str]] = {
     "places": ("misc", "place names"),
 }
 
+# Optional per-category extra rules injected into the system prompt.
+# Each value is a list of bullet-point strings (without the leading "- ").
+# Leave a stem out entirely if it needs no extra guidance.
+CATEGORY_EXTRA_RULES: dict[str, list[str]] = {
+    # "spells": [
+    #     "Prefer the official French translation printed in the Player's Handbook FR edition.",
+    # ],
+    "deities": [
+        "Deity names are almost always untouched — only translate if an official localised form exists.",
+    ],
+    "actions": ["Translate as the imperative form, not the infinitive."],
+}
+
 # ---------------------------------------------------------------------------
 # System prompts per style
 # ---------------------------------------------------------------------------
@@ -168,7 +181,8 @@ CATEGORY_STYLES: dict[str, tuple[str, str]] = {
 _SYSTEM_PROMPTS: dict[str, str] = {
     "proper_noun": """\
 You translate Dungeons & Dragons 5e proper nouns from English to {lang_name}.
-I will give you one term. Reply with ONLY the {lang_name} translation — no article, no sentence, no explanation.
+Category: {category}.
+I will give you one entry. Reply with ONLY the {lang_name} translation — no article, no sentence, no explanation.
 
 Rules:
 - If an official {lang_name} localisation exists in published D&D 5e rulebooks, use it. It takes priority over all other rules.
@@ -178,7 +192,7 @@ Rules:
 - Preserve capitalisation style (title-case in, title-case out).
 - If a string contains precisions in parenthesis also try to translate them following the same rules.
 - Game mechanic tokens (HP, AC, DC, d20) stay verbatim.
-
+{extra_rules}
 Examples if translating to French:
 - "Silverhand" → "Main d'Argent"  (silver, hand are plain English)
 - "Flameskull" → "Crâne Enflammé"  (flame, skull are plain English)
@@ -189,7 +203,8 @@ Examples if translating to French:
 """,
     "game_term": """
 You translate Dungeons & Dragons 5e game terms from English to {lang_name}.
-I will give you one English term. Reply with ONLY the {lang_name} translation — 
+Category: {category}.
+I will give you one entry. Reply with ONLY the {lang_name} translation — \
 one word or short phrase, no sentence, no explanation.
 
 Rules:
@@ -198,7 +213,7 @@ Rules:
   and must not be paraphrased or reinvented.
 - If no official term exists, use the most natural {lang_name} equivalent.
 - No leading article, no punctuation.
-
+{extra_rules}
 Examples (French):
 - "Poisoned" → "Empoisonné"
 - "Perception" → "Perception"
@@ -208,8 +223,8 @@ Examples (French):
 """,
     "feature": """\
 You translate Dungeons & Dragons 5e feature and ability names from English to {lang_name}.
-
-I will give you one English feature name. Reply with ONLY the {lang_name} translation \
+Category: {category}.
+I will give you one entry. Reply with ONLY the {lang_name} translation \
 as it would appear as a heading or ability name — no leading article, no sentence, \
 no explanation.
 
@@ -217,13 +232,13 @@ Rules:
 - Translate as a nominal phrase.
 - Preserve the epic, medieval-fantasy register.
 - Prefer official {lang_name} localisation when available.
-""",
+{extra_rules}""",
     "misc": """\
 You translate Dungeons & Dragons 5e names from English to {lang_name}.
-
-I will give you one English name. Reply with ONLY the {lang_name} translation — \
+Category: {category}.
+I will give you one entry. Reply with ONLY the {lang_name} translation — \
 short and natural, no sentence, no explanation.
-""",
+{extra_rules}""",
 }
 
 # ---------------------------------------------------------------------------
@@ -379,7 +394,11 @@ def fill_file(
             print(f"    ... and {len(missing) - 5} more")
         return len(missing), 0
 
-    system_prompt = _SYSTEM_PROMPTS[style].format(lang_name=lang_name)
+    raw_rules = CATEGORY_EXTRA_RULES.get(stem, [])
+    extra_rules = "".join(f"- {r}\n" for r in raw_rules)
+    system_prompt = _SYSTEM_PROMPTS[style].format(
+        lang_name=lang_name, category=description, extra_rules=extra_rules
+    )
     total_added = 0
 
     for i, term in enumerate(missing):
