@@ -108,12 +108,18 @@ import backends  # noqa: E402
 
 def _git_sha(repo: Path) -> str | None:
     try:
-        return subprocess.check_output(
-            ["git", "rev-parse", "--short", "HEAD"],
-            cwd=repo, text=True, stderr=subprocess.DEVNULL
-        ).strip() or None
+        return (
+            subprocess.check_output(
+                ["git", "rev-parse", "--short", "HEAD"],
+                cwd=repo,
+                text=True,
+                stderr=subprocess.DEVNULL,
+            ).strip()
+            or None
+        )
     except Exception:
         return None
+
 
 # ---------------------------------------------------------------------------
 # Category definitions — maps glossary filename to a prompt style and label
@@ -127,31 +133,34 @@ def _git_sha(repo: Path) -> str | None:
 
 CATEGORY_STYLES: dict[str, tuple[str, str]] = {
     # filename stem          : (style, description for user output)
-    "creatures":             ("proper_noun", "creature names"), # starting with creature so LLM may have context for spell like Create Magen
-    "spells":                ("proper_noun", "spell names"),
-    "items":                 ("proper_noun", "item names"),
-    "races":                 ("proper_noun", "race / species names"),
-    "deities":               ("proper_noun", "deity names"),
-    "languages":             ("proper_noun", "language names"),
-    "conditions":            ("game_term",   "conditions & diseases"),
-    "skills":                ("game_term",   "skills"),
-    "actions":               ("game_term",   "actions"),
-    "senses":                ("game_term",   "senses"),
-    "classes":               ("proper_noun", "class names"),
-    "subclasses":            ("feature",     "subclass names"),
-    "class_features":        ("feature",     "class feature names"),
-    "subclass_features":     ("feature",     "subclass feature names"),
-    "optional_features":     ("feature",     "optional feature / invocation names"),
-    "feats":                 ("feature",     "feat names"),
-    "backgrounds":           ("feature",     "background names"),
-    "boons":                 ("feature",     "boon names"),
-    "rewards":               ("feature",     "reward names"),
-    "hazards":               ("misc",        "trap / hazard names"),
-    "objects":               ("misc",        "object names"),
-    "tables":                ("misc",        "table names"),
-    "variantrules":          ("misc",        "variant rule names"),
-    "vehicles":              ("misc",        "vehicle names"),
-    "places":                ("misc",        "place names"),
+    "creatures": (
+        "proper_noun",
+        "creature names",
+    ),  # starting with creature so LLM may have context for spell like Create Magen
+    "spells": ("proper_noun", "spell names"),
+    "items": ("proper_noun", "item names"),
+    "races": ("proper_noun", "race / species names"),
+    "deities": ("proper_noun", "deity names"),
+    "languages": ("proper_noun", "language names"),
+    "conditions": ("game_term", "conditions & diseases"),
+    "skills": ("game_term", "skills"),
+    "actions": ("game_term", "actions"),
+    "senses": ("game_term", "senses"),
+    "classes": ("proper_noun", "class names"),
+    "subclasses": ("feature", "subclass names"),
+    "class_features": ("feature", "class feature names"),
+    "subclass_features": ("feature", "subclass feature names"),
+    "optional_features": ("feature", "optional feature / invocation names"),
+    "feats": ("feature", "feat names"),
+    "backgrounds": ("feature", "background names"),
+    "boons": ("feature", "boon names"),
+    "rewards": ("feature", "reward names"),
+    "hazards": ("misc", "trap / hazard names"),
+    "objects": ("misc", "object names"),
+    "tables": ("misc", "table names"),
+    "variantrules": ("misc", "variant rule names"),
+    "vehicles": ("misc", "vehicle names"),
+    "places": ("misc", "place names"),
 }
 
 # ---------------------------------------------------------------------------
@@ -161,21 +170,24 @@ CATEGORY_STYLES: dict[str, tuple[str, str]] = {
 _SYSTEM_PROMPTS: dict[str, str] = {
     "proper_noun": """\
 You translate Dungeons & Dragons 5e proper nouns from English to {lang_name}.
-
-I will give you one English name. Reply with ONLY the {lang_name} translation — \
-no article, no sentence, no explanation.
-
-The input will be spells, creatures, items, place or deity names.
-They are often specific DnD names or adjectives alongs with usual english words.
+I will give you one term. Reply with ONLY the {lang_name} translation — no article, no sentence, no explanation.
 
 Rules:
-- Prefer the official {lang_name} localisation used in published rulebooks when it exists.
-- Translate what is english words (or english concepts) and leave the rest as is. 
-- Do not extrapolate or guess the translation of the rest of the input.
-- Preserve capitalisation style (title-case stays title-case).
-- Game mechanic abbreviations (HP, AC, DC, d20) stay verbatim.
-""",
+- If an official {lang_name} localisation exists in published D&D 5e rulebooks, use it. It takes priority over all other rules.
+- Otherwise, translate only components that a native {lang_name} speaker would naturally translate: plain descriptive Modern English words (e.g. silver, fire, black, hand, lord, skull).
+- Leave everything else verbatim: fantasy proper names, invented syllables, Greek/Latin roots, and any component where you are uncertain.
+- When in doubt, do NOT translate — preserve the original without adding any accents or other diacritics.
+- Preserve capitalisation style (title-case in, title-case out).
+- Game mechanic tokens (HP, AC, DC, d20) stay verbatim.
 
+Examples if translating to French:
+- "Silverhand" → "Main d'Argent"  (silver, hand are plain English)
+- "Flameskull" → "Crâne Enflammé"  (flame, skull are plain English)
+- "Aegisaur" → "Aegisaur"  (aegis is not plain English, saurus is Latin — nothing to translate)
+- "Tiamat" → "Tiamat"  (fantasy proper name — untouched)
+- "Fireball" → "Boule de Feu"  (fire, ball are plain English; no official FR name supersedes this)
+- "Vecna" → "Vecna"  (invented name — untouched)
+""",
     "game_term": """\
 You translate Dungeons & Dragons 5e game terms from English to {lang_name}.
 
@@ -187,7 +199,6 @@ Rules:
 Basic Rules, Player's Handbook, or Monster Manual translated edition).
 - If no official term exists, provide the most natural {lang_name} equivalent.
 """,
-
     "feature": """\
 You translate Dungeons & Dragons 5e feature and ability names from English to {lang_name}.
 
@@ -200,7 +211,6 @@ Rules:
 - Preserve the epic, medieval-fantasy register.
 - Prefer official {lang_name} localisation when available.
 """,
-
     "misc": """\
 You translate Dungeons & Dragons 5e names from English to {lang_name}.
 
@@ -214,10 +224,10 @@ short and natural, no sentence, no explanation.
 # ---------------------------------------------------------------------------
 
 
-
 # ---------------------------------------------------------------------------
 # Core per-file fill logic
 # ---------------------------------------------------------------------------
+
 
 def _find_missing(en_path: Path, lang_path: Path) -> list[str]:
     """Return English keys not yet translated in the lang glossary."""
@@ -241,10 +251,11 @@ def _find_missing(en_path: Path, lang_path: Path) -> list[str]:
         if entry is None:
             missing.append(key)
             continue
-        # Present but still pointing at the English stub
-        tr = entry.get("translation", "")
+        # Only consider missing if it's an untranslated stub (source:"en").
+        # Entries with source:"human" or source:"llm" are done — even if the
+        # translation happens to equal the English key (e.g. "Zombie" → "Zombie").
         src = entry.get("source", "")
-        if src == "en" or tr == key:
+        if src == "en":
             missing.append(key)
     return missing
 
@@ -276,7 +287,9 @@ def _call_llm_one(
                 continue
             return None
         if len(translation) > len(term) * 5 + 60:
-            print(f"    [llm] attempt {attempt} response too long ({elapsed:.1f}s) — retrying")
+            print(
+                f"    [llm] attempt {attempt} response too long ({elapsed:.1f}s) — retrying"
+            )
             if attempt < retries:
                 continue
             return None
@@ -304,8 +317,8 @@ def _write_translations(
     now = time.strftime("%Y-%m-%dT%H:%M:%S")
     added = 0
     for en_key, fr_val in translations.items():
-        if not fr_val or fr_val == en_key:
-            continue  # model returned empty or echo — skip
+        if not fr_val:
+            continue  # model returned empty — skip
         current = existing.get(en_key, {})
         # Never overwrite human entries
         if current.get("source") == "human":
@@ -368,11 +381,14 @@ def fill_file(
 
     for i, term in enumerate(missing):
         translation = _call_llm_one(backend, system_prompt, term)
-        if translation is None or translation == term:
+        if translation is None:
             continue
         added = _write_translations(
-            lang_path, {term: translation}, backend.name,
-            upstream_sha=upstream_sha, pipeline_sha=pipeline_sha,
+            lang_path,
+            {term: translation},
+            backend.name,
+            upstream_sha=upstream_sha,
+            pipeline_sha=pipeline_sha,
         )
         total_added += added
         if (i + 1) % 50 == 0:
@@ -422,7 +438,7 @@ def main() -> None:
     ap.add_argument(
         "--file",
         help="Only process this glossary file (stem, e.g. 'spells'). "
-             "Can be repeated.",
+        "Can be repeated.",
         action="append",
         dest="files",
         metavar="STEM",
