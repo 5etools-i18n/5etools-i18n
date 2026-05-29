@@ -1,7 +1,0 @@
-{
-  "sha": "27e1d7fa69800b8cda85d74af716f2d8e65c1cda",
-  "tag": "v2.28.1",
-  "repo": "https://github.com/5etools-mirror-3/5etools-src",
-  "pinned_at": "2026-05-28",
-  "note": "Update by running: cd 5etools-src && git fetch --tags && git checkout <new-tag>, then update sha+tag here and re-translate changed files."
-}
