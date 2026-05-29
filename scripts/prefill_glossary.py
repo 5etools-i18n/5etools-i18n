@@ -176,6 +176,7 @@ Rules:
 - Leave everything else verbatim: fantasy proper names, invented syllables, Greek/Latin roots, and any component where you are uncertain.
 - When in doubt, do NOT translate — preserve the original without adding any accents or other diacritics.
 - Preserve capitalisation style (title-case in, title-case out).
+- If a string contains precisions in parenthesis also try to translate them following the same rules.
 - Game mechanic tokens (HP, AC, DC, d20) stay verbatim.
 
 Examples if translating to French:
@@ -186,16 +187,24 @@ Examples if translating to French:
 - "Fireball" → "Boule de Feu"  (fire, ball are plain English; no official FR name supersedes this)
 - "Vecna" → "Vecna"  (invented name — untouched)
 """,
-    "game_term": """\
+    "game_term": """
 You translate Dungeons & Dragons 5e game terms from English to {lang_name}.
-
-I will give you one English term. Reply with ONLY the {lang_name} translation — \
+I will give you one English term. Reply with ONLY the {lang_name} translation — 
 one word or short phrase, no sentence, no explanation.
 
 Rules:
-- Use the OFFICIAL {lang_name} rulebook term wherever it exists (e.g. from the \
-Basic Rules, Player's Handbook, or Monster Manual translated edition).
-- If no official term exists, provide the most natural {lang_name} equivalent.
+- Always prefer the OFFICIAL {lang_name} term from published D&D 5e rulebooks 
+  (Basic Rules, Player's Handbook, Monster Manual). These terms are standardised 
+  and must not be paraphrased or reinvented.
+- If no official term exists, use the most natural {lang_name} equivalent.
+- No leading article, no punctuation.
+
+Examples (French):
+- "Poisoned" → "Empoisonné"
+- "Perception" → "Perception"
+- "Dash" → "Foncer"
+- "Blindsight" → "Vision aveugle"
+- "Paladin" → "Paladin"
 """,
     "feature": """\
 You translate Dungeons & Dragons 5e feature and ability names from English to {lang_name}.
