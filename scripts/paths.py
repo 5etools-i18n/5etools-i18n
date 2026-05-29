@@ -27,6 +27,3 @@ I18N_ROOT: Path = REPO_ROOT / "i18n"
 
 _submodule = REPO_ROOT / "5etools-src"
 UPSTREAM_ROOT: Path = _submodule if _submodule.is_dir() else REPO_ROOT
-
-# Legacy alias used by older scripts.  Prefer UPSTREAM_ROOT in new code.
-FORK_ROOT = UPSTREAM_ROOT

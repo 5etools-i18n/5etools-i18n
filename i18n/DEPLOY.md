@@ -154,17 +154,15 @@ git checkout v2.29.0
 cd ..
 
 # See which data files changed (= translation candidates)
-git diff 27e1d7fa..HEAD -- data/
-
-# Update the lock file
-# Edit i18n/upstream.lock → new sha + tag
+# The pinned commit is tracked by git — compare the old submodule SHA to the new one:
+git -C 5etools-src diff <old-sha>..<new-sha> -- data/
 
 # Re-translate the changed files
 i18n/.venv/bin/python scripts/translate.py \
   --source data/class/class-cleric.json --model gemma3:27b
 ```
 
-The pinned SHA in `i18n/upstream.lock` is the reference point — always diff against it to find what needs re-translation.
+The upstream version is pinned via the git submodule — `git submodule status` shows the current SHA.
 
 ---
 

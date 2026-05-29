@@ -32,7 +32,7 @@ import re
 import sys
 from pathlib import Path
 
-from paths import I18N_ROOT, FORK_ROOT  # noqa: E402
+from paths import I18N_ROOT, UPSTREAM_ROOT  # noqa: E402
 
 # Accept both 'js/render.js' (top-level pages) and '/js/render.js'
 # (subdirectory pages like spells/index.html). Group 2 captures the
@@ -94,7 +94,7 @@ def main() -> None:
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
 
-    root = Path(args.root).resolve() if args.root else FORK_ROOT
+    root = Path(args.root).resolve() if args.root else UPSTREAM_ROOT
     pages = sorted(root.glob("*.html")) + sorted(root.glob("*/index.html"))
     if not pages:
         print(f"[inject] no .html pages found under {root}", file=sys.stderr)

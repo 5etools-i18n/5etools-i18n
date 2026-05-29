@@ -20,8 +20,8 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 
-from paths import I18N_ROOT, FORK_ROOT  # noqa: E402
-DATA_DIR = FORK_ROOT / "data"
+from paths import I18N_ROOT, UPSTREAM_ROOT  # noqa: E402
+DATA_DIR = UPSTREAM_ROOT / "data"
 
 from tag_parser import TagPolicy, lex_tokens, TagToken  # noqa: E402
 

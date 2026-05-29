@@ -13,7 +13,6 @@ This repository translates the [5etools](https://github.com/5etools-mirror-3/5et
 ├── i18n/              # all translation data + config
 │   ├── SPEC.md        # project goals, design decisions, current state — READ FIRST
 │   ├── DEPLOY.md      # how to build and deploy the localised site
-│   ├── upstream.lock  # pinned upstream SHA + tag
 │   ├── config/
 │   └── fr/            # French translations + glossary
 ├── Dockerfile.i18n    # language-agnostic multi-stage Docker build
@@ -55,7 +54,6 @@ cd 5etools-src
 git fetch --tags
 git checkout v2.29.0          # new upstream release
 cd ..
-# Update i18n/upstream.lock with new SHA + tag
-# Run: git diff <old-sha> <new-sha> -- data/ to see what changed
+# Run: git -C 5etools-src diff <old-sha> <new-sha> -- data/ to see what changed
 # Re-translate changed files as needed
 ```

@@ -102,7 +102,7 @@ from pathlib import Path
 # Paths
 # ---------------------------------------------------------------------------
 
-from paths import I18N_ROOT, REPO_ROOT as ROOT, UPSTREAM_ROOT  # noqa: E402
+from paths import I18N_ROOT, REPO_ROOT as ROOT  # noqa: E402
 import backends  # noqa: E402
 
 
@@ -133,10 +133,8 @@ def _git_sha(repo: Path) -> str | None:
 
 CATEGORY_STYLES: dict[str, tuple[str, str]] = {
     # filename stem          : (style, description for user output)
-    "creatures": (
-        "proper_noun",
-        "creature names",
-    ),  # starting with creature so LLM may have context for spell like Create Magen
+    # starting with creature so LLM may have context for spell like Create Magen
+    "creatures": ("proper_noun", "creature names"),
     "spells": ("proper_noun", "spell names"),
     "items": ("proper_noun", "item names"),
     "races": ("proper_noun", "race / species names"),
@@ -303,7 +301,6 @@ def _write_translations(
     lang_path: Path,
     translations: dict[str, str],
     model_name: str,
-    upstream_sha: str | None = None,
     pipeline_sha: str | None = None,
 ) -> int:
     """Merge translations into the lang glossary file, return count added."""
@@ -329,8 +326,6 @@ def _write_translations(
             "model": model_name,
             "translated_at": now,
         }
-        if upstream_sha:
-            entry["upstream_sha"] = upstream_sha
         if pipeline_sha:
             entry["pipeline_sha"] = pipeline_sha
         existing[en_key] = entry
@@ -354,7 +349,6 @@ def fill_file(
     *,
     dry_run: bool = False,
     force: bool = False,
-    upstream_sha: str | None = None,
     pipeline_sha: str | None = None,
 ) -> tuple[int, int]:
     """Fill one glossary file. Returns (missing_count, added_count)."""
@@ -387,7 +381,6 @@ def fill_file(
             lang_path,
             {term: translation},
             backend.name,
-            upstream_sha=upstream_sha,
             pipeline_sha=pipeline_sha,
         )
         total_added += added
@@ -476,7 +469,6 @@ def main() -> None:
     else:
         backend = backends.build(translator_cfg)
 
-    upstream_sha = _git_sha(UPSTREAM_ROOT)
     pipeline_sha = _git_sha(ROOT)
 
     print(
@@ -485,7 +477,6 @@ def main() -> None:
         f"  backend:      {translator_cfg.get('backend')} / {translator_cfg.get('model', '-')}\n"
         f"  en_dir:       {en_dir}\n"
         f"  lang_dir:     {lang_dir}\n"
-        f"  upstream_sha: {upstream_sha or 'n/a'}\n"
         f"  pipeline_sha: {pipeline_sha or 'n/a'}\n"
         f"  dry_run:      {args.dry_run}\n"
     )
@@ -514,7 +505,6 @@ def main() -> None:
             backend=backend,
             lang_name=lang_name,
             dry_run=args.dry_run,
-            upstream_sha=upstream_sha,
             pipeline_sha=pipeline_sha,
         )
         total_missing += missing

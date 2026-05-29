@@ -26,9 +26,9 @@ import sys
 from difflib import get_close_matches
 from pathlib import Path
 
-from paths import I18N_ROOT, FORK_ROOT  # noqa: E402
+from paths import I18N_ROOT, UPSTREAM_ROOT  # noqa: E402
 GLOSSARY = I18N_ROOT / "fr" / "glossary"
-CANON_DIR = FORK_ROOT / "data"
+CANON_DIR = UPSTREAM_ROOT / "data"
 
 from glossary import Glossary  # noqa: E402
 

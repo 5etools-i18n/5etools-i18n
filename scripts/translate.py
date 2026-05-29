@@ -25,9 +25,7 @@ from typing import Any
 import yaml
 import urllib.request
 
-# I18N_ROOT  = .../i18n/
-# FORK_ROOT  = .../5etools-src/ (the 5etools-src checkout; parent of data/, js/, etc.)
-from paths import I18N_ROOT, FORK_ROOT, REPO_ROOT  # noqa: E402
+from paths import I18N_ROOT, UPSTREAM_ROOT, REPO_ROOT  # noqa: E402
 
 
 def _git_sha(repo: Path) -> str | None:
@@ -35,10 +33,12 @@ def _git_sha(repo: Path) -> str | None:
     try:
         return subprocess.check_output(
             ["git", "rev-parse", "--short", "HEAD"],
-            cwd=repo, text=True, stderr=subprocess.DEVNULL
+            cwd=repo, text=True, stderr=subprocess.DEVNULL,
         ).strip() or None
     except Exception:
         return None
+
+
 
 from tag_parser import lex_tokens, TagToken, TextToken, TagPolicy, TagSpec  # noqa: E402
 from glossary import Glossary  # noqa: E402
@@ -204,14 +204,12 @@ class TranslationCache:
         self,
         path: Path,
         model: str | None = None,
-        upstream_sha: str | None = None,
         pipeline_sha: str | None = None,
     ) -> None:
         self._path = path
         # {source_text: {"translation": str, "model": str, "translated_at": str, ...}}
         self._data: dict[str, dict] = {}
         self._model = model or "unknown"
-        self._upstream_sha = upstream_sha
         self._pipeline_sha = pipeline_sha
         self._dirty = 0
         self._hits = 0
@@ -260,8 +258,6 @@ class TranslationCache:
                 "%Y-%m-%dT%H:%M:%SZ"
             ),
         }
-        if self._upstream_sha:
-            entry["upstream_sha"] = self._upstream_sha
         if self._pipeline_sha:
             entry["pipeline_sha"] = self._pipeline_sha
         self._data[source] = entry
@@ -582,7 +578,6 @@ def translate_entry(
     cache: TranslationCache | None = None,
     log_dir: Path | None = None,
     max_retries: int = 2,
-    upstream_sha: str | None = None,
     pipeline_sha: str | None = None,
 ) -> Any:
     """Translate ONE entry (e.g. a single classFeature or spell).
@@ -709,7 +704,6 @@ def translate_entry(
                 stats=stats,
                 log_dir=log_dir,
                 max_retries=max_retries,
-                upstream_sha=upstream_sha,
                 pipeline_sha=pipeline_sha,
             )
         )
@@ -744,7 +738,6 @@ def _translate_batch_recursive(
     stats: TranslationStats,
     log_dir: Path | None,
     max_retries: int,
-    upstream_sha: str | None = None,
     pipeline_sha: str | None = None,
 ) -> dict[str, str]:
     """Translate a batch with split-on-failure recovery.
@@ -762,7 +755,6 @@ def _translate_batch_recursive(
         stats=stats,
         log_dir=log_dir,
         max_retries=max_retries,
-        upstream_sha=upstream_sha,
         pipeline_sha=pipeline_sha,
     )
     # If the batch succeeded in full, we're done.
@@ -780,7 +772,6 @@ def _translate_batch_recursive(
         stats=stats,
         log_dir=log_dir,
         max_retries=max_retries,
-        upstream_sha=upstream_sha,
         pipeline_sha=pipeline_sha,
     )
     right = _translate_batch_recursive(
@@ -792,7 +783,6 @@ def _translate_batch_recursive(
         stats=stats,
         log_dir=log_dir,
         max_retries=max_retries,
-        upstream_sha=upstream_sha,
         pipeline_sha=pipeline_sha,
     )
     merged = dict(result)
@@ -811,7 +801,6 @@ def _translate_batch(
     stats: TranslationStats,
     log_dir: Path | None,
     max_retries: int,
-    upstream_sha: str | None = None,
     pipeline_sha: str | None = None,
 ) -> dict[str, str]:
     """Translate ONE batch in a single LLM call. Returns {english -> french}.
@@ -838,7 +827,6 @@ def _translate_batch(
                     stats=stats,
                     log_dir=log_dir,
                     max_retries=max_retries,
-                    upstream_sha=upstream_sha,
                     pipeline_sha=pipeline_sha,
                 )
             )
@@ -944,7 +932,6 @@ def _translate_batch(
             policy=policy,
             glossary=glossary,
             llm_model=backend.name,
-            upstream_sha=upstream_sha,
             pipeline_sha=pipeline_sha,
         )
         for proposal in result.glossary_proposals:
@@ -1001,7 +988,7 @@ def load_source(source: str) -> dict:
     """Accept either a local path, a 5etools relative path, or an http(s) URL.
 
     Resolution order for non-absolute, non-URL paths:
-      1. <FORK_ROOT>/<source>   — the 5etools-src checkout we live inside
+      1. <UPSTREAM_ROOT>/<source>   — the 5etools-src checkout we live inside
       2. <I18N_ROOT>/<source>   — files local to this i18n/ tree
                                    (e.g. _compare/_input/cleric-mini.json)
       3. fall back to fetching from GitHub raw
@@ -1012,7 +999,7 @@ def load_source(source: str) -> dict:
     p = Path(source)
     if p.is_absolute() and p.exists():
         return json.loads(p.read_text())
-    for base in (FORK_ROOT, I18N_ROOT):
+    for base in (UPSTREAM_ROOT, I18N_ROOT):
         local = base / source
         if local.exists():
             return json.loads(local.read_text())
@@ -1157,8 +1144,6 @@ def main() -> None:
     stats = TranslationStats()
     out: dict = {}
 
-    # Compute provenance SHAs once — stored in cache entries and glossary auto-fills.
-    upstream_sha = _git_sha(FORK_ROOT)
     pipeline_sha = _git_sha(REPO_ROOT)
 
     # Translation cache — keyed by source text, persisted across runs.
@@ -1171,7 +1156,6 @@ def main() -> None:
         cache = TranslationCache(
             cache_path,
             model=translator_cfg.get("model"),
-            upstream_sha=upstream_sha,
             pipeline_sha=pipeline_sha,
         )
 
@@ -1204,7 +1188,6 @@ def main() -> None:
                     cache=cache,
                     log_dir=log_dir,
                     max_retries=args.max_retries,
-                    upstream_sha=upstream_sha,
                     pipeline_sha=pipeline_sha,
                 )
                 print(f"[entry] done  {time.monotonic()-t_entry0:.1f}s", flush=True)
