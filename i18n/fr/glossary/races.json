@@ -7,9 +7,37 @@
     "translation": "Aasimar",
     "source": "human"
   },
+  "Aetherborn": {
+    "translation": "Étherien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Air": {
+    "translation": "Air",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Air Genasi": {
     "translation": "Génasi de l'air",
     "source": "human"
+  },
+  "Amonkhet": {
+    "translation": "Amonkhet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Asmodeus": {
+    "translation": "Asmodée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:44",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Astral Elf": {
     "translation": "Elfe astral",
@@ -19,13 +47,48 @@
     "translation": "Autognome",
     "source": "human"
   },
+  "Aven": {
+    "translation": "Avén",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Baalzebul": {
+    "translation": "Baazebul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Beasthide": {
     "translation": "Peau de bête",
     "source": "human"
   },
+  "Bishatar and Tirahar": {
+    "translation": "Bishatar et Tirahar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Boggart": {
+    "translation": "Boggart",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Bugbear": {
     "translation": "Gobelours",
     "source": "human"
+  },
+  "Bullywug": {
+    "translation": "Grenouille-Bulles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:45",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Centaur": {
     "translation": "Centaure",
@@ -39,17 +102,45 @@
     "translation": "Chromatique",
     "source": "human"
   },
+  "Custom Lineage": {
+    "translation": "Lignée Personnalisée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:46",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Dark Elf/Drow": {
     "translation": "Elfe noir/Drow",
     "source": "human"
+  },
+  "Deep": {
+    "translation": "Profond",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:46",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Deep Gnome": {
     "translation": "Gnome des profondeurs",
     "source": "human"
   },
+  "Deep/Svirfneblin": {
+    "translation": "Profond/ Svirfnebli",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Dhampir": {
     "translation": "Dhampire",
     "source": "human"
+  },
+  "Dispater": {
+    "translation": "Dispatre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:47",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Draconblood": {
     "translation": "Sangdragon",
@@ -58,6 +149,27 @@
   "Dragonborn": {
     "translation": "Drakéide",
     "source": "human"
+  },
+  "Dragonborn (Chromatic)": {
+    "translation": "Draconides (chromatiques)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dragonborn (Gem)": {
+    "translation": "Draconide (Gemme)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dragonborn (Metallic)": {
+    "translation": "Draconides (Métalliques)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:48",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Dragonmark of detection": {
     "translation": "Dracogramme de la détection",
@@ -107,6 +219,13 @@
     "translation": "Dracogramme de la protection",
     "source": "human"
   },
+  "Drow": {
+    "translation": "Elf Noir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Duergar": {
     "translation": "Duergar",
     "source": "human"
@@ -114,6 +233,20 @@
   "Dwarf": {
     "translation": "Nain",
     "source": "human"
+  },
+  "Dwarf (Kaladesh)": {
+    "translation": "Nain (Kalahesh)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Earth": {
+    "translation": "Terre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:49",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Earth Genasi": {
     "translation": "Génasi de la terre",
@@ -127,6 +260,27 @@
     "translation": "Elfe",
     "source": "human"
   },
+  "Elf (Kaladesh)": {
+    "translation": "Elfe (de Kaladesh)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Elf (Zendikar)": {
+    "translation": "Elfe (Zendikar)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Faerie": {
+    "translation": "Fée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Fairy": {
     "translation": "Fadette",
     "source": "human"
@@ -135,17 +289,52 @@
     "translation": "Déchu",
     "source": "human"
   },
+  "Fierna": {
+    "translation": "Fierna",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Firbolg": {
     "translation": "Firbolg",
     "source": "human"
+  },
+  "Fire": {
+    "translation": "Feu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:51",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Fire Genasi": {
     "translation": "Génasi du feu",
     "source": "human"
   },
+  "Flamekin": {
+    "translation": "Folk du Flamme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Forest": {
+    "translation": "Forêt",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Forest Gnome": {
     "translation": "Gnome des forêts",
     "source": "human"
+  },
+  "Gavony": {
+    "translation": "Gavony",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:52",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Gem": {
     "translation": "Diamantin",
@@ -191,17 +380,59 @@
     "translation": "Githzerai",
     "source": "human"
   },
+  "Glasya": {
+    "translation": "Glasya",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gnoll": {
+    "translation": "Yuan-ti",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Gnome": {
     "translation": "Gnome",
     "source": "human"
+  },
+  "Gnome (Deep)": {
+    "translation": "Nain des Profondeurs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:53",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Goblin": {
     "translation": "Gobelin",
     "source": "human"
   },
+  "Goblin (Dankwood)": {
+    "translation": "Squib (Forêt Sombre)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:53",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Goliath": {
     "translation": "Goliath",
     "source": "human"
+  },
+  "Grimlock": {
+    "translation": "Grimlok",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Grung": {
+    "translation": "Grunge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:54",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Hadozee": {
     "translation": "Hadozi",
@@ -211,9 +442,23 @@
     "translation": "Demi-elfe",
     "source": "human"
   },
+  "Half-Elf": {
+    "translation": "Demi-Elfe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Half-orc": {
     "translation": "Demi-orc",
     "source": "human"
+  },
+  "Half-Orc": {
+    "translation": "Demi-orc",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:55",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Halfling": {
     "translation": "Halfelin",
@@ -223,13 +468,34 @@
     "translation": "Conil",
     "source": "human"
   },
+  "Hawk-Headed": {
+    "translation": "À Tête De Faucon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:55",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Hexblood": {
     "translation": "Sang maudit",
     "source": "human"
   },
+  "High": {
+    "translation": "Haut",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:55",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "High Elf": {
     "translation": "Haut elfe",
     "source": "human"
+  },
+  "Hill": {
+    "translation": "Colline",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:56",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Hill Dwarf": {
     "translation": "Nain des collines",
@@ -243,9 +509,79 @@
     "translation": "Humain",
     "source": "human"
   },
+  "Human (Innistrad)": {
+    "translation": "Humain (Innistrad)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:56",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Human (Ixalan)": {
+    "translation": "Humain (Ixlán)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Human (Kaladesh)": {
+    "translation": "Humain (Kaladesh)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Human (Zendikar)": {
+    "translation": "Humain (Zendikar)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ibis-Headed": {
+    "translation": "À Tête D'Ibis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:58",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ixalan": {
+    "translation": "Ixalan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:58",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ixalan; Blue": {
+    "translation": "Ixalán ; Bleu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ixalan; Green": {
+    "translation": "Ixalán ; Vert",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Joraga Nation": {
+    "translation": "Nation Jora",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:03:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Kalashtar": {
     "translation": "Kalashtar",
     "source": "human"
+  },
+  "Keldon": {
+    "translation": "Keldons",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:00",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Kender": {
     "translation": "Kender",
@@ -255,13 +591,62 @@
     "translation": "Kenku",
     "source": "human"
   },
+  "Kessig": {
+    "translation": "Kessig",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Khenra": {
+    "translation": "Khénra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Khoravar": {
+    "translation": "Khoravar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kithkin": {
+    "translation": "Kithkins",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Kobold": {
     "translation": "Kobold",
     "source": "human"
   },
+  "Kor": {
+    "translation": "Kor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kuo-Toa": {
+    "translation": "Kuo-toa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Leonin": {
     "translation": "Léonin",
     "source": "human"
+  },
+  "Levistus": {
+    "translation": "Lévistus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:02",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Lightfoot": {
     "translation": "Pied-léger",
@@ -271,9 +656,30 @@
     "translation": "Homme-lézard",
     "source": "human"
   },
+  "Locathah": {
+    "translation": "Locathah",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Longtooth": {
     "translation": "Longues dents",
     "source": "human"
+  },
+  "Lorwyn Changeling": {
+    "translation": "Changelin Lorwyn",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Lotusden": {
+    "translation": "Val-de-Lotus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:03",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Lotusden Halfling": {
     "translation": "Halfelin de l'antre du lotus",
@@ -283,6 +689,90 @@
     "translation": "Loxodon",
     "source": "human"
   },
+  "Mammon": {
+    "translation": "Mammon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Handling": {
+    "translation": "Marque du Domptage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Healing": {
+    "translation": "Marque de Guérison",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Hospitality": {
+    "translation": "Marque de l'Hospitalité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Making": {
+    "translation": "Marque du Façonnage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Passage": {
+    "translation": "Marque du Voyage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Scribing": {
+    "translation": "Marque du Grimoire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Sentinel": {
+    "translation": "Marque du Sentinelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Shadow": {
+    "translation": "Marque des Ombres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:07",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mark of Warding": {
+    "translation": "Marque du Gardien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:07",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mephistopheles": {
+    "translation": "Méphistophélès",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:07",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Merfolk": {
+    "translation": "Hommes-Poissons",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Metallic": {
     "translation": "Métallique",
     "source": "human"
@@ -291,17 +781,66 @@
     "translation": "Minotaure",
     "source": "human"
   },
+  "Minotaur (Amonkhet)": {
+    "translation": "Minotaure (Amonkhet)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mountain": {
+    "translation": "Montagne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Mountain Dwarf": {
     "translation": "Nain des montagnes",
     "source": "human"
+  },
+  "Mul Daya Nation": {
+    "translation": "Nation Mul-Daya",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Naga": {
+    "translation": "Serpent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nephalia": {
+    "translation": "Néphalie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:10",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Orc": {
     "translation": "Orc",
     "source": "human"
   },
+  "Orc (Ixalan)": {
+    "translation": "Orque (Ixalan)",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:10",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Owlin": {
     "translation": "Hiboulin",
     "source": "human"
+  },
+  "Pallid": {
+    "translation": "Pale",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:10",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Pallid Elf": {
     "translation": "Elfe pâle",
@@ -323,6 +862,20 @@
     "translation": "Ressuscité",
     "source": "human"
   },
+  "Rimekin": {
+    "translation": "Grimoires",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Rock": {
+    "translation": "Rocher",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Rock Gnome": {
     "translation": "Gnome des roches",
     "source": "human"
@@ -335,6 +888,13 @@
     "translation": "Fléau",
     "source": "human"
   },
+  "Sea": {
+    "translation": "Mer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Sea Elf": {
     "translation": "Elfe des mers",
     "source": "human"
@@ -343,6 +903,13 @@
     "translation": "Shadar-kai",
     "source": "human"
   },
+  "Shadar-Kai": {
+    "translation": "Ombresombres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Shifter": {
     "translation": "Féral",
     "source": "human"
@@ -350,6 +917,34 @@
   "Simic hybrid": {
     "translation": "Hybride simic",
     "source": "human"
+  },
+  "Simic Hybrid": {
+    "translation": "Hybride Simique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Siren": {
+    "translation": "Sirène",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Skeleton": {
+    "translation": "Squelette",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Stensia": {
+    "translation": "Stensia",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:13",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Stout": {
     "translation": "Robuste",
@@ -362,6 +957,13 @@
   "Tabaxi": {
     "translation": "Tabaxi",
     "source": "human"
+  },
+  "Tajuru Nation": {
+    "translation": "Nation Tajurue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:13",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Thri-kreen": {
     "translation": "Thri-kreen",
@@ -379,6 +981,111 @@
     "translation": "Triton",
     "source": "human"
   },
+  "Troglodyte": {
+    "translation": "Troglodyte",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:13",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Vahadar": {
+    "translation": "Vahadar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Vampire": {
+    "translation": "Sangsue",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant": {
+    "translation": "Variante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Aquatic Elf Descent": {
+    "translation": "Variante ; Descendance elfe aquatique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:15",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Devil's Tongue": {
+    "translation": "Variante ; Langue du Diable",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:15",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Drow Descent": {
+    "translation": "Variante ; Ascendance des Elfes Noirs",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Hellfire": {
+    "translation": "Variante ; Enferfeu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Infernal Legacy": {
+    "translation": "Variante ; Héritage infernal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Mark of Detection": {
+    "translation": "Variante ; Marque de Détection",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Mark of Finding": {
+    "translation": "Variante ; Marque du Trouvage",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Mark of Storm": {
+    "translation": "Variante ; Marque des Tempêtes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Moon Elf or Sun Elf Descent": {
+    "translation": "Variante ; Descendance Lune Elfe ou Soleil Elfe",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Winged": {
+    "translation": "Variante ; Ailé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Variant; Wood Elf Descent": {
+    "translation": "Variante ; Descendance des Élus du Bois",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Vedalken": {
     "translation": "Vedalken",
     "source": "human"
@@ -391,6 +1098,13 @@
     "translation": "Forgelier",
     "source": "human"
   },
+  "Water": {
+    "translation": "Eau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Water Genasi": {
     "translation": "Génasi de l'eau",
     "source": "human"
@@ -398,6 +1112,13 @@
   "Wildhunt": {
     "translation": "Traque sauvage",
     "source": "human"
+  },
+  "Wood": {
+    "translation": "Bois",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:20",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Wood Elf": {
     "translation": "Elfe des bois",
@@ -407,8 +1128,78 @@
     "translation": "Yuan-ti",
     "source": "human"
   },
+  "Yuan-Ti": {
+    "translation": "Serpentins",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Yuan-ti Pureblood": {
     "translation": "Yuan-ti sang-pur",
     "source": "human"
+  },
+  "Zariel": {
+    "translation": "Zariel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zendikar": {
+    "translation": "Zendikar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zendikar; Cosi Creed": {
+    "translation": "Zendikar ; Cosi Creed",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zendikar; Emeria Creed": {
+    "translation": "Zendikar ; Crédo Éméria",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zendikar; Grotag Tribe": {
+    "translation": "Zénidkar ; Tribu du Grotag",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zendikar; Lavastep Tribe": {
+    "translation": "Zénidkar ; Tribu des Pas-de-Lave",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:23",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zendikar; Tuktuk Tribe": {
+    "translation": "Zénidkar ; Tribu Tuktuks",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zendikar; Ula Creed": {
+    "translation": "Zendikar ; Crête Oula",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zombie": {
+    "translation": "Squelette",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:04:24",
+    "pipeline_sha": "f3f09221a62e"
   }
 }

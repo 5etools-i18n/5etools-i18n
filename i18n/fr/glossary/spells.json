@@ -19,6 +19,13 @@
     "translation": "Aide",
     "source": "human"
   },
+  "Air Bubble": {
+    "translation": "Bubble D'Air",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:52",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Alarm": {
     "translation": "Alarme",
     "source": "human"
@@ -26,6 +33,13 @@
   "Alter Self": {
     "translation": "Modification d'apparence",
     "source": "human"
+  },
+  "Alustriel's Mooncloak": {
+    "translation": "Manteau Lunaire d'Alustriel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:52",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Animal Friendship": {
     "translation": "Amitié avec les animaux",
@@ -46,6 +60,13 @@
   "Animate Objects": {
     "translation": "Animation des objets",
     "source": "human"
+  },
+  "Antagonize": {
+    "translation": "Antagoniser",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:52",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Antilife Shell": {
     "translation": "Coquille antivie",
@@ -70,6 +91,13 @@
   "Arcane Lock": {
     "translation": "Verrou magique",
     "source": "human"
+  },
+  "Arcane Vigor": {
+    "translation": "Vigueur Arcanique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:53",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Armor of Agathys": {
     "translation": "Armure d'Agathys",
@@ -107,6 +135,13 @@
     "translation": "Éveil",
     "source": "human"
   },
+  "Backlash": {
+    "translation": "Contrecoup",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:53",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Bane": {
     "translation": "Imprécation",
     "source": "human"
@@ -134,6 +169,13 @@
   "Beast Sense": {
     "translation": "Sens animal",
     "source": "human"
+  },
+  "Befuddlement": {
+    "translation": "Confusion",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:53",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Bestow Curse": {
     "translation": "Malédiction",
@@ -187,6 +229,13 @@
     "translation": "Lame retentissante",
     "source": "human"
   },
+  "Borrowed Knowledge": {
+    "translation": "Connaissance Empruntée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:54",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Branding Smite": {
     "translation": "Châtiment révélateur",
     "source": "human"
@@ -194,6 +243,13 @@
   "Burning Hands": {
     "translation": "Mains brûlantes",
     "source": "human"
+  },
+  "Cacophonic Shield": {
+    "translation": "Écuyer Cacophonique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:54",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Call Lightning": {
     "translation": "Appel de la foudre",
@@ -315,6 +371,13 @@
     "translation": "Invocation de céleste",
     "source": "human"
   },
+  "Conjure Constructs": {
+    "translation": "Invoquer des Constructus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:55",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Conjure Elemental": {
     "translation": "Invocation d'élémentaire",
     "source": "human"
@@ -391,9 +454,23 @@
     "translation": "Création d'homoncule",
     "source": "human"
   },
+  "Create Magen": {
+    "translation": "Magen",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:55",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Create or Destroy Water": {
     "translation": "Création ou destruction d'eau",
     "source": "human"
+  },
+  "Create Spelljamming Helm": {
+    "translation": "Casque du Vaisseau Spatial",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:55",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Create Undead": {
     "translation": "Création de mort-vivant",
@@ -427,6 +504,13 @@
     "translation": "Danse macabre",
     "source": "human"
   },
+  "Dark Star": {
+    "translation": "Étoile Sombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:56",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Darkness": {
     "translation": "Ténèbres",
     "source": "human"
@@ -443,6 +527,13 @@
     "translation": "Lumière du jour",
     "source": "human"
   },
+  "Death Armor": {
+    "translation": "Armure Mortelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:56",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Death Ward": {
     "translation": "Protection contre la mort",
     "source": "human"
@@ -454,6 +545,13 @@
   "Demiplane": {
     "translation": "Demi-plan",
     "source": "human"
+  },
+  "Deryan's Helpful Homunculi": {
+    "translation": "Homoncules Utiles de Deryan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:56",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Destructive Wave": {
     "translation": "Vague destructrice",
@@ -479,6 +577,13 @@
     "translation": "Porte dimensionnelle",
     "source": "human"
   },
+  "Dirge": {
+    "translation": "Requiem",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:57",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Disguise Self": {
     "translation": "Déguisement",
     "source": "human"
@@ -499,6 +604,13 @@
     "translation": "Murmures dissonants",
     "source": "human"
   },
+  "Distort Value": {
+    "translation": "Valeur Déformée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:57",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Divination": {
     "translation": "Divination",
     "source": "human"
@@ -506,6 +618,13 @@
   "Divine Favor": {
     "translation": "Faveur divine",
     "source": "human"
+  },
+  "Divine Smite": {
+    "translation": "Frappe Divine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:57",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Divine Word": {
     "translation": "Parole divine",
@@ -522,6 +641,13 @@
   "Dominate Person": {
     "translation": "Domination de personne",
     "source": "human"
+  },
+  "Doomtide": {
+    "translation": "Marée du Désespoir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:58",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Draconic Transformation": {
     "translation": "Transformation draconique",
@@ -582,6 +708,34 @@
   "Elemental Weapon": {
     "translation": "Arme élémentaire",
     "source": "human"
+  },
+  "Elementalism": {
+    "translation": "Élémentalisme",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:58",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Elminster's Effulgent Spheres": {
+    "translation": "Sphères Éclatantes d'Elminster",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:59",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Elminster's Elusion": {
+    "translation": "L'Illusion d'Elminster",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:27:59",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Encode Thoughts": {
+    "translation": "Encoder les Pensées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:00",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Enemies Abound": {
     "translation": "Ennemis à foison",
@@ -646,6 +800,13 @@
   "Far Step": {
     "translation": "Foulée dimensionnelle",
     "source": "human"
+  },
+  "Fast Friends": {
+    "translation": "Amis Rapides",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:00",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Fear": {
     "translation": "Terreur",
@@ -727,6 +888,13 @@
     "translation": "Pétrification",
     "source": "human"
   },
+  "Flock of Familiars": {
+    "translation": "Volée de Fédèles",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:00",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Fly": {
     "translation": "Vol",
     "source": "human"
@@ -747,6 +915,20 @@
     "translation": "Prémonition",
     "source": "human"
   },
+  "Fortune's Favor": {
+    "translation": "Faveur du Destin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:01",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Fount of Moonlight": {
+    "translation": "Source de Lumière Lunaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:01",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Freedom of Movement": {
     "translation": "Liberté de mouvement",
     "source": "human"
@@ -755,9 +937,30 @@
     "translation": "Faux amis",
     "source": "human"
   },
+  "Frost Fingers": {
+    "translation": "Doigts Givrés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:01",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Frostbite": {
     "translation": "Gelure",
     "source": "human"
+  },
+  "Galder's Speedy Courier": {
+    "translation": "Messagerie Rapide Galder",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:02",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Galder's Tower": {
+    "translation": "Tour de Galder",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:02",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Gaseous Form": {
     "translation": "Forme gazeuse",
@@ -766,6 +969,13 @@
   "Gate": {
     "translation": "Portail",
     "source": "human"
+  },
+  "Gate Seal": {
+    "translation": "Sceau Portail",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:02",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Geas": {
     "translation": "Quête",
@@ -778,6 +988,20 @@
   "Giant Insect": {
     "translation": "Insecte géant",
     "source": "human"
+  },
+  "Gift of Alacrity": {
+    "translation": "Don d'Aptitude",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:03",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Gift of Gab": {
+    "translation": "Cadeau de la Parole",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:03",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Glibness": {
     "translation": "Bagou",
@@ -798,6 +1022,20 @@
   "Grasping Vine": {
     "translation": "Liane avide",
     "source": "human"
+  },
+  "Gravity Fissure": {
+    "translation": "Fissure Gravitationnelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:04",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Gravity Sinkhole": {
+    "translation": "Trou Gravitationnel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:04",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Grease": {
     "translation": "Graisse",
@@ -907,9 +1145,23 @@
     "translation": "Aura sacrée",
     "source": "human"
   },
+  "Holy Star of Mystra": {
+    "translation": "Étoile Sainte de Mystra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:04",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Holy Weapon": {
     "translation": "Arme sacrée",
     "source": "human"
+  },
+  "Homunculus Servant": {
+    "translation": "Serviteur Homonculus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:05",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Hunger of Hadar": {
     "translation": "Voracité de Hadar",
@@ -947,6 +1199,13 @@
     "translation": "Immolation ardente",
     "source": "human"
   },
+  "Immovable Object": {
+    "translation": "Objet Immobile",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:05",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Imprisonment": {
     "translation": "Emprisonnement",
     "source": "human"
@@ -954,6 +1213,13 @@
   "Incendiary Cloud": {
     "translation": "Nuage incendiaire",
     "source": "human"
+  },
+  "Incite Greed": {
+    "translation": "Stimuler l'Avarice",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:06",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Infernal Calling": {
     "translation": "Assignation infernale",
@@ -999,13 +1265,48 @@
     "translation": "Invulnérabilité",
     "source": "human"
   },
+  "Jallarzi's Storm of Radiance": {
+    "translation": "Tempête de Lumière de Jallarzi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:06",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Jim's Glowing Coin": {
+    "translation": "La Pièce Lumineuse de Jim",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:07",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Jim's Magic Missile": {
+    "translation": "Missile Magique de Jim",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:07",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Jump": {
     "translation": "Saut",
     "source": "human"
   },
+  "Kinetic Jaunt": {
+    "translation": "Jaunt Cinétique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:07",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Knock": {
     "translation": "Déblocage",
     "source": "human"
+  },
+  "Laeral's Silver Lance": {
+    "translation": "Lance D'argent De Laerel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:08",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Legend Lore": {
     "translation": "Mythes et légendes",
@@ -1046,6 +1347,13 @@
   "Lightning Lure": {
     "translation": "Ferrage fulgurant",
     "source": "human"
+  },
+  "Linked Glyphs": {
+    "translation": "Glyphes Liés",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:08",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Locate Animals or Plants": {
     "translation": "Localisation d'animaux ou de plantes",
@@ -1102,6 +1410,13 @@
   "Magic Weapon": {
     "translation": "Arme magique",
     "source": "human"
+  },
+  "Magnify Gravity": {
+    "translation": "Amplifier la Gravité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:09",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Major Image": {
     "translation": "Image majeure",
@@ -1227,6 +1542,13 @@
     "translation": "Épée de Mordenkainen",
     "source": "human"
   },
+  "Motivational Speech": {
+    "translation": "Discours Motivateur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:09",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Move Earth": {
     "translation": "Glissement de terrain",
     "source": "human"
@@ -1307,6 +1629,13 @@
     "translation": "Métamorphose",
     "source": "human"
   },
+  "Power Word Fortify": {
+    "translation": "Mot Puissant Renforcer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:09",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Power Word Heal": {
     "translation": "Mot de pouvoir guérisseur",
     "source": "human"
@@ -1375,6 +1704,13 @@
     "translation": "Hurlement psychique",
     "source": "human"
   },
+  "Pulse Wave": {
+    "translation": "Onde Pulsée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:10",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Purify Food and Drink": {
     "translation": "Purification de la nourriture et de l'eau",
     "source": "human"
@@ -1395,6 +1731,13 @@
     "translation": "Lance psychique de Raulothim",
     "source": "human"
   },
+  "Ravenous Void": {
+    "translation": "Vide vorace",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:10",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Ray of Enfeeblement": {
     "translation": "Rayon affaiblissant",
     "source": "human"
@@ -1406,6 +1749,13 @@
   "Ray of Sickness": {
     "translation": "Rayon empoisonné",
     "source": "human"
+  },
+  "Reality Break": {
+    "translation": "Rupture Réelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:10",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Regenerate": {
     "translation": "Régénération",
@@ -1450,6 +1800,13 @@
   "Sanctuary": {
     "translation": "Sanctuaire",
     "source": "human"
+  },
+  "Sapping Sting": {
+    "translation": "Piqûre Saignante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:11",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Scatter": {
     "translation": "Dispersion",
@@ -1515,6 +1872,13 @@
     "translation": "Crosse des druides",
     "source": "human"
   },
+  "Shining Smite": {
+    "translation": "Châtiment Éclatant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:11",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Shocking Grasp": {
     "translation": "Poigne électrique",
     "source": "human"
@@ -1530,6 +1894,20 @@
   "Silent Image": {
     "translation": "Image silencieuse",
     "source": "human"
+  },
+  "Silvery Barbs": {
+    "translation": "Barbes Argentées",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:11",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Simbul's Synostodweomer": {
+    "translation": "Synostodwèmer de Simbul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:12",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Simulacrum": {
     "translation": "Simulacre",
@@ -1563,6 +1941,20 @@
     "translation": "Nuée de boules de neige de Snilloc",
     "source": "human"
   },
+  "Songal's Elemental Suffusion": {
+    "translation": "Suffusion Élémentaire de Songal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:12",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Sorcerous Burst": {
+    "translation": "Explosion Sorcière",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:13",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Soul Cage": {
     "translation": "Cage des âmes",
     "source": "human"
@@ -1583,6 +1975,20 @@
     "translation": "Communication avec les plantes",
     "source": "human"
   },
+  "Spellfire Flare": {
+    "translation": "Éclat de Magie-Sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:13",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Spellfire Storm": {
+    "translation": "Tempête Magique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:14",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Spider Climb": {
     "translation": "Pattes d'araignée",
     "source": "human"
@@ -1595,6 +2001,13 @@
     "translation": "Esprits gardiens",
     "source": "human"
   },
+  "Spirit of Death": {
+    "translation": "Esprit de la Mort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:14",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Spirit Shroud": {
     "translation": "Linceul spirituel",
     "source": "human"
@@ -1603,9 +2016,23 @@
     "translation": "Arme spirituelle",
     "source": "human"
   },
+  "Spray of Cards": {
+    "translation": "Jet de Cartes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:14",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Staggering Smite": {
     "translation": "Châtiment débilitant",
     "source": "human"
+  },
+  "Starry Wisp": {
+    "translation": "Lueur Étoilée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:15",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Steel Wind Strike": {
     "translation": "Frappe du vent d'acier",
@@ -1655,6 +2082,13 @@
     "translation": "Convocation d'esprit draconique",
     "source": "human"
   },
+  "Summon Dragon": {
+    "translation": "Invocation Draconique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:15",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Summon Elemental": {
     "translation": "Convocation d'élémentaire",
     "source": "human"
@@ -1699,6 +2133,13 @@
     "translation": "Éruption de lames",
     "source": "human"
   },
+  "Syluné's Viper": {
+    "translation": "Le Serpent de Syluné",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:16",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Symbol": {
     "translation": "Symbole",
     "source": "human"
@@ -1706,6 +2147,13 @@
   "Synaptic Static": {
     "translation": "Perturbations synaptiques",
     "source": "human"
+  },
+  "Tasha's Bubbling Cauldron": {
+    "translation": "Chaudron Bouillonnant de Tasha",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:16",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Tasha's Caustic Brew": {
     "translation": "Mixture caustique de Tasha",
@@ -1743,6 +2191,13 @@
     "translation": "Temple des dieux",
     "source": "human"
   },
+  "Temporal Shunt": {
+    "translation": "Déviation Temporelle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:16",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Tenser's Floating Disk": {
     "translation": "Disque flottant de Tenser",
     "source": "human"
@@ -1750,6 +2205,13 @@
   "Tenser's Transformation": {
     "translation": "Transformation de Tenser",
     "source": "human"
+  },
+  "Tether Essence": {
+    "translation": "Essence Attachée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:17",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Thaumaturgy": {
     "translation": "Thaumaturgie",
@@ -1778,6 +2240,13 @@
   "Tidal Wave": {
     "translation": "Raz-de-marée",
     "source": "human"
+  },
+  "Time Ravage": {
+    "translation": "Ravage Temporel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:17",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Time Stop": {
     "translation": "Arrêt du temps",
@@ -1843,6 +2312,13 @@
     "translation": "Sphère de vitriol",
     "source": "human"
   },
+  "Vortex Warp": {
+    "translation": "Tourbillon Éclatement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:18",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Wall of Fire": {
     "translation": "Mur de feu",
     "source": "human"
@@ -1875,6 +2351,13 @@
     "translation": "Mur d'eau",
     "source": "human"
   },
+  "Wardaway": {
+    "translation": "Wardaway",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:18",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Warding Bond": {
     "translation": "Lien de protection",
     "source": "human"
@@ -1882,6 +2365,13 @@
   "Warding Wind": {
     "translation": "Vent protecteur",
     "source": "human"
+  },
+  "Warp Sense": {
+    "translation": "Sens Déformant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:18",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Water Breathing": {
     "translation": "Respiration aquatique",
@@ -1923,6 +2413,13 @@
     "translation": "Trait ensorcelé",
     "source": "human"
   },
+  "Wither and Bloom": {
+    "translation": "Décomposition et Épanouissement",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:19",
+    "pipeline_sha": "527fbdea46f1"
+  },
   "Word of Radiance": {
     "translation": "Mot de radiance",
     "source": "human"
@@ -1938,6 +2435,20 @@
   "Wrathful Smite": {
     "translation": "Châtiment courroucé",
     "source": "human"
+  },
+  "Wristpocket": {
+    "translation": "Poignet-Poche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:19",
+    "pipeline_sha": "527fbdea46f1"
+  },
+  "Yolande's Regal Presence": {
+    "translation": "Présence Royale Yolande",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T09:28:20",
+    "pipeline_sha": "527fbdea46f1"
   },
   "Zephyr Strike": {
     "translation": "Frappe du zéphyr",

@@ -1,10 +1,836 @@
 {
+  "Abbathor": {
+    "translation": "Abbatior",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:41",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Aegir": {
+    "translation": "Aegir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:41",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Aerdrie Faenya": {
+    "translation": "Aerdrie Faenyra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:41",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Akadi": {
+    "translation": "Akadi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:42",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Alathrien Druanna": {
+    "translation": "Alathrien Druanna",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:42",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Alobal Lorfiril": {
+    "translation": "Alobal Lorfiril",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:42",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Amaunator": {
+    "translation": "Amaunator",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Angharradh": {
+    "translation": "Angharradh",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Anubis": {
+    "translation": "Anubis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Apep": {
+    "translation": "Apophis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Aphrodite": {
+    "translation": "Aphrodite",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Apollo": {
+    "translation": "Apollon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Araleth Letheranil": {
+    "translation": "Araleth Letheranil",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Arawai": {
+    "translation": "Arawai",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Arawn": {
+    "translation": "Arawn",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ares": {
+    "translation": "Arès",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:46",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Arms of the Betrayers": {
+    "translation": "Bras des Traîtres",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:46",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Artemis": {
+    "translation": "Artémis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:46",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Arvoreen": {
+    "translation": "Arvoreen",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Asmodeus": {
+    "translation": "Asmodée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Athena": {
+    "translation": "Athéna",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Athreos": {
+    "translation": "Athréos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Aureon": {
+    "translation": "Aureon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Auril": {
+    "translation": "Auril",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Avandra": {
+    "translation": "Avandra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Azuth": {
+    "translation": "Azuth",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Baervan Wildwanderer": {
+    "translation": "Baervan Sauvagevoyeur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Bahamut": {
+    "translation": "Bahamut",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Bahgtru": {
+    "translation": "Bahgtru",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Balder": {
+    "translation": "Baldr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Balinor": {
+    "translation": "Balinor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Bane": {
+    "translation": "Le Banni",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Baravar Cloakshadow": {
+    "translation": "Baravard Ombrecloque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Bast": {
+    "translation": "Bast",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Belenus": {
+    "translation": "Bélénos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Beory": {
+    "translation": "Beory",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Berei": {
+    "translation": "Bereï",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Berronar Truesilver": {
+    "translation": "Berronar Vraie-Argent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Bes": {
+    "translation": "Bête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:53",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Beshaba": {
+    "translation": "Beshaba",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:53",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Bhaal": {
+    "translation": "Bhaal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:53",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Bleredd": {
+    "translation": "Bleredd",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Blibdoolpoolp": {
+    "translation": "Blibdoolpoolp",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Boccob": {
+    "translation": "Boccob",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Boldrei": {
+    "translation": "Boldeïr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:55",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Branchala": {
+    "translation": "Branchala",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:55",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Brandobaris": {
+    "translation": "Brandobaris",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:55",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Brigantia": {
+    "translation": "Brigantia",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:56",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Callarduran Smoothhands": {
+    "translation": "Callardurain aux Mains Lisses",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:56",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Celestian": {
+    "translation": "Célestien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:56",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ceratos": {
+    "translation": "Cératosaure",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Charmalaine": {
+    "translation": "Charmalaine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Chauntea": {
+    "translation": "Chauntea",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Chemosh": {
+    "translation": "Chemosch",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:58",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Chislev": {
+    "translation": "Chislev",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:58",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Clangeddin Silverbeard": {
+    "translation": "Clangédin Barbed'argent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Corellon": {
+    "translation": "Corellon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Corellon Larethian": {
+    "translation": "Corellon Larethian",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:08:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Cults of the Dragon Below": {
+    "translation": "Sectes du Dragon en Dessous",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Cuthbert": {
+    "translation": "Cuthbert",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Cyric": {
+    "translation": "Cyric",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Cyrrollalee": {
+    "translation": "Cyrrollalee",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Darahl Tilvenar": {
+    "translation": "Darahl Tilvenar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Deep Duerra": {
+    "translation": "Profond Duerre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Deep Sashelas": {
+    "translation": "Profond Sashelas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Demeter": {
+    "translation": "Déméter",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dendar": {
+    "translation": "Dendar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Deneir": {
+    "translation": "Deneïr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Desirat": {
+    "translation": "Désir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Diancecht": {
+    "translation": "Dianacht",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dionysus": {
+    "translation": "Dionysos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dol Arrah": {
+    "translation": "Dol Arrah",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dol Dorn": {
+    "translation": "Dol Dorn",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dugmaren Brightmantle": {
+    "translation": "Dugmaren Manteau Brillant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dumathoin": {
+    "translation": "Dumathoin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Dunatis": {
+    "translation": "Dunatis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Eadro": {
+    "translation": "Eadro",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ehlonna": {
+    "translation": "Éhlonna",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Eilistraee": {
+    "translation": "Eilistrae",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Eldath": {
+    "translation": "Eldath",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:07",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Elebrin Liothiel": {
+    "translation": "Élébrin Lióthiel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:07",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ephara": {
+    "translation": "Épapha",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Erathis": {
+    "translation": "Ératis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Erebos": {
+    "translation": "Érébos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Erevan Ilesere": {
+    "translation": "Erevan Ilesere",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Erythnul": {
+    "translation": "Érynthul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ezra": {
+    "translation": "Ezra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Fenmarel Mestarine": {
+    "translation": "Fenmarel Mestarine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:10",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Fharlanghn": {
+    "translation": "Pharlanhne",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:10",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Flandal Steelskin": {
+    "translation": "Flandal Peau-d'Acier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Forseti": {
+    "translation": "Forseti",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Frey": {
+    "translation": "Frei",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Freya": {
+    "translation": "Freyja",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Frigga": {
+    "translation": "Frigg",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gadhelyn": {
+    "translation": "Gadhylin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gaerdal Ironhand": {
+    "translation": "Gaerdal Main-de-Fer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Garl Glittergold": {
+    "translation": "Garl Brillance-dor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:13",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gelf Darkhearth": {
+    "translation": "Gelf Ténèbrecoeur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:13",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ghaunadaur": {
+    "translation": "Ghaunadaur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gilean": {
+    "translation": "Gilean",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Goibhniu": {
     "translation": "Goibhnu",
     "source": "llm",
     "model": "ollama:qwen3.6:35b-mlx",
     "translated_at": "2026-05-28T10:20:59+00:00",
     "notes": "auto-filled during translation; review"
+  },
+  "Gond": {
+    "translation": "Gond",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gorm Gulthyn": {
+    "translation": "Gorm Gulthyn",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:15",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Grolantor": {
+    "translation": "Grolantor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:15",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Grumbar": {
+    "translation": "Grumbar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:15",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gruumsh": {
+    "translation": "Gruumsh",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Gwaeron Windstrom": {
+    "translation": "Gwæron Ventstorm",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Habbakuk": {
+    "translation": "Habbakuk",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hades": {
+    "translation": "Hadès",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Haela Brightaxe": {
+    "translation": "Haela Hachebrillante",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hanali Celanil": {
+    "translation": "Hanali Celanir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hanseath": {
+    "translation": "Hanseath",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hathor": {
+    "translation": "Hathor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hecate": {
+    "translation": "Hécaté",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Heimdall": {
+    "translation": "Heimdall",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Heironeous": {
+    "translation": "Héronius",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hel": {
+    "translation": "Hél",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Heliod": {
+    "translation": "Hélios",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Helm": {
+    "translation": "Casque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:20",
+    "pipeline_sha": "f3f09221a62e"
   },
   "Hephaestus": {
     "translation": "Héphaïstos",
@@ -13,6 +839,727 @@
     "translated_at": "2026-05-28T10:20:59+00:00",
     "notes": "auto-filled during translation; review"
   },
+  "Hera": {
+    "translation": "Héra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hercules": {
+    "translation": "Herclès",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hermes": {
+    "translation": "Hermès",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hermod": {
+    "translation": "Hermód",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hestia": {
+    "translation": "Hestia",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hextor": {
+    "translation": "Heaxtor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hiddukel": {
+    "translation": "Hiddukel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hoar": {
+    "translation": "Hoir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Hruggek": {
+    "translation": "Hruggeg",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:23",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ilmater": {
+    "translation": "Ilmatér",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:23",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ilneval": {
+    "translation": "Ilneval",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:23",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Imhotep": {
+    "translation": "Imhotep",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Incabulos": {
+    "translation": "Incabulos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ioun": {
+    "translation": "Ioun",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Iroas": {
+    "translation": "Iroas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Isis": {
+    "translation": "Isis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:25",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Istishia": {
+    "translation": "Istishia",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:25",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Istus": {
+    "translation": "Istus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:25",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Iuz": {
+    "translation": "Iuz",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:26",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Jergal": {
+    "translation": "Jergal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:26",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Karametra": {
+    "translation": "Karamettra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:26",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kelemvor": {
+    "translation": "Kélémvor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:27",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Keptolo": {
+    "translation": "Keptolo",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:27",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Keranos": {
+    "translation": "Keranos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:27",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kiaransalee": {
+    "translation": "Kiaransalee",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:28",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kiri-Jolith": {
+    "translation": "Kiri-Jolith",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:28",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kirith Sotheril": {
+    "translation": "Kirith Sotheril",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:28",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Klothys": {
+    "translation": "Klothys",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:29",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kol Korran": {
+    "translation": "Kor Kol",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:29",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kord": {
+    "translation": "Kord",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:29",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kossuth": {
+    "translation": "Kossuth",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:29",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kruphix": {
+    "translation": "Kruphix",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:30",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Kurtulmak": {
+    "translation": "Kurtulmak",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:30",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Labelas Enoreth": {
+    "translation": "Labolas Énoreth",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:30",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Laduguer": {
+    "translation": "Laduguer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:31",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Laogzed": {
+    "translation": "Laogzed",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:31",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Lathander": {
+    "translation": "Lathander",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:31",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Leira": {
+    "translation": "Leïra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:32",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Lliira": {
+    "translation": "Lliira",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:32",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Loki": {
+    "translation": "Loki",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:32",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Lolth": {
+    "translation": "Lolth",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:33",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Loviatar": {
+    "translation": "Loviatar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:33",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Lugh": {
+    "translation": "Lugh",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:33",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Lunitari": {
+    "translation": "Lunaitri",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:33",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Luthic": {
+    "translation": "Luthic",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:34",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Maglubiyet": {
+    "translation": "Maglubiyet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:34",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Majere": {
+    "translation": "Majere",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:34",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Malar": {
+    "translation": "Malar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:35",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Malyk": {
+    "translation": "Malyk",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:35",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Manannan mac Lir": {
+    "translation": "Manannan Mac Lir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:36",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Marthammor Duin": {
+    "translation": "Marthammor Duin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:36",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mask": {
+    "translation": "Masque",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:36",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Math Mathonwy": {
+    "translation": "Math Mathonwy",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:37",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Melira Taralen": {
+    "translation": "Melira Taralen",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:37",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Melora": {
+    "translation": "Melora",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:37",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Merrshaulk": {
+    "translation": "Merrshaulk",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:38",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mielikki": {
+    "translation": "Mielikki",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:38",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Milil": {
+    "translation": "Milil",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:38",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mishakal": {
+    "translation": "Mishakel",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:38",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mogis": {
+    "translation": "Mogis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:39",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Moradin": {
+    "translation": "Moradin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:39",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Morgion": {
+    "translation": "Morgion",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:39",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Morrigan": {
+    "translation": "Morrigan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:40",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Muamman Duathal": {
+    "translation": "Muamman Duathal",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:40",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mya": {
+    "translation": "Mya",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:40",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Myrkul": {
+    "translation": "Myrkul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:41",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mystra": {
+    "translation": "Mystra",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:41",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Mythrien Sarath": {
+    "translation": "Mythrien Sarath",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:41",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Naralis Analor": {
+    "translation": "Naralis Analor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:42",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Naviask": {
+    "translation": "Naviask",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:42",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nebelun": {
+    "translation": "Nebélune",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:42",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nephthys": {
+    "translation": "Nephthys",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nerull": {
+    "translation": "Nerull",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nike": {
+    "translation": "Nikè",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Njord": {
+    "translation": "Njörd",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:43",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nuada": {
+    "translation": "Nuada",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nuitari": {
+    "translation": "Nuitari",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Nylea": {
+    "translation": "Nylea",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:44",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Obad-Hai": {
+    "translation": "Obad-Hai",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Odin": {
+    "translation": "Odin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Odur": {
+    "translation": "Odur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Oghma": {
+    "translation": "Oghma",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:45",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Olidammara": {
+    "translation": "Olidammara",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:46",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Olladra": {
+    "translation": "Olladira",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:46",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Onatar": {
+    "translation": "Onatar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:46",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Osiris": {
+    "translation": "Osiris",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Paladine": {
+    "translation": "Palaedain",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Pan": {
+    "translation": "Panneau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:47",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Pelor": {
+    "translation": "Pelor",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Pharika": {
+    "translation": "Pharika",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Phenax": {
+    "translation": "Pheanax",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Pholtus": {
+    "translation": "Pholtus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:48",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Poseidon": {
+    "translation": "Poséidon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Procan": {
+    "translation": "Procan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ptah": {
+    "translation": "Ptah",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:49",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Purphoros": {
+    "translation": "Purphoros",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Quajath": {
+    "translation": "Quajath",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Raei": {
+    "translation": "Raei",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:50",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ralishaz": {
+    "translation": "Ralisz",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Rao": {
+    "translation": "Rao",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Raven Queen": {
+    "translation": "Reine Corbeau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:51",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Re-Horakhty": {
+    "translation": "Ré-Horakhty",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Rellavar Danuvien": {
+    "translation": "Danuvien Rellavar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:52",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Reorx": {
     "translation": "Rœrxx",
     "source": "llm",
@@ -20,11 +1567,690 @@
     "translated_at": "2026-05-28T13:57:52+00:00",
     "notes": "auto-filled during translation; review"
   },
+  "Rill Cleverthrush": {
+    "translation": "Rill Clervoise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:53",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Rillifane Rallathil": {
+    "translation": "Rillifane Rallathil",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:53",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Roknar": {
+    "translation": "Roknar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:53",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sargonnas": {
+    "translation": "Sargon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sarula Iliene": {
+    "translation": "Sarula Iliene",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Savras": {
+    "translation": "Savras",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:54",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Segojan Earthcaller": {
+    "translation": "Ségôjan Terreappelant",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:55",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sehanine": {
+    "translation": "Sehanine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:55",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sehanine Moonbow": {
+    "translation": "Sélaine Arc-en-Ciel Lunaire",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:56",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sekolah": {
+    "translation": "Sekolah",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:56",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Selvetarm": {
+    "translation": "Selvetarm",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:56",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Selûne": {
+    "translation": "Sélune",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Semuanya": {
+    "translation": "Rien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Set": {
+    "translation": "Ensemble",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:57",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Shar": {
+    "translation": "Sharr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:58",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Shargaas": {
+    "translation": "Shargaa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:58",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sharindlar": {
+    "translation": "Sharrndelar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:58",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Shaundakul": {
+    "translation": "Shaundakul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sheela Peryroyl": {
+    "translation": "Sheela Peryroyl",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:09:59",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Shevarash": {
+    "translation": "Shevarash",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sheyanna Flaxenstrand": {
+    "translation": "Shayana Fil Dore",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Shinare": {
+    "translation": "Shinare",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:00",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sif": {
+    "translation": "Sif",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Silvanus": {
+    "translation": "Sylvanus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sirrion": {
+    "translation": "Sirrion",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:01",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Skadi": {
+    "translation": "Skadi",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Skerrit": {
+    "translation": "Skerrit",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Skoraeus Stonebones": {
+    "translation": "Skoraeus Pierreos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:02",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sobek": {
+    "translation": "Sobek",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Solinari": {
+    "translation": "Solinari",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Solonor Thelandira": {
+    "translation": "Solonor Thélandir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:03",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sseth": {
+    "translation": "Sseth",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "St. Cuthbert": {
+    "translation": "Sainte-Cuthbert",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Sune": {
+    "translation": "Sune",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:04",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Surtur": {
+    "translation": "Surtur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Syrul": {
+    "translation": "Syrul",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Takhisis": {
+    "translation": "Takhisis",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:05",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Talona": {
+    "translation": "Talona",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Talos": {
+    "translation": "Talos",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tarsellis Meunniduin": {
+    "translation": "Tarsellis Meunniduin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:06",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tempus": {
+    "translation": "Tempus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:07",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tethrin Veraldé": {
+    "translation": "Veraldé Tethrin",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:07",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Thard Harr": {
+    "translation": "Thard Harr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tharizdun": {
+    "translation": "Tharizdun",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tharmekhûl": {
+    "translation": "Tharmekhûl",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:08",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Thassa": {
+    "translation": "Thassa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Thautam": {
+    "translation": "Thautam",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Blood of Vol": {
+    "translation": "Le Sang du Vol",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:09",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Daghdha": {
+    "translation": "Le Dagdha",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:10",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Devourer": {
+    "translation": "Le Dévoreur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:10",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Fury": {
+    "translation": "La Fureur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:10",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Hag Mother": {
+    "translation": "La Mère des Sorcières",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Keeper": {
+    "translation": "Le Gardien",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Luxon": {
+    "translation": "Le Luxon",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:11",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Mockery": {
+    "translation": "La Moquerie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Path of Light": {
+    "translation": "La Voie Lumineuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Raven Queen": {
+    "translation": "La Reine Corbeau",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:12",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Red Knight": {
+    "translation": "Le Chevalier Rouge",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:13",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Shadow": {
+    "translation": "L'Ombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:13",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Silver Flame": {
+    "translation": "La Flamme D'Argent",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Spirits of the Past": {
+    "translation": "Les Esprits du Passé",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:14",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Traveler": {
+    "translation": "Le Voyageur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:15",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "The Undying Court": {
+    "translation": "La Cour des Immortels",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:15",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Thor": {
+    "translation": "Thorr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
   "Thoth": {
     "translation": " et Thoth",
     "source": "llm",
     "model": "ollama:qwen3.6:35b-mlx",
     "translated_at": "2026-05-28T11:03:54+00:00",
     "notes": "auto-filled during translation; review"
+  },
+  "Thrym": {
+    "translation": "Thrym",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tiamat": {
+    "translation": "Tiamat",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Torm": {
+    "translation": "Torm",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:16",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Torog": {
+    "translation": "Torog",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Trithereon": {
+    "translation": "Trithéron",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tyche": {
+    "translation": "Tyche",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:17",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tymora": {
+    "translation": "Tymora",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Tyr": {
+    "translation": "Tyran",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Uk'otoa": {
+    "translation": "Uk'otoa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:18",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ulaa": {
+    "translation": "Ulaa",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Uller": {
+    "translation": "Ullr",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Umberlee": {
+    "translation": "Umberlee",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:19",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Urdlen": {
+    "translation": "Urdlen",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Urogalan": {
+    "translation": "Ourogalan",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Valkauna": {
+    "translation": "Valkauna",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:20",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Valkur": {
+    "translation": "Valkeur",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Vandria Gilmadrith": {
+    "translation": "Vandria Gilmadrith",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:21",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Vecna": {
+    "translation": "Vecna",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Vergadain": {
+    "translation": "Vergadain",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Vesh": {
+    "translation": "Vesh",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:22",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Vhaeraun": {
+    "translation": "Vhaeraun",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:23",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Waukeen": {
+    "translation": "Waukeen",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:23",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Wee Jas": {
+    "translation": "Wee Jaz",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:23",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Xalicas": {
+    "translation": "Xalicas",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Ye'Cind": {
+    "translation": "Yecind",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Yondalla": {
+    "translation": "Yondalla",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:24",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Yurtrus": {
+    "translation": "Yurtrus",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:25",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zandilar": {
+    "translation": "Zandilar",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:25",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zeboim": {
+    "translation": "Zebom",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:26",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zehir": {
+    "translation": "Zehir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:26",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zeus": {
+    "translation": "Zeu",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:26",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zinzerena": {
+    "translation": "Zinzerena",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:27",
+    "pipeline_sha": "f3f09221a62e"
+  },
+  "Zivilyn": {
+    "translation": "Zivilyn",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T11:10:27",
+    "pipeline_sha": "f3f09221a62e"
   }
 }
