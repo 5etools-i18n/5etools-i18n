@@ -1,4 +1,18 @@
 {
+  "Acrobatics": {
+    "translation": "Acrobatie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:30",
+    "pipeline_sha": "3153785de195"
+  },
+  "Animal Handling": {
+    "translation": "Domptage d'animaux",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:31",
+    "pipeline_sha": "3153785de195"
+  },
   "Arcana": {
     "translation": "Arcanes",
     "source": "llm",
@@ -6,11 +20,109 @@
     "translated_at": "2026-05-28T10:21:11+00:00",
     "notes": "auto-filled during translation; review"
   },
+  "Athletics": {
+    "translation": "Acrobatie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:32",
+    "pipeline_sha": "3153785de195"
+  },
+  "Deception": {
+    "translation": "Tromperie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:32",
+    "pipeline_sha": "3153785de195"
+  },
   "History": {
     "translation": "Histoire",
     "source": "llm",
     "model": "ollama:qwen3.6:35b-mlx",
     "translated_at": "2026-05-28T10:21:11+00:00",
     "notes": "auto-filled during translation; review"
+  },
+  "Insight": {
+    "translation": "Intuition",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:32",
+    "pipeline_sha": "3153785de195"
+  },
+  "Intimidation": {
+    "translation": "Intimidation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:32",
+    "pipeline_sha": "3153785de195"
+  },
+  "Investigation": {
+    "translation": "Enquête",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:33",
+    "pipeline_sha": "3153785de195"
+  },
+  "Medicine": {
+    "translation": "Médecine",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:33",
+    "pipeline_sha": "3153785de195"
+  },
+  "Nature": {
+    "translation": "Survie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:33",
+    "pipeline_sha": "3153785de195"
+  },
+  "Perception": {
+    "translation": "Perception",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:33",
+    "pipeline_sha": "3153785de195"
+  },
+  "Performance": {
+    "translation": "Représentation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:34",
+    "pipeline_sha": "3153785de195"
+  },
+  "Persuasion": {
+    "translation": "Intimidation",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:34",
+    "pipeline_sha": "3153785de195"
+  },
+  "Religion": {
+    "translation": "Histoire des religions",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:34",
+    "pipeline_sha": "3153785de195"
+  },
+  "Sleight of Hand": {
+    "translation": "Tour de main",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:35",
+    "pipeline_sha": "3153785de195"
+  },
+  "Stealth": {
+    "translation": "Infiltration",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:35",
+    "pipeline_sha": "3153785de195"
+  },
+  "Survival": {
+    "translation": "Survie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:35",
+    "pipeline_sha": "3153785de195"
   }
 }

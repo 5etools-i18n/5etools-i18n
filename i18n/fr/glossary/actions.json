@@ -1,1 +1,240 @@
-{}
+{
+  "Activate an Item": {
+    "translation": "Activer un objet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:08",
+    "pipeline_sha": "3153785de195"
+  },
+  "Attack": {
+    "translation": "Attaquer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:09",
+    "pipeline_sha": "3153785de195"
+  },
+  "Cast a Spell": {
+    "translation": "Lancer un sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:09",
+    "pipeline_sha": "3153785de195"
+  },
+  "Climb onto a Bigger Creature": {
+    "translation": "Monter sur une créature plus grande",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:09",
+    "pipeline_sha": "3153785de195"
+  },
+  "Dash": {
+    "translation": "Se précipiter",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:10",
+    "pipeline_sha": "3153785de195"
+  },
+  "Disarm": {
+    "translation": "Désarmer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:10",
+    "pipeline_sha": "3153785de195"
+  },
+  "Disengage": {
+    "translation": "Se désengager",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:10",
+    "pipeline_sha": "3153785de195"
+  },
+  "Dodge": {
+    "translation": "Esquiver",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:11",
+    "pipeline_sha": "3153785de195"
+  },
+  "Don or Doff a Shield": {
+    "translation": "Équiper ou déséquiper un bouclier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:11",
+    "pipeline_sha": "3153785de195"
+  },
+  "End Concentration": {
+    "translation": "Cesser la concentration",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:11",
+    "pipeline_sha": "3153785de195"
+  },
+  "Escape a Grapple": {
+    "translation": "Se libérer d'une emprise",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:12",
+    "pipeline_sha": "3153785de195"
+  },
+  "Grapple": {
+    "translation": "Saisir",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:12",
+    "pipeline_sha": "3153785de195"
+  },
+  "Healing Surge": {
+    "translation": "Vigueur guérisseuse",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:13",
+    "pipeline_sha": "3153785de195"
+  },
+  "Help": {
+    "translation": "Aide",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:13",
+    "pipeline_sha": "3153785de195"
+  },
+  "Hide": {
+    "translation": "Se cacher",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:13",
+    "pipeline_sha": "3153785de195"
+  },
+  "Identify a Spell": {
+    "translation": "Identifier un sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:13",
+    "pipeline_sha": "3153785de195"
+  },
+  "Improvising an Action": {
+    "translation": "Agir de manière improvisée",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:14",
+    "pipeline_sha": "3153785de195"
+  },
+  "Influence": {
+    "translation": "Influencer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:14",
+    "pipeline_sha": "3153785de195"
+  },
+  "Magic": {
+    "translation": "Magie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:14",
+    "pipeline_sha": "3153785de195"
+  },
+  "Mark": {
+    "translation": "Marquer",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:15",
+    "pipeline_sha": "3153785de195"
+  },
+  "Opportunity Attack": {
+    "translation": "Attaque d'opportunité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:15",
+    "pipeline_sha": "3153785de195"
+  },
+  "Other Activity": {
+    "translation": "Autre activité",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:15",
+    "pipeline_sha": "3153785de195"
+  },
+  "Overrun": {
+    "translation": "Écraser",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:16",
+    "pipeline_sha": "3153785de195"
+  },
+  "Ready": {
+    "translation": "Se tenir prêt",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:16",
+    "pipeline_sha": "3153785de195"
+  },
+  "Search": {
+    "translation": "Enquêter",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:16",
+    "pipeline_sha": "3153785de195"
+  },
+  "Shove": {
+    "translation": "Pousser",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:17",
+    "pipeline_sha": "3153785de195"
+  },
+  "Shove Aside": {
+    "translation": "Pousser de côté",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:17",
+    "pipeline_sha": "3153785de195"
+  },
+  "Stabilize a Creature": {
+    "translation": "Soigner une créature",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:17",
+    "pipeline_sha": "3153785de195"
+  },
+  "Study": {
+    "translation": "Étudier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:18",
+    "pipeline_sha": "3153785de195"
+  },
+  "Tumble": {
+    "translation": "Rouler",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:18",
+    "pipeline_sha": "3153785de195"
+  },
+  "Two-Weapon Fighting": {
+    "translation": "Combat à deux armes",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:18",
+    "pipeline_sha": "3153785de195"
+  },
+  "Use an Object": {
+    "translation": "Utiliser un objet",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:18",
+    "pipeline_sha": "3153785de195"
+  },
+  "Utilize": {
+    "translation": "Exploiter",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:19",
+    "pipeline_sha": "3153785de195"
+  },
+  "Waking Someone": {
+    "translation": "Réveiller quelqu'un",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:34:19",
+    "pipeline_sha": "3153785de195"
+  }
+}

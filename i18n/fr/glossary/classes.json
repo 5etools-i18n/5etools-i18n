@@ -19,6 +19,13 @@
     "translation": "Druide",
     "source": "human"
   },
+  "Expert Sidekick": {
+    "translation": "Compagnon Expert",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:39:38",
+    "pipeline_sha": "3153785de195"
+  },
   "Fighter": {
     "translation": "Guerrier",
     "source": "human"
@@ -26,6 +33,13 @@
   "Monk": {
     "translation": "Moine",
     "source": "human"
+  },
+  "Mystic": {
+    "translation": "Sorcier Mystique",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:39:39",
+    "pipeline_sha": "3153785de195"
   },
   "Paladin": {
     "translation": "Paladin",
@@ -43,9 +57,23 @@
     "translation": "Ensorceleur",
     "source": "human"
   },
+  "Spellcaster Sidekick": {
+    "translation": "Compagnon Lance-Sort",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:39:40",
+    "pipeline_sha": "3153785de195"
+  },
   "Warlock": {
     "translation": "Occultiste",
     "source": "human"
+  },
+  "Warrior Sidekick": {
+    "translation": "Compagnon Guerrier",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:39:40",
+    "pipeline_sha": "3153785de195"
   },
   "Wizard": {
     "translation": "Magicien",

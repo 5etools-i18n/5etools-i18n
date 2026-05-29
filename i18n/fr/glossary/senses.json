@@ -1,1 +1,30 @@
-{}
+{
+  "Blindsight": {
+    "translation": "vision aveugle",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:53",
+    "pipeline_sha": "3153785de195"
+  },
+  "Darkvision": {
+    "translation": "Vue sombre",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:54",
+    "pipeline_sha": "3153785de195"
+  },
+  "Tremorsense": {
+    "translation": "Sens tremblements",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:54",
+    "pipeline_sha": "3153785de195"
+  },
+  "Truesight": {
+    "translation": "Vue vraie",
+    "source": "llm",
+    "model": "ollama:qwen3.5:35b-mlx",
+    "translated_at": "2026-05-29T12:38:54",
+    "pipeline_sha": "3153785de195"
+  }
+}
