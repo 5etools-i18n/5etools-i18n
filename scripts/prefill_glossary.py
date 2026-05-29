@@ -144,7 +144,7 @@ CATEGORY_STYLES: dict[str, tuple[str, str]] = {
     "skills": ("game_term", "skills"),
     "actions": ("game_term", "actions"),
     "senses": ("game_term", "senses"),
-    "classes": ("proper_noun", "class names"),
+    "classes": ("game_term", "class names"),
     "subclasses": ("feature", "subclass names"),
     "class_features": ("feature", "class feature names"),
     "subclass_features": ("feature", "subclass feature names"),
@@ -190,10 +190,10 @@ Rules:
 - Leave everything else verbatim: fantasy proper names, invented syllables, Greek/Latin roots, and any component where you are uncertain.
 - When in doubt, do NOT translate — preserve the original without adding any accents or other diacritics.
 - Preserve capitalisation style (title-case in, title-case out).
-- If a string contains precisions in parenthesis also try to translate them following the same rules.
+- If a string contains precisions in parenthesis also try to translate the parenthesis content, else return the parenthesis untouched.
 - Game mechanic tokens (HP, AC, DC, d20) stay verbatim.
 {extra_rules}
-Examples if translating to French:
+Examples when translating to French:
 - "Silverhand" → "Main d'Argent"  (silver, hand are plain English)
 - "Flameskull" → "Crâne Enflammé"  (flame, skull are plain English)
 - "Aegisaur" → "Aegisaur"  (aegis is not plain English, saurus is Latin — nothing to translate)
@@ -212,9 +212,10 @@ Rules:
   (Basic Rules, Player's Handbook, Monster Manual). These terms are standardised 
   and must not be paraphrased or reinvented.
 - If no official term exists, use the most natural {lang_name} equivalent.
+- If a string contains precisions in parenthesis also try to translate the parenthesis content, else return the parenthesis untouched.
 - No leading article, no punctuation.
 {extra_rules}
-Examples (French):
+Examples (when translating to French):
 - "Poisoned" → "Empoisonné"
 - "Perception" → "Perception"
 - "Dash" → "Foncer"
@@ -229,10 +230,15 @@ as it would appear as a heading or ability name — no leading article, no sente
 no explanation.
 
 Rules:
-- Translate as a nominal phrase.
 - Preserve the epic, medieval-fantasy register.
-- Prefer official {lang_name} localisation when available.
-{extra_rules}""",
+- Always prefer the OFFICIAL {lang_name} term from published D&D 5e rulebooks 
+  (Basic Rules, Player's Handbook, Monster Manual). These terms are standardised 
+  and must not be paraphrased or reinvented.
+- If no official term exists, use the most natural {lang_name} equivalent.
+- If a string contains precisions in parenthesis also try to translate the parenthesis content, else return the parenthesis untouched.
+- No leading article, no punctuation.
+{extra_rules}
+""",
     "misc": """\
 You translate Dungeons & Dragons 5e names from English to {lang_name}.
 Category: {category}.
@@ -399,6 +405,7 @@ def fill_file(
     system_prompt = _SYSTEM_PROMPTS[style].format(
         lang_name=lang_name, category=description, extra_rules=extra_rules
     )
+
     total_added = 0
 
     for i, term in enumerate(missing):
