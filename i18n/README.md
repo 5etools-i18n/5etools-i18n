@@ -88,6 +88,7 @@ scripts/
 ├── seed_glossary_en.py       # generate i18n/en/glossary/ with source-book locations
 ├── prefill_glossary.py       # LLM-fill missing glossary entries per category
 ├── srd_glossary_extract.py   # align official SRD PDFs → EN/target term mappings
+├── insert_translation_from_csv.py  # fill glossary from a 2-col source,target CSV
 ├── audit_glossary.py         # review queue for source:"llm" entries
 ├── build_renderer_assets.py  # bundle glossary into browser JS
 ├── build_site.py             # full dist/ builder
@@ -111,10 +112,10 @@ its translated PDF (`--target`).
 
 ```bash
 # RECOMMENDED: English fingerprints from the 5etools data, French from the PDF.
-# `--srd-only` keeps just the SRD-flagged (srd52) entries so the English pool
-# matches the SRD target tightly. Preview first with --dry-run:
+# Pass the source book(s) the target maps to (XPHB spells + XMM creatures for
+# the SRD). Preview first with --dry-run:
 i18n/.venv/bin/python scripts/srd_glossary_extract.py \
-  --en-data --srd-only --en-source XPHB XMM \
+  --en-data --en-source XPHB XMM \
   --target i18n/officials_sources/srd_cc_v5.2.1_fr.pdf \
   --lang fr --apply --add-missing --dry-run
 
@@ -148,14 +149,26 @@ alphabetical order), so they're aligned with language-independent signals:
 - **Creatures** — fully automatic. Fingerprint = CR + AC + HP + HP-dice +
   the six ability scores (all language-independent numbers); the name is read
   from the running-header/title above each stat block. **332/332 FR creatures
-  align.**
+  align.** Stat-block labels are matched from a list of variants per language
+  (the profile's `ac_labels`/`hp_labels`/`cr_labels`), so both the abbreviated
+  SRD form (`CA`/`Pv`/`FP`) and full-word book forms
+  (`Classe d'armure`/`Points de vie`/`Puissance`/`Dangerosité`) parse; ability
+  scores are read whether the value is on the label line or the next one.
+  Extracted target names are sanitised — ALL-CAPS headings are folded to French
+  sentence case, and prose/page-number/OCR-junk headings are dropped so a noisy
+  scan can't write garbage on `--apply`.
+
+  Caveat: this needs a digitally-typeset PDF with a clean text layer. A
+  *scanned* book with an OCR text layer corrupts the very digits the fingerprint
+  relies on (e.g. `18`→`78`, `18d10`→`18dl O`), so many stat blocks won't parse
+  or match. A clean web/PDF export (e.g. aidedd) works; an OCR'd scan does not.
 - **Typed rules-glossary** (`[Condition]` / `[Action]` / `[Area of Effect]` /
   `[Hazard]` / `[Attitude]`) — extracted by type, then paired via per-language
   `overrides` + difflib cognate similarity. Low-confidence pairs are printed as
   a **review queue** rather than guessed silently.
 
 **Flags:** `--en-data` builds the English side from 5etools JSON (canonical
-keys; scope with `--en-source <BOOK...>` and optionally `--srd-only`);
+keys; scope with `--en-source <BOOK...>`);
 `--add-missing` inserts SRD terms absent from the glossary (as `source:"script"`);
 `--dry-run` previews `--apply` without writing; `--no-creatures` skips the slower
 stat-block pass.
@@ -174,6 +187,32 @@ school/class names, the spell level-line regex, stat-block field labels incl.
 AC/HP/CR + ability abbreviations, range tokens, bracket-label → type map). The
 `FR` profile is the worked, validated example. Requires `pymupdf` (in
 `requirements.txt`).
+
+### Inserting translations from a CSV
+
+When you already have a clean term table, `scripts/insert_translation_from_csv.py`
+is simpler and more reliable than any PDF/SRD alignment. Give it a CSV with a
+**source-language** column (English — the glossary key) and a **target-language**
+column (the translation). It scans every `i18n/<lang>/glossary/*.json`, matches
+each entry's English key against the CSV (exact, then case-insensitive with
+smart-quote/whitespace normalisation), and fills in or corrects the translation.
+A curated CSV is authoritative, so writes are stamped `source:"human"` (trusted).
+An existing `source:"human"` entry with a *different* translation is left alone
+unless `--overwrite-human`. It previews by default; pass `--apply` to write.
+
+```bash
+# Preview (no writes); also list 20 CSV rows that matched no glossary key:
+i18n/.venv/bin/python scripts/insert_translation_from_csv.py \
+  --csv terms_fr.csv --lang fr --show-unmatched 20
+
+# Header row + named columns + semicolon delimiter, then write:
+i18n/.venv/bin/python scripts/insert_translation_from_csv.py \
+  --csv terms.csv --lang fr --has-header \
+  --source-col English --target-col "Français" --delimiter ';' --apply
+```
+
+Columns default to index `0` (source) and `1` (target); the delimiter is
+auto-sniffed (`,` `;` tab `|`) when not given.
 
 ## Switching backends
 

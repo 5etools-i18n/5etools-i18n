@@ -1,10 +1,9 @@
 {
   "Aarakocra": {
-    "translation": "Aarakocra",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:33",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Aarakocre",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Abanasinian": {
     "translation": "Abanasinien",
@@ -42,11 +41,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Blink Dog": {
-    "translation": "Chien Clignotant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:35",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Chien esquiveur",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Bothii": {
     "translation": "Bothi",
@@ -56,11 +54,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Bullywug": {
-    "translation": "Grenouille-Bulles",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:36",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Brutacien",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Celestial": {
     "translation": "Céleste",
@@ -184,25 +181,22 @@
     "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Giant Eagle": {
-    "translation": "Aigle Géant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:41",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Aigle géant",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Giant Elk": {
-    "translation": "Élan Géant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:41",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Élan géant",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Giant Owl": {
-    "translation": "Oiseau Géant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:42",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Chouette géante",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Gith": {
     "translation": "Gith",
@@ -212,11 +206,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Gnoll": {
-    "translation": "Yuan-ti",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:42",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Gnoll",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Gnomish": {
     "translation": "Gnome",
@@ -224,17 +217,15 @@
   },
   "Goblin": {
     "translation": "Gobelin",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:43",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Grell": {
-    "translation": "Greel",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:43",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Grell",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Grung": {
     "translation": "Grunge",
@@ -272,11 +263,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Hook Horror": {
-    "translation": "Horreur à Crochet",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:45",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Horreur crochue",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Ice Toad": {
     "translation": "Toade Glacial",
@@ -409,11 +399,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Merfolk": {
-    "translation": "Hommes-Poissons",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:51",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Thalasséen",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Midani": {
     "translation": "Midani",
@@ -423,11 +412,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Minotaur": {
-    "translation": "Taureau Minotaure",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:51",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Minotaure",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Modron": {
     "translation": "Modron",
@@ -480,10 +468,9 @@
   },
   "Ogre": {
     "translation": "Ogre",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:54",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Olman": {
     "translation": "Olmans",
@@ -500,11 +487,10 @@
     "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Otyugh": {
-    "translation": "Ot-yug",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:54",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Otyugh",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Primordial": {
     "translation": "Primordial",
@@ -557,10 +543,9 @@
   },
   "Sahuagin": {
     "translation": "Sahuagin",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:57",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Sespech": {
     "translation": "Sespech",
@@ -630,11 +615,10 @@
     "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Thri-kreen": {
-    "translation": "Tri-Kreen",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:00",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Thri-kreen",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Tlincalli": {
     "translation": "Tlincalli",
@@ -645,10 +629,9 @@
   },
   "Troglodyte": {
     "translation": "Troglodyte",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:01",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Tuigan": {
     "translation": "Tuiguan",
@@ -672,11 +655,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Umber Hulk": {
-    "translation": "Hulk Umbrique",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:03",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Mastodonte des ombres",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Undercommon": {
     "translation": "Commun des profondeurs",
@@ -690,11 +672,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Vampire": {
-    "translation": "Sangsue",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:03",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Vampire",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Vedalken": {
     "translation": "Védalquéni",
@@ -718,25 +699,22 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Winter Wolf": {
-    "translation": "Loup Hivernal",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:05",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Loup arctique",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Worg": {
-    "translation": "Loup-Garou",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:05",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Worg",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Yeti": {
-    "translation": "Yétí",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:05",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Yéti",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Yikaria": {
     "translation": "Yikaria",

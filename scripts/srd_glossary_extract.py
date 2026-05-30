@@ -116,10 +116,14 @@ class LangProfile:
     range_unlimited: tuple[str, ...]
     range_special: tuple[str, ...]
     duration_concentration: str  # substring that marks a concentration duration
-    # creature stat-block labels (numbers/dice are language independent)
-    ac_label: str = "AC"
-    hp_label: str = "HP"
-    cr_label: str = "CR"
+    # creature stat-block labels (numbers/dice are language independent).
+    # Each is a tuple of accepted variants so one profile can read several
+    # editions/layouts (e.g. the abbreviated SRD CC labels and the full-word
+    # 2014 Manuel des Monstres labels). Ability labels are matched
+    # case-insensitively, and their score may sit on the same line or the next.
+    ac_labels: tuple[str, ...] = ("AC",)
+    hp_labels: tuple[str, ...] = ("HP",)
+    cr_labels: tuple[str, ...] = ("CR",)
     ability_labels: tuple[str, ...] = ("Str", "Dex", "Con", "Int", "Wis", "Cha")
     # typed rules-glossary labels: localized bracket label -> canonical type
     glossary_types: dict[str, str] = field(default_factory=dict)
@@ -194,9 +198,10 @@ FR = LangProfile(
     range_unlimited=("illimit",),
     range_special=("spécial", "special"),
     duration_concentration="concentration",
-    ac_label="CA",
-    hp_label="Pv",
-    cr_label="FP",
+    # abbreviated SRD CC labels + full-word 2014 Manuel des Monstres labels
+    ac_labels=("CA", "Classe d'armure", "Classe d’armure"),
+    hp_labels=("Pv", "PV", "Points de vie"),
+    cr_labels=("FP", "Dangerosité", "Facteur de puissance", "Puissance"),
     ability_labels=("For", "Dex", "Con", "Int", "Sag", "Cha"),
     glossary_types={
         "État": "condition", "Action": "action", "Zone d’effet": "area",
@@ -402,13 +407,47 @@ def align_spells(en, tg):
 # --------------------------------------------------------------------------- #
 # Creature parsing + alignment  (fingerprint = CR + AC + HP + 6 ability scores)
 # --------------------------------------------------------------------------- #
+def _label_alt(labels: tuple[str, ...]) -> str:
+    """Regex alternation of label variants, longest first (so 'Classe d'armure'
+    is tried before any short prefix) and regex-escaped."""
+    return "|".join(re.escape(l) for l in sorted(labels, key=len, reverse=True))
+
+
+def _clean_creature_name(raw: str, lang_code: str) -> str | None:
+    """Tidy a creature name pulled from a PDF heading; reject non-names.
+
+    Strips leading/trailing noise (page numbers, bullets, stray punctuation),
+    converts an ALL-CAPS heading (e.g. the aidedd export's "AARAKOCRA" or
+    "DRAGON D'AIRAIN ADULTE") to the glossary's French sentence case, and
+    returns None when the text looks like prose / a page number / OCR junk
+    rather than a name -- so a noisy scan can't write garbage on --apply.
+    """
+    s = re.sub(r"^[\W\d_]+", "", raw)          # drop leading numbers/bullets/space
+    s = re.sub(r"[\W_]+$", "", s).strip()       # drop trailing punctuation/space
+    if not s:
+        return None
+    letters = sum(c.isalpha() for c in s)
+    if not (2 <= len(s) <= 40):
+        return None                             # too short, or a wrapped sentence
+    if letters < 2 or letters < len(s) * 0.6:
+        return None                             # mostly digits/symbols => junk
+    if re.search(r"[.:;!?]", s):
+        return None                             # sentence punctuation => prose
+    alpha = [c for c in s if c.isalpha()]
+    if lang_code != "en" and alpha and all(c.isupper() for c in alpha):
+        s = s[:1].upper() + s[1:].lower()       # "DRAGON ..." -> "Dragon ..."
+    return s
+
+
 def parse_creatures(text: str, prof: LangProfile) -> dict[str, dict]:
     lines = text.split("\n")
     n = len(lines)
-    ac_re = re.compile(rf"^{prof.ac_label}\s+(\d+)")
-    hp_re = re.compile(rf"^{prof.hp_label}\s+(\d+)\s*\(([^)]+)\)")
-    cr_re = re.compile(rf"^{prof.cr_label}\s+(\S+)")
-    ab_res = [re.compile(rf"^{lab}\b\D*(\d+)") for lab in prof.ability_labels]
+    ac_re = re.compile(rf"^(?:{_label_alt(prof.ac_labels)})\s+(\d+)")
+    hp_re = re.compile(rf"^(?:{_label_alt(prof.hp_labels)})\s+(\d+)\s*\(([^)]+)\)")
+    cr_re = re.compile(rf"^(?:{_label_alt(prof.cr_labels)})\s+(\S+)")
+    # ability label only; the score may follow on the same line or the next one
+    ab_res = [re.compile(rf"^{re.escape(lab)}\b", re.IGNORECASE)
+              for lab in prof.ability_labels]
     out: dict[str, dict] = {}
     for i, raw in enumerate(lines):
         m = ac_re.match(_norm(raw))
@@ -443,6 +482,9 @@ def parse_creatures(text: str, prof: LangProfile) -> dict[str, dict]:
                     break
         if name is None:
             name = above[1]
+        name = _clean_creature_name(name, prof.code)
+        if name is None:
+            continue  # heading was prose / a page number / OCR junk
         hp = hp_dice = cr = None
         abil: dict[int, int] = {}
         for j in range(i, min(i + 45, n)):
@@ -457,10 +499,22 @@ def parse_creatures(text: str, prof: LangProfile) -> dict[str, dict]:
                 if cm:
                     cr = cm.group(1)
             for idx, ab_re in enumerate(ab_res):
-                if idx not in abil:
-                    am = ab_re.match(s)
-                    if am:
-                        abil[idx] = int(am.group(1))
+                if idx in abil:
+                    continue
+                am = ab_re.match(s)
+                if not am:
+                    continue
+                # score after the label on this line (SRD: "For 21 +5 ...") ...
+                dm = re.search(r"(-?\d+)", s[am.end():])
+                if dm is None:
+                    # ... or on the next non-empty line (MM: "FOR" / "21 (+5)")
+                    for j2 in range(j + 1, min(j + 3, n)):
+                        nxt = _norm(lines[j2])
+                        if nxt:
+                            dm = re.match(r"\(?\s*(-?\d+)", nxt)
+                            break
+                if dm:
+                    abil[idx] = int(dm.group(1))
         if len(abil) < 6 or hp is None:
             continue  # not a real stat block
         abilities = tuple(abil[x] for x in range(6))
@@ -764,11 +818,10 @@ def main() -> None:
     en_text = None
     if args.en_data:
         print(f"Building EN fingerprints from {args.data_dir} "
-              f"(source={'+'.join(args.en_source)}"
-              + (", srd52-only" if args.srd_only else "") + ") ...")
-        en_spells = spells_from_data(args.data_dir, args.en_source, args.srd_only)
+              f"(source={'+'.join(args.en_source)}) ...")
+        en_spells = spells_from_data(args.data_dir, args.en_source)
         en_cr = ({} if args.no_creatures else
-                 creatures_from_data(args.data_dir, args.en_source, args.srd_only))
+                 creatures_from_data(args.data_dir, args.en_source))
     else:
         print(f"Extracting EN text from {args.en} ...")
         en_text = extract_pdf_text(args.en)

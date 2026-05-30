@@ -441,11 +441,10 @@
     "pipeline_sha": "65b481a08314"
   },
   "Assassin": {
-    "translation": "Assassinat",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:03:20",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Assassin",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Assassin's Tools": {
     "translation": "Outils d'assassin",
@@ -1961,10 +1960,9 @@
   },
   "Eagle": {
     "translation": "Aigle",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:04:50",
-    "pipeline_sha": "65b481a08314"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Ear for Deceit": {
     "translation": "Oreille pour la tromperie",
@@ -2129,10 +2127,9 @@
   },
   "Elk": {
     "translation": "Élan",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:05:02",
-    "pipeline_sha": "65b481a08314"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Embodiment of the Law": {
     "translation": "Incarnation de la Loi",
@@ -4971,10 +4968,9 @@
   },
   "Scout": {
     "translation": "Éclaireur",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:08:57",
-    "pipeline_sha": "65b481a08314"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Sculpt Spells": {
     "translation": "Sculpter les sorts",
@@ -5944,10 +5940,9 @@
   },
   "Tiger": {
     "translation": "Tigre",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:10:05",
-    "pipeline_sha": "65b481a08314"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Tipsy Sway": {
     "translation": "Balancement Ivre",
@@ -6658,10 +6653,9 @@
   },
   "Wolf": {
     "translation": "Loup",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:10:59",
-    "pipeline_sha": "65b481a08314"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Words of Terror": {
     "translation": "Paroles de terreur",

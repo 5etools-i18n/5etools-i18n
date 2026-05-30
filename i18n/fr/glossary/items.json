@@ -938,11 +938,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Axe Beak": {
-    "translation": "Dinde à Hache",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:12:55",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Autrache",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Axe of the Dwarvish Lords": {
     "translation": "Hache des seigneurs nains",
@@ -2066,10 +2065,9 @@
   },
   "Camel": {
     "translation": "Chameau",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:14:26",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Candle": {
     "translation": "Chandelle",
@@ -3417,11 +3415,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Draft Horse": {
-    "translation": "Cheval de Trait",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:16:41",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Cheval de trait",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Dragon": {
     "translation": "Dragons",
@@ -3820,10 +3817,9 @@
   },
   "Elephant": {
     "translation": "Éléphant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:17:17",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Elixir of Health": {
     "translation": "Élixir de santé",
@@ -4644,11 +4640,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Flying Snake": {
-    "translation": "Serpent Volant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:18:50",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Serpent volant",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Folding Boat": {
     "translation": "Bateau pliable",
@@ -4927,10 +4922,9 @@
   },
   "Goat": {
     "translation": "Chèvre",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:19:14",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Goggles of Night": {
     "translation": "Lunettes du nyctalope",
@@ -7294,11 +7288,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Mastiff": {
-    "translation": "Chien de Berger",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:31:07",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Molosse",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Mastix, Whip of Erebos": {
     "translation": "Mastix, Fouet d'Erebus",
@@ -7721,11 +7714,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Mule": {
-    "translation": "Mulet",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:31:54",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Mule",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Mummy Rot Antidote": {
     "translation": "Antidote contre la Pourriture Momifique",
@@ -8515,11 +8507,10 @@
     "source": "human"
   },
   "Piercer": {
-    "translation": "Perceur",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:33:31",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Perforateur",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Pig": {
     "translation": "Cochon",
@@ -8789,10 +8780,9 @@
   },
   "Pony": {
     "translation": "Poney",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:34:04",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Portable Hole": {
     "translation": "Puits portatif",
@@ -9641,11 +9631,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Riding Horse": {
-    "translation": "Cheval de Monture",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:35:28",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Cheval de selle",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Riding Saddle": {
     "translation": "Selle à Cheval",
@@ -13184,11 +13173,10 @@
     "source": "human"
   },
   "Warhorse": {
-    "translation": "Cheval De Guerre",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T10:40:46",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Destrier",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Warm Fungal Clothing": {
     "translation": "Vêtements Champignons Chauds",

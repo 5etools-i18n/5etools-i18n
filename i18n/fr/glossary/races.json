@@ -84,11 +84,10 @@
     "source": "human"
   },
   "Bullywug": {
-    "translation": "Grenouille-Bulles",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:03:45",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Brutacien",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Centaur": {
     "translation": "Centaure",
@@ -220,11 +219,10 @@
     "source": "human"
   },
   "Drow": {
-    "translation": "Elf Noir",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:03:49",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Drow",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Duergar": {
     "translation": "Duergar",
@@ -388,11 +386,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Gnoll": {
-    "translation": "Yuan-ti",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:03:52",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Gnoll",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Gnome": {
     "translation": "Gnome",
@@ -421,11 +418,10 @@
     "source": "human"
   },
   "Grimlock": {
-    "translation": "Grimlok",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:03:54",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Torve",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Grung": {
     "translation": "Grunge",
@@ -632,10 +628,9 @@
   },
   "Kuo-Toa": {
     "translation": "Kuo-toa",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:04:02",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Leonin": {
     "translation": "Léonin",
@@ -767,11 +762,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Merfolk": {
-    "translation": "Hommes-Poissons",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:04:08",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Thalasséen",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Metallic": {
     "translation": "Métallique",
@@ -934,10 +928,9 @@
   },
   "Skeleton": {
     "translation": "Squelette",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:04:12",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Stensia": {
     "translation": "Stensia",
@@ -983,10 +976,9 @@
   },
   "Troglodyte": {
     "translation": "Troglodyte",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:04:13",
-    "pipeline_sha": "f3f09221a62e"
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Vahadar": {
     "translation": "Vahadar",
@@ -996,11 +988,10 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Vampire": {
-    "translation": "Sangsue",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:04:14",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Vampire",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   },
   "Variant": {
     "translation": "Variante",
@@ -1196,10 +1187,9 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Zombie": {
-    "translation": "Squelette",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:04:24",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Zombi",
+    "source": "human",
+    "translated_at": "2026-05-30T21:31:19",
+    "notes": "inserted from CSV: sheet.csv"
   }
 }
