@@ -690,5 +690,68 @@
   "Wisdom": {
     "translation": "Sagesse",
     "source": "human"
+  },
+  "Cone": {
+    "translation": "Cône",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Cube": {
+    "translation": "Cube",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Cylinder": {
+    "translation": "Cylindre",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Emanation": {
+    "translation": "Émanation",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Line": {
+    "translation": "Ligne",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Sphere": {
+    "translation": "Sphère",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Friendly": {
+    "translation": "Amical",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Hostile": {
+    "translation": "Hostile",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
+  },
+  "Indifferent": {
+    "translation": "Indifférent",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   }
 }

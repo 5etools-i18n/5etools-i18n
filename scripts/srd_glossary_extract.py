@@ -24,18 +24,28 @@ Adding a new language = filling in one `LangProfile` (see `FR` below as the
 worked, validated example). Spells then work out of the box; the smaller typed
 categories produce high-confidence cognate matches plus a review queue.
 
+The English side can come from the EN SRD PDF (`--en`) or, preferably, the
+structured 5etools JSON (`--en-data`): the JSON keys are the canonical 5etools
+names that tags reference (e.g. "Melf's Acid Arrow"), whereas the PDF prints SRD
+*display* names ("Acid Arrow"). The target language always comes from its PDF.
+
 Usage
 -----
-    # Dump every mapping to JSON (review the low-confidence section):
+    # Recommended: English from 5etools data (canonical keys), French from PDF.
+    # Pass both PHB+MM for the full SRD (spells from XPHB, creatures from XMM).
     i18n/.venv/bin/python scripts/srd_glossary_extract.py \
-        --en  i18n/officials_sources/srd_cc_v5.2.1_en.pdf \
+        --en-data --en-source XPHB XMM \
         --target i18n/officials_sources/srd_cc_v5.2.1_fr.pdf \
-        --lang fr \
-        --out /tmp/srd_fr_map.json
+        --lang fr --apply --add-missing --dry-run
 
-    # Also write the confident matches into i18n/<lang>/glossary/*.json
-    # (only touches entries whose source != "human"; stamps model + source=llm):
-    ... --apply --model claude-opus-4.8
+    # Alternative: parse the English SRD PDF instead of the data:
+    i18n/.venv/bin/python scripts/srd_glossary_extract.py \
+        --en i18n/officials_sources/srd_cc_v5.2.1_en.pdf \
+        --target i18n/officials_sources/srd_cc_v5.2.1_fr.pdf \
+        --lang fr --out /tmp/srd_fr_map.json
+
+Entries the script creates/corrects are stamped source="script" (+ --model);
+source="human" entries are never overwritten.
 
 Requires: pymupdf  (pip install pymupdf)
 """
@@ -472,6 +482,136 @@ def align_creatures(en, tg):
 
 
 # --------------------------------------------------------------------------- #
+# English side built from structured 5etools JSON (instead of the EN PDF).
+#
+# The fingerprints are identical to the PDF-parsed ones, so they align against
+# any translated PDF target. Advantages over parsing the EN PDF: the name *is*
+# the canonical 5etools glossary key (no PDF display-name reconciliation), there
+# is no text-extraction fragility, and the whole corpus is available -- you just
+# scope to the book whose stats match the target (XMM creatures / XPHB spells
+# for the 2024-rules SRD). Loading *all* books instead would mix 2014 and 2024
+# stat lines, inflating fingerprint collisions and risking wrong-edition matches.
+# --------------------------------------------------------------------------- #
+SCHOOL_CODE = {"A": "Abjuration", "C": "Conjuration", "D": "Divination",
+               "E": "Enchantment", "V": "Evocation", "I": "Illusion",
+               "N": "Necromancy", "T": "Transmutation"}
+
+
+def _data_files(data_dir: Path, kind: str, sources: list[str]) -> list[Path]:
+    """Prefer the `<kind>-<source>.json` file(s); else scan the whole folder."""
+    base = data_dir / kind
+    files = [base / f"{kind}-{s.lower()}.json" for s in sources]
+    files = [f for f in files if f.exists()]
+    return files or sorted(base.glob(f"{kind}-*.json"))
+
+
+def _range_from_json(rng: object) -> object:
+    """Mirror `_range_canon`: feet/miles -> metres, area/self -> 'self', etc."""
+    if not isinstance(rng, dict):
+        return "special"
+    t = rng.get("type")
+    dist = rng.get("distance") or {}
+    dt = dist.get("type")
+    if t in ("radius", "sphere", "cone", "line", "cube", "hemisphere", "cylinder"):
+        return "self"  # 5etools models "Self (X-foot ...)" areas as the area type
+    if t == "self" or dt == "self":
+        return "self"
+    if dt == "touch":
+        return "touch"
+    if dt == "sight":
+        return "sight"
+    if dt == "unlimited":
+        return "unlimited"
+    if t == "special" or dt == "special":
+        return "special"
+    if dt == "feet":
+        return round(int(dist.get("amount", 0)) * 0.3)
+    if dt == "miles":
+        return round(float(dist.get("amount", 0)) * 1500)
+    return "special"
+
+
+def spells_from_data(data_dir: Path, sources: list[str]) -> dict[str, dict]:
+    """Build spell fingerprints from 5etools `spells-*.json` for the given book(s)."""
+    want = set(sources)
+    spell_classes: dict[str, set] = defaultdict(set)
+    src_path = data_dir / "spells" / "sources.json"
+    if src_path.exists():  # reverse index: book -> spell -> {class:[{name,source}]}
+        for _book, names in json.loads(src_path.read_text()).items():
+            if not isinstance(names, dict):
+                continue
+            for nm, info in names.items():
+                for c in (info.get("class") or []):
+                    if c.get("name") in EN.classes:
+                        spell_classes[nm].add(c["name"])
+    out: dict[str, dict] = {}
+    for f in _data_files(data_dir, "spells", sources):
+        for s in json.loads(f.read_text()).get("spell", []):
+            if s.get("source") not in want or "level" not in s:
+                continue
+            school = SCHOOL_CODE.get(s.get("school"))
+            name = s.get("name")
+            if school is None or not name or name in out:
+                continue
+            comp = s.get("components") or {}
+            comps = frozenset(L for L, k in (("V", "v"), ("S", "s"), ("M", "m"))
+                              if comp.get(k))
+            conc = any(isinstance(x, dict) and x.get("concentration")
+                       for x in (s.get("duration") or []))
+            rng = _range_from_json(s.get("range"))
+            classes = set(spell_classes.get(name, set()))
+            level = int(s["level"])
+            out[name] = {"fp": (level, school, frozenset(classes), comps, conc, rng),
+                         "level": level, "school": school,
+                         "classes": classes, "rng": rng}
+    return out
+
+
+def _first_ac(ac: object) -> int | None:
+    if isinstance(ac, list) and ac:
+        head = ac[0]
+        return head.get("ac") if isinstance(head, dict) else head
+    return ac if isinstance(ac, int) else None
+
+
+def _cr_token(cr: object) -> str | None:
+    if isinstance(cr, str):
+        return cr
+    if isinstance(cr, dict):
+        return cr.get("cr")
+    if isinstance(cr, (int, float)):
+        return str(cr)
+    return None
+
+
+def creatures_from_data(data_dir: Path, sources: list[str]) -> dict[str, dict]:
+    """Build creature fingerprints from 5etools `bestiary-*.json` for the given book(s)."""
+    want = set(sources)
+    out: dict[str, dict] = {}
+    for f in _data_files(data_dir, "bestiary", sources):
+        for m in json.loads(f.read_text()).get("monster", []):
+            if m.get("source") not in want:
+                continue
+            name = m.get("name")
+            if not name or name in out:
+                continue
+            try:
+                abilities = tuple(int(m[a]) for a in
+                                  ("str", "dex", "con", "int", "wis", "cha"))
+            except (KeyError, TypeError, ValueError):
+                continue  # _copy variants / NPCs without inline stats
+            ac = _first_ac(m.get("ac"))
+            hp = (m.get("hp") or {}).get("average")
+            cr = _cr_token(m.get("cr"))
+            if ac is None or hp is None or cr is None:
+                continue
+            hp_dice = re.sub(r"\s+", "", str((m.get("hp") or {}).get("formula", "")))
+            out[name] = {"fp": (cr, int(ac), int(hp), hp_dice, abilities),
+                         "cr": cr, "ac": int(ac), "hp": int(hp), "abilities": abilities}
+    return out
+
+
+# --------------------------------------------------------------------------- #
 # Typed rules-glossary headings (Name [Type])
 # --------------------------------------------------------------------------- #
 def parse_typed_headings(text: str, label_to_type: dict[str, str]) -> dict[str, list[str]]:
@@ -579,7 +719,19 @@ def apply_to_glossary(lang: str, type_to_pairs: dict[str, dict[str, str]],
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--en", required=True, type=Path, help="English SRD PDF")
+    ap.add_argument("--en", type=Path, help="English SRD PDF (omit when --en-data)")
+    ap.add_argument("--en-data", action="store_true",
+                    help="Build EN spell/creature fingerprints from 5etools JSON "
+                         "instead of the --en PDF (canonical names, full coverage)")
+    ap.add_argument("--data-dir", type=Path,
+                    default=I18N_ROOT.parent / "5etools-src" / "data",
+                    help="5etools data/ dir for --en-data (default: the submodule)")
+    ap.add_argument("--en-source", nargs="+", default=["XPHB"],
+                    metavar="BOOK",
+                    help="5etools book source(s) for the English side, e.g. XPHB "
+                         "(Player's Handbook, default) or XMM (Monster Manual). "
+                         "Pass one per book; use 'XPHB XMM' to cover the whole SRD "
+                         "(PHB spells + MM creatures)")
     ap.add_argument("--target", required=True, type=Path, help="Target-language SRD PDF")
     ap.add_argument("--lang", required=True, help="Target language code (e.g. fr)")
     ap.add_argument("--out", type=Path, help="Write the full mapping JSON here")
@@ -602,15 +754,30 @@ def main() -> None:
         sys.exit(f"No LangProfile for '{args.lang}'. Add one to PROFILES "
                  f"(copy the FR example). Known: {sorted(PROFILES)}")
 
-    print(f"Extracting EN text from {args.en} ...")
-    en_text = extract_pdf_text(args.en)
+    if not args.en_data and args.en is None:
+        sys.exit("Provide --en <PDF> or use --en-data (5etools JSON English side).")
+
     print(f"Extracting {args.lang} text from {args.target} ...")
     tg_text = extract_pdf_text(args.target)
+
+    # English side: structured 5etools JSON, or the EN PDF.
+    en_text = None
+    if args.en_data:
+        print(f"Building EN fingerprints from {args.data_dir} "
+              f"(source={'+'.join(args.en_source)}"
+              + (", srd52-only" if args.srd_only else "") + ") ...")
+        en_spells = spells_from_data(args.data_dir, args.en_source, args.srd_only)
+        en_cr = ({} if args.no_creatures else
+                 creatures_from_data(args.data_dir, args.en_source, args.srd_only))
+    else:
+        print(f"Extracting EN text from {args.en} ...")
+        en_text = extract_pdf_text(args.en)
+        en_spells = parse_spells(en_text, EN)
+        en_cr = {} if args.no_creatures else parse_creatures(en_text, EN)
 
     type_to_pairs: dict[str, dict[str, str]] = {}
 
     # --- spells (automatic) ---
-    en_spells = parse_spells(en_text, EN)
     tg_spells = parse_spells(tg_text, prof)
     spell_map, un_en, un_tg = align_spells(en_spells, tg_spells)
     type_to_pairs["spell"] = spell_map
@@ -623,7 +790,6 @@ def main() -> None:
 
     # --- creatures (automatic; fingerprint = CR + AC + HP + 6 ability scores) ---
     if not args.no_creatures:
-        en_cr = parse_creatures(en_text, EN)
         tg_cr = parse_creatures(tg_text, prof)
         cr_map, cun_en, cun_tg = align_creatures(en_cr, tg_cr)
         type_to_pairs["creature"] = cr_map
@@ -637,14 +803,16 @@ def main() -> None:
                   + (" ..." if len(cun_tg) > 20 else ""))
 
     # --- typed rules-glossary headings (cognate + overrides) ---
-    en_typed = parse_typed_headings(en_text, EN.glossary_types)
+    # In --en-data mode there is no EN PDF, so the English side of these small
+    # categories comes from the profile's explicit override keys.
+    en_typed = parse_typed_headings(en_text, EN.glossary_types) if en_text else {}
     tg_typed = parse_typed_headings(tg_text, prof.glossary_types)
 
     review_all: dict[str, list] = {}
-    for ctype in sorted(set(en_typed) | set(tg_typed)):
-        en_list = en_typed.get(ctype, [])
-        tg_list = tg_typed.get(ctype, [])
+    for ctype in sorted(set(en_typed) | set(tg_typed) | set(prof.overrides)):
         overrides = prof.overrides.get(ctype, {})
+        en_list = sorted(set(en_typed.get(ctype, [])) | set(overrides))
+        tg_list = tg_typed.get(ctype, [])
         matched, review = cognate_align(en_list, tg_list, overrides, args.threshold)
         type_to_pairs[ctype] = {e: t for e, (t, _c) in matched.items()}
         low = [(e, t, c) for e, (t, c) in matched.items() if c < 0.85 and e not in overrides]

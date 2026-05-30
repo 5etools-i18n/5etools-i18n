@@ -31,8 +31,11 @@
     "source": "human"
   },
   "Alter Self": {
-    "translation": "Modification d'apparence",
-    "source": "human"
+    "translation": "Modification d’apparence",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Alustriel's Mooncloak": {
     "translation": "Manteau Lunaire d'Alustriel",
@@ -77,12 +80,18 @@
     "source": "human"
   },
   "Antipathy/Sympathy": {
-    "translation": "Aversion/Attirance",
-    "source": "human"
+    "translation": "Aversion/attirance",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Arcane Eye": {
-    "translation": "Oeil du mage",
-    "source": "human"
+    "translation": "Œil du mage",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Arcane Gate": {
     "translation": "Portail arcanique",
@@ -155,12 +164,18 @@
     "source": "human"
   },
   "Barkskin": {
-    "translation": "Peau d'écorce",
-    "source": "human"
+    "translation": "Peau d’écorce",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Beacon of Hope": {
-    "translation": "Lueur d'espoir",
-    "source": "human"
+    "translation": "Lueur d’espoir",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Beast Bond": {
     "translation": "Lien avec une bête",
@@ -171,11 +186,11 @@
     "source": "human"
   },
   "Befuddlement": {
-    "translation": "Confusion",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T09:27:53",
-    "pipeline_sha": "527fbdea46f1"
+    "translation": "Aliénation",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Bestow Curse": {
     "translation": "Malédiction",
@@ -210,8 +225,11 @@
     "source": "human"
   },
   "Blindness/Deafness": {
-    "translation": "Cécité/Surdité",
-    "source": "human"
+    "translation": "Cécité/surdité",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Blink": {
     "translation": "Clignotement",
@@ -276,8 +294,11 @@
     "source": "human"
   },
   "Chain Lightning": {
-    "translation": "Chaîne d'éclairs",
-    "source": "human"
+    "translation": "Chaîne d’éclairs",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Chaos Bolt": {
     "translation": "Éclair de chaos",
@@ -360,8 +381,11 @@
     "source": "human"
   },
   "Conjure Animals": {
-    "translation": "Invocation d'animaux",
-    "source": "human"
+    "translation": "Invocation d’animaux",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Conjure Barrage": {
     "translation": "Hérissement de projectiles",
@@ -379,16 +403,22 @@
     "pipeline_sha": "527fbdea46f1"
   },
   "Conjure Elemental": {
-    "translation": "Invocation d'élémentaire",
-    "source": "human"
+    "translation": "Invocation d’élémentaire",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Conjure Fey": {
     "translation": "Invocation de fée",
     "source": "human"
   },
   "Conjure Minor Elementals": {
-    "translation": "Invocation d'élémentaires mineurs",
-    "source": "human"
+    "translation": "Invocation d’élémentaires mineurs",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Conjure Shadows": {
     "translation": "Invocation d'ombres",
@@ -399,8 +429,11 @@
     "source": "human"
   },
   "Conjure Woodland Beings": {
-    "translation": "Invocation d'êtres sylvestres",
-    "source": "human"
+    "translation": "Invocation d’êtres sylvestres",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Contact Other Plane": {
     "translation": "Contact avec les plans",
@@ -411,8 +444,11 @@
     "source": "human"
   },
   "Contingency": {
-    "translation": "Anticipation",
-    "source": "human"
+    "translation": "Préméditation",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Continual Flame": {
     "translation": "Flamme éternelle",
@@ -423,8 +459,11 @@
     "source": "human"
   },
   "Control Water": {
-    "translation": "Contrôle de l'eau",
-    "source": "human"
+    "translation": "Contrôle de l’eau",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Control Weather": {
     "translation": "Contrôle du climat",
@@ -447,8 +486,11 @@
     "source": "human"
   },
   "Create Food and Water": {
-    "translation": "Création de nourriture et d'eau",
-    "source": "human"
+    "translation": "Création de nourriture et d’eau",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Create Homunculus": {
     "translation": "Création d'homoncule",
@@ -462,8 +504,11 @@
     "pipeline_sha": "527fbdea46f1"
   },
   "Create or Destroy Water": {
-    "translation": "Création ou destruction d'eau",
-    "source": "human"
+    "translation": "Création ou destruction d’eau",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Create Spelljamming Helm": {
     "translation": "Casque du Vaisseau Spatial",
@@ -620,19 +665,22 @@
     "source": "human"
   },
   "Divine Smite": {
-    "translation": "Frappe Divine",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T09:27:57",
-    "pipeline_sha": "527fbdea46f1"
+    "translation": "Châtiment divin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Divine Word": {
     "translation": "Parole divine",
     "source": "human"
   },
   "Dominate Beast": {
-    "translation": "Domination d'animal",
-    "source": "human"
+    "translation": "Domination de bête",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Dominate Monster": {
     "translation": "Domination de monstre",
@@ -750,8 +798,11 @@
     "source": "human"
   },
   "Enlarge/Reduce": {
-    "translation": "Agrandissement/Rapetissement",
-    "source": "human"
+    "translation": "Agrandissement/rapetissement",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Ensnaring Strike": {
     "translation": "Frappe piégeuse",
@@ -782,8 +833,11 @@
     "source": "human"
   },
   "Eyebite": {
-    "translation": "Mauvais oeil",
-    "source": "human"
+    "translation": "Mauvais œil",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Fabricate": {
     "translation": "Fabrication",
@@ -1008,8 +1062,11 @@
     "source": "human"
   },
   "Globe of Invulnerability": {
-    "translation": "Globe d'invulnérabilité",
-    "source": "human"
+    "translation": "Globe d’invulnérabilité",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Glyph of Warding": {
     "translation": "Glyphe de garde",
@@ -1234,8 +1291,11 @@
     "source": "human"
   },
   "Insect Plague": {
-    "translation": "Fléau d'insectes",
-    "source": "human"
+    "translation": "Fléau d’insectes",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Intellect Fortress": {
     "translation": "Forteresse mentale",
@@ -1356,16 +1416,22 @@
     "pipeline_sha": "527fbdea46f1"
   },
   "Locate Animals or Plants": {
-    "translation": "Localisation d'animaux ou de plantes",
-    "source": "human"
+    "translation": "Localisation d’animaux ou de plantes",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Locate Creature": {
     "translation": "Localisation de créature",
     "source": "human"
   },
   "Locate Object": {
-    "translation": "Localisation d'objet",
-    "source": "human"
+    "translation": "Localisation d’objet",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Longstrider": {
     "translation": "Grande foulée",
@@ -1689,8 +1755,11 @@
     "source": "human"
   },
   "Protection from Energy": {
-    "translation": "Protection contre l'énergie",
-    "source": "human"
+    "translation": "Protection contre l’énergie",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Protection from Evil and Good": {
     "translation": "Protection contre le mal et le bien",
@@ -1712,8 +1781,11 @@
     "pipeline_sha": "527fbdea46f1"
   },
   "Purify Food and Drink": {
-    "translation": "Purification de la nourriture et de l'eau",
-    "source": "human"
+    "translation": "Purification de la nourriture et de l’eau",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Pyrotechnics": {
     "translation": "Pyrotechnie",
@@ -1821,12 +1893,18 @@
     "source": "human"
   },
   "Searing Smite": {
-    "translation": "Châtiment calcinant",
-    "source": "human"
+    "translation": "Châtiment de fournaise",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "See Invisibility": {
-    "translation": "Détection de l'invisibilité",
-    "source": "human"
+    "translation": "Détection de l’invisibilité",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Seeming": {
     "translation": "Apparence trompeuse",
@@ -1873,11 +1951,11 @@
     "source": "human"
   },
   "Shining Smite": {
-    "translation": "Châtiment Éclatant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T09:28:11",
-    "pipeline_sha": "527fbdea46f1"
+    "translation": "Châtiment de révélation",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Shocking Grasp": {
     "translation": "Poigne électrique",
@@ -1949,11 +2027,11 @@
     "pipeline_sha": "527fbdea46f1"
   },
   "Sorcerous Burst": {
-    "translation": "Explosion Sorcière",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T09:28:13",
-    "pipeline_sha": "527fbdea46f1"
+    "translation": "Éruption ensorcelée",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Soul Cage": {
     "translation": "Cage des âmes",
@@ -1990,12 +2068,18 @@
     "pipeline_sha": "527fbdea46f1"
   },
   "Spider Climb": {
-    "translation": "Pattes d'araignée",
-    "source": "human"
+    "translation": "Pattes d’araignée",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Spike Growth": {
-    "translation": "Croissance d'épines",
-    "source": "human"
+    "translation": "Croissance d’épines",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Spirit Guardians": {
     "translation": "Esprits gardiens",
@@ -2028,11 +2112,11 @@
     "source": "human"
   },
   "Starry Wisp": {
-    "translation": "Lueur Étoilée",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T09:28:15",
-    "pipeline_sha": "527fbdea46f1"
+    "translation": "Poussière d’étoile",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Steel Wind Strike": {
     "translation": "Frappe du vent d'acier",
@@ -2083,11 +2167,11 @@
     "source": "human"
   },
   "Summon Dragon": {
-    "translation": "Invocation Draconique",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T09:28:15",
-    "pipeline_sha": "527fbdea46f1"
+    "translation": "Convocation de dragon",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Summon Elemental": {
     "translation": "Convocation d'élémentaire",
@@ -2344,8 +2428,11 @@
     "source": "human"
   },
   "Wall of Thorns": {
-    "translation": "Mur d'épines",
-    "source": "human"
+    "translation": "Mur d’épines",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Wall of Water": {
     "translation": "Mur d'eau",
@@ -2378,16 +2465,22 @@
     "source": "human"
   },
   "Water Walk": {
-    "translation": "Marche sur l'onde",
-    "source": "human"
+    "translation": "Marche sur l’onde",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Watery Sphere": {
     "translation": "Sphère aqueuse",
     "source": "human"
   },
   "Web": {
-    "translation": "Toile d'araignée",
-    "source": "human"
+    "translation": "Toile d’araignée",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Weird": {
     "translation": "Ennemi subconscient",

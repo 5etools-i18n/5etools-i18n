@@ -7,11 +7,11 @@
     "pipeline_sha": "3153785de195"
   },
   "Attack": {
-    "translation": "Attaquer",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:09",
-    "pipeline_sha": "3153785de195"
+    "translation": "Attaque",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Cast a Spell": {
     "translation": "Lancer un sort",
@@ -28,11 +28,11 @@
     "pipeline_sha": "3153785de195"
   },
   "Dash": {
-    "translation": "Se précipiter",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:10",
-    "pipeline_sha": "3153785de195"
+    "translation": "Pointe",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Disarm": {
     "translation": "Désarmer",
@@ -42,18 +42,18 @@
     "pipeline_sha": "3153785de195"
   },
   "Disengage": {
-    "translation": "Se désengager",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:10",
-    "pipeline_sha": "3153785de195"
+    "translation": "Désengagement",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Dodge": {
-    "translation": "Esquiver",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:11",
-    "pipeline_sha": "3153785de195"
+    "translation": "Esquive",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Don or Doff a Shield": {
     "translation": "Équiper ou déséquiper un bouclier",
@@ -91,18 +91,18 @@
     "pipeline_sha": "3153785de195"
   },
   "Help": {
-    "translation": "Aide",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:13",
-    "pipeline_sha": "3153785de195"
+    "translation": "Soutien",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Hide": {
-    "translation": "Se cacher",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:13",
-    "pipeline_sha": "3153785de195"
+    "translation": "Furtivité",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Identify a Spell": {
     "translation": "Identifier un sort",
@@ -119,11 +119,11 @@
     "pipeline_sha": "3153785de195"
   },
   "Influence": {
-    "translation": "Influencer",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:14",
-    "pipeline_sha": "3153785de195"
+    "translation": "Influence",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Magic": {
     "translation": "Magie",
@@ -161,18 +161,18 @@
     "pipeline_sha": "3153785de195"
   },
   "Ready": {
-    "translation": "Se tenir prêt",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:16",
-    "pipeline_sha": "3153785de195"
+    "translation": "Intention",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Search": {
-    "translation": "Enquêter",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:16",
-    "pipeline_sha": "3153785de195"
+    "translation": "Observation",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Shove": {
     "translation": "Pousser",
@@ -196,11 +196,11 @@
     "pipeline_sha": "3153785de195"
   },
   "Study": {
-    "translation": "Étudier",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:18",
-    "pipeline_sha": "3153785de195"
+    "translation": "Étude",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Tumble": {
     "translation": "Rouler",
@@ -224,11 +224,11 @@
     "pipeline_sha": "3153785de195"
   },
   "Utilize": {
-    "translation": "Exploiter",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:34:19",
-    "pipeline_sha": "3153785de195"
+    "translation": "Utilisation",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Waking Someone": {
     "translation": "Réveiller quelqu'un",

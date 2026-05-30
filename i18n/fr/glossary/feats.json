@@ -7,11 +7,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Ability Score Improvement": {
-    "translation": "Amélioration des caractéristiques",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:20",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Amélioration de caractéristique",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Actor": {
     "translation": "Comédien",
@@ -50,11 +50,11 @@
     "source": "human"
   },
   "Archery": {
-    "translation": "Tir d'archerie",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:22",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Archerie",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Artificer Initiate": {
     "translation": "Artificier en herbe",
@@ -121,11 +121,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Boon of Combat Prowess": {
-    "translation": "Don de la prouesse au combat",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:25",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Faveur de prouesse martiale",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Boon of Communication": {
     "translation": "Don de la communication",
@@ -142,11 +142,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Boon of Dimensional Travel": {
-    "translation": "Don de Voyage Dimensionnel",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:27",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Faveur de déplacement dimensionnel",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Boon of Energy Resistance": {
     "translation": "Don de résistance à l'énergie",
@@ -163,11 +163,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Boon of Fate": {
-    "translation": "Don de Destinée",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:28",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Faveur du destin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Boon of Fluid Forms": {
     "translation": "Don des Formes Fluide",
@@ -191,11 +191,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Boon of Irresistible Offense": {
-    "translation": "Don de l'Offensive Irrésistible",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:30",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Faveur d'attaque irrésistible",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Boon of Looming Shadows": {
     "translation": "Don des Ombres Menaçantes",
@@ -254,11 +254,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Boon of Spell Recall": {
-    "translation": "Don de rappel des sorts",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:33",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Faveur de mémoire magique",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Boon of Terror": {
     "translation": "Don de terreur",
@@ -282,11 +282,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Boon of the Night Spirit": {
-    "translation": "Don du Spectre de la Nuit",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:34",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Faveur de l'esprit nocturne",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Boon of the Soul Drinker": {
     "translation": "Don du Buveur d'Âmes",
@@ -296,11 +296,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Boon of Truesight": {
-    "translation": "Don de vision vraie",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:35",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Faveur de Vision lucide",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Bountiful Luck": {
     "translation": "Chance abondante",
@@ -551,11 +551,11 @@
     "source": "human"
   },
   "Great Weapon Fighting": {
-    "translation": "Maîtrise des armes lourdes",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:17:43",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Armes à deux mains",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Great Weapon Master": {
     "translation": "Cogneur lourd",
@@ -1035,8 +1035,11 @@
     "source": "human"
   },
   "Savage Attacker": {
-    "translation": "Agresseur sauvage",
-    "source": "human"
+    "translation": "Sauvagerie martiale",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Scion of the Outer Planes": {
     "translation": "Descendant des Plans Extérieurs",

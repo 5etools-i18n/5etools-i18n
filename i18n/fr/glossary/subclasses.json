@@ -132,8 +132,11 @@
     "source": "human"
   },
   "Circle of the Land": {
-    "translation": "Cercle de la terre",
-    "source": "human"
+    "translation": "Cercle de la Terre",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Circle of the Moon": {
     "translation": "Cercle de la lune",
@@ -192,8 +195,11 @@
     "source": "human"
   },
   "College of Lore": {
-    "translation": "Collège du savoir",
-    "source": "human"
+    "translation": "Collège du Savoir",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "College of Spirits": {
     "translation": "Collège des esprits",
@@ -268,11 +274,11 @@
     "source": "human"
   },
   "Fiend Patron": {
-    "translation": "Patron des Fiens",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T13:11:31",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Protecteur Fiélon",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Forge Domain": {
     "translation": "Domaine de la forge",
@@ -328,8 +334,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Life Domain": {
-    "translation": "Domaine de la vie",
-    "source": "human"
+    "translation": "Domaine de la Vie",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Light Domain": {
     "translation": "Domaine de la lumière",
@@ -356,8 +365,11 @@
     "source": "human"
   },
   "Oath of Devotion": {
-    "translation": "Serment de dévotion",
-    "source": "human"
+    "translation": "Serment de Dévotion",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Oath of Glory": {
     "translation": "Serment de gloire",
@@ -457,8 +469,11 @@
     "source": "human"
   },
   "Path of the Berserker": {
-    "translation": "Voie du berserker",
-    "source": "human"
+    "translation": "Voie du Berserker",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Path of the Giant": {
     "translation": "Voie du géant",
@@ -698,11 +713,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Warrior of the Open Hand": {
-    "translation": "Guerrier de la Main Ouverte",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T13:11:40",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Credo de la Paume",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Way of Mercy": {
     "translation": "Voie de la miséricorde",

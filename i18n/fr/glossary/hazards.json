@@ -49,11 +49,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Burning": {
-    "translation": "Brûlant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:22:11",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Embrasement",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Calim Sandstorm": {
     "translation": "Tempête de sable Calime",
@@ -322,11 +322,11 @@
     "pipeline_sha": "65b481a08314"
   },
   "Malnutrition": {
-    "translation": "Dénu trition",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T14:22:30",
-    "pipeline_sha": "65b481a08314"
+    "translation": "Malnutrition",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Morbid Memory": {
     "translation": "Souvenir morbide",

@@ -14,11 +14,11 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Abyssal": {
-    "translation": "Abysse",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:34",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Abyssal",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Aglarondan": {
     "translation": "Aglarondan",
@@ -95,11 +95,11 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Common Sign Language": {
-    "translation": "Langage des signes courant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:37",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Langue multiverselle des signes",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Common Trade Pidgin": {
     "translation": "Pidgins Commerciaux Courants",
@@ -148,18 +148,18 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Draconic": {
-    "translation": "Dragonnique",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:40",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Draconique",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Druidic": {
-    "translation": "Druide",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:40",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Druidique",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Dwarvish": {
     "translation": "Nain",
@@ -177,8 +177,11 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Giant": {
-    "translation": "Ogres, giants",
-    "source": "human"
+    "translation": "Gigant",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:44:45",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Giant Eagle": {
     "translation": "Aigle Géant",
@@ -248,11 +251,11 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Halfling": {
-    "translation": "Hobbit",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:44",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Halfelin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Halruaan": {
     "translation": "Halruaen",
@@ -490,11 +493,11 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Orc": {
-    "translation": "Orque",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:54",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Orc",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Otyugh": {
     "translation": "Ot-yug",
@@ -504,11 +507,11 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Primordial": {
-    "translation": "Primaordiale",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:15:55",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Primordial",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Qualith": {
     "translation": "Qualith",
@@ -620,11 +623,11 @@
     "pipeline_sha": "f3f09221a62e"
   },
   "Thieves' Cant": {
-    "translation": "Langage des Voleurs",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:16:00",
-    "pipeline_sha": "f3f09221a62e"
+    "translation": "Argot des voleurs",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Thri-kreen": {
     "translation": "Tri-Kreen",

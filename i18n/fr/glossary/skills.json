@@ -1,17 +1,17 @@
 {
   "Acrobatics": {
-    "translation": "Acrobatie",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:30",
-    "pipeline_sha": "3153785de195"
+    "translation": "Acrobaties",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Animal Handling": {
-    "translation": "Domptage d'animaux",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:31",
-    "pipeline_sha": "3153785de195"
+    "translation": "Dressage",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Arcana": {
     "translation": "Arcanes",
@@ -21,11 +21,11 @@
     "notes": "auto-filled during translation; review"
   },
   "Athletics": {
-    "translation": "Acrobatie",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:32",
-    "pipeline_sha": "3153785de195"
+    "translation": "Athlétisme",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Deception": {
     "translation": "Tromperie",
@@ -56,11 +56,11 @@
     "pipeline_sha": "3153785de195"
   },
   "Investigation": {
-    "translation": "Enquête",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:33",
-    "pipeline_sha": "3153785de195"
+    "translation": "Investigation",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Medicine": {
     "translation": "Médecine",
@@ -70,11 +70,11 @@
     "pipeline_sha": "3153785de195"
   },
   "Nature": {
-    "translation": "Survie",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:33",
-    "pipeline_sha": "3153785de195"
+    "translation": "Nature",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Perception": {
     "translation": "Perception",
@@ -91,32 +91,32 @@
     "pipeline_sha": "3153785de195"
   },
   "Persuasion": {
-    "translation": "Intimidation",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:34",
-    "pipeline_sha": "3153785de195"
+    "translation": "Persuasion",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Religion": {
-    "translation": "Histoire des religions",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:34",
-    "pipeline_sha": "3153785de195"
+    "translation": "Religion",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Sleight of Hand": {
-    "translation": "Tour de main",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:35",
-    "pipeline_sha": "3153785de195"
+    "translation": "Escamotage",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Stealth": {
-    "translation": "Infiltration",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:35",
-    "pipeline_sha": "3153785de195"
+    "translation": "Discrétion",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Survival": {
     "translation": "Survie",

@@ -1,30 +1,30 @@
 {
   "Blindsight": {
-    "translation": "vision aveugle",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:53",
-    "pipeline_sha": "3153785de195"
+    "translation": "Vision aveugle",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Darkvision": {
-    "translation": "Vue sombre",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:54",
-    "pipeline_sha": "3153785de195"
+    "translation": "Vision dans le noir",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Tremorsense": {
-    "translation": "Sens tremblements",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:54",
-    "pipeline_sha": "3153785de195"
+    "translation": "Perception des vibrations",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Truesight": {
-    "translation": "Vue vraie",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T12:38:54",
-    "pipeline_sha": "3153785de195"
+    "translation": "Vision lucide",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   }
 }

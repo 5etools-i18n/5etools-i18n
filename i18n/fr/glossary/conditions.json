@@ -63,11 +63,11 @@
     "pipeline_sha": "e4533a7598fa"
   },
   "Deafened": {
-    "translation": "Sourd",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:23:18",
-    "pipeline_sha": "e4533a7598fa"
+    "translation": "Assourdi",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Exhaustion": {
     "translation": "Épuisement",
@@ -119,25 +119,25 @@
     "pipeline_sha": "e4533a7598fa"
   },
   "Grappled": {
-    "translation": "Pris au corps",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:23:21",
-    "pipeline_sha": "e4533a7598fa"
+    "translation": "Agrippé",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Incapacitated": {
-    "translation": "Incapacité",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:23:21",
-    "pipeline_sha": "e4533a7598fa"
+    "translation": "Neutralisé",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Invisible": {
-    "translation": "Invisibilité",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:23:22",
-    "pipeline_sha": "e4533a7598fa"
+    "translation": "Invisible",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Lichen Plague": {
     "translation": "Peste du lichen",
@@ -161,18 +161,18 @@
     "pipeline_sha": "e4533a7598fa"
   },
   "Paralyzed": {
-    "translation": "Incapacité totale",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:23:23",
-    "pipeline_sha": "e4533a7598fa"
+    "translation": "Paralysé",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Petrified": {
-    "translation": "pétrifié",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:23:23",
-    "pipeline_sha": "e4533a7598fa"
+    "translation": "Pétrifié",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Poisoned": {
     "translation": "Empoisonné",
@@ -196,11 +196,11 @@
     "pipeline_sha": "e4533a7598fa"
   },
   "Restrained": {
-    "translation": "Enchaîné",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T11:23:24",
-    "pipeline_sha": "e4533a7598fa"
+    "translation": "Entravé",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T14:39:28",
+    "notes": "corrected from official SRD 5.2.1 FR"
   },
   "Saprophytic Plague": {
     "translation": "Peste saprophyte",

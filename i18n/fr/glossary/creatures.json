@@ -1072,11 +1072,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Animated Flying Sword": {
-    "translation": "Épée Volante Animée",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:48:09",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Épée volante",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Animated Furniture": {
     "translation": "Meubles Animés",
@@ -1114,11 +1114,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Animated Object": {
-    "translation": "Objet Animé",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:48:11",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Objet animé",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Animated Object (Huge)": {
     "translation": "Objet Animé (Colossal)",
@@ -1156,11 +1156,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Animated Rug of Smothering": {
-    "translation": "Tapis Animateur Suffocant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:48:15",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Tapis étrangleur",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Animated Staff": {
     "translation": "Canne Animée",
@@ -1361,11 +1361,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Archelon": {
-    "translation": "Archelon",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:48:26",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Archélon",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Archer": {
     "translation": "Archère",
@@ -2113,11 +2113,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Azer Sentinel": {
-    "translation": "Sentinelle Azer",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:49:21",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Sentinelle azer",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Azra Nir": {
     "translation": "Azra Nir",
@@ -3423,18 +3423,18 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Bugbear Stalker": {
-    "translation": "Chasseur Bugbear",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:51:11",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Traqueur gobelours",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Bugbear Warrior": {
-    "translation": "Gobelin Guerrier",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:51:11",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Combattant gobelours",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Bulette": {
     "translation": "Bulette",
@@ -3780,11 +3780,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Centaur Trooper": {
-    "translation": "Centaure Soldat",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:51:49",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Soldat centaure",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Centaur Warden": {
     "translation": "Gardien Centaure",
@@ -4772,11 +4772,11 @@
     "source": "human"
   },
   "Cultist Fanatic": {
-    "translation": "Fanatique du Culte",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-28T23:53:57",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Fanatique de secte",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Cultist Hierophant": {
     "translation": "Hiérarque Cultiste",
@@ -8813,11 +8813,11 @@
     "source": "human"
   },
   "Giant Fly": {
-    "translation": "Insecte Géant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:10:54",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Mouche géante",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Giant Flying Spider": {
     "translation": "Arachnide Volant Géant",
@@ -8965,11 +8965,11 @@
     "source": "human"
   },
   "Giant Seahorse": {
-    "translation": "Cheval Marin Géant",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:11:04",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Hippocampe géant",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Giant Shark": {
     "translation": "Requin géant",
@@ -9061,11 +9061,11 @@
     "source": "human"
   },
   "Giant Venomous Snake": {
-    "translation": "Grand Serpent Vénéneux",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:11:12",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Serpent venimeux géant",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Giant Vulture": {
     "translation": "Vautour géant",
@@ -9460,11 +9460,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Gnoll Warrior": {
-    "translation": "Guetteur Gnole",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:11:51",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Combattant gnoll",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Gnoll Witherling": {
     "translation": "Nain Pourri Gnol",
@@ -9528,11 +9528,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Goblin Minion": {
-    "translation": "Ministre Gobelique",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:11:56",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Sbire gobelin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Goblin Psi Brawler": {
     "translation": "Psi-Bruiseur Gobelín",
@@ -9549,11 +9549,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Goblin Warrior": {
-    "translation": "Guerrier Gobelín",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:11:58",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Combattant gobelin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Gold Dragon Wyrmling": {
     "translation": "Dragonnet d'or",
@@ -10116,11 +10116,11 @@
     "source": "human"
   },
   "Guard Captain": {
-    "translation": "Capitaine Garde",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:12:54",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Capitaine de la garde",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Guard Drake": {
     "translation": "Draconide Gardien",
@@ -10278,11 +10278,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Half-Dragon": {
-    "translation": "Demi-dragons",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:13:11",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Demi-dragon",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Half-Green Dragon Assassin": {
     "translation": "Demi-Dragon Vert Tueur",
@@ -10823,11 +10823,11 @@
     "source": "human"
   },
   "Hobgoblin Warrior": {
-    "translation": "Gobelard Guerrier",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:14:08",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Combattant hobgobelin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Holga Kilgore": {
     "translation": "Holga Kilgore",
@@ -11384,11 +11384,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Incubus": {
-    "translation": "Incuube",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:15:03",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Incube",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Inda Malayuri": {
     "translation": "Inda Malayuri",
@@ -12638,11 +12638,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Kobold Warrior": {
-    "translation": "Guerrier Kobold",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:17:10",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Combattant kobold",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Koh Tam": {
     "translation": "Île Koh Tam",
@@ -14218,11 +14218,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Merfolk Skirmisher": {
-    "translation": "Écumeur Merfolke",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:19:38",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Tirailleur thalasséen",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Merfolk Wavebender": {
     "translation": "Homme-Poisson Façonneur des Vagues",
@@ -14448,11 +14448,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Minotaur of Baphomet": {
-    "translation": "Taureau de Minotaure de Baalphegor",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:20:02",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Minotaure de Baphomet",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Minotaur Skeleton": {
     "translation": "Squelette de minotaure",
@@ -16558,18 +16558,18 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Piranha": {
-    "translation": "Requin-Pirana",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:23:18",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Piranha",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Pirate": {
-    "translation": "Pirater",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:23:19",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Pirate",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Pirate Admiral": {
     "translation": "Amiral Pirate",
@@ -16586,11 +16586,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Pirate Captain": {
-    "translation": "Capitaine Pirate",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:23:20",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Capitaine pirate",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Pirate Deck Wizard": {
     "translation": "Voleur Pirate du Pont",
@@ -16779,11 +16779,11 @@
     "source": "human"
   },
   "Priest Acolyte": {
-    "translation": "Prêtre Acolyte",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:23:36",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Acolyte",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Priest of Osybus": {
     "translation": "Prêtre d'Ozyr",
@@ -18241,11 +18241,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Sahuagin Warrior": {
-    "translation": "Guerrier Sahuagin",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:26:04",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Combattant sahuagin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Sahuagin Wave Shaper": {
     "translation": "Faucheur des Vagues Sahuagins",
@@ -18640,11 +18640,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Seahorse": {
-    "translation": "Cheval Marin",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:26:43",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Hippocampe",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Seal": {
     "translation": "Sceau",
@@ -19143,11 +19143,11 @@
     "source": "human"
   },
   "Shrieker Fungus": {
-    "translation": "Champignon Criard",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:27:30",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Criard",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Shunn Shurreth": {
     "translation": "Chun Churret",
@@ -19955,11 +19955,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Sphinx of Lore": {
-    "translation": "Sphynx du Savoir",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:28:48",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Sphinx érudit",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Sphinx of Secrets": {
     "translation": "Sphynx des Secrets",
@@ -19969,18 +19969,18 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Sphinx of Valor": {
-    "translation": "Sphynx du Courage",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:28:49",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Sphinx valeureux",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Sphinx of Wonder": {
-    "translation": "Sphynx du Merveilleux",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:28:50",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Sphinx merveilleux",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Spider": {
     "translation": "Araignée",
@@ -20696,11 +20696,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Swarm of Crawling Claws": {
-    "translation": "Essaim de Griffes Rampantes",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:30:00",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Nuée de sénestres",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Swarm of Dretches": {
     "translation": "Essaim de Dretchs",
@@ -20763,11 +20763,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Swarm of Piranhas": {
-    "translation": "Essaim de Pythanes",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:30:07",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Nuée de piranhas",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Swarm of Poisonous Snakes": {
     "translation": "Nuée de serpents venimeux",
@@ -20835,11 +20835,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Swarm of Venomous Snakes": {
-    "translation": "Essaim de Serpents Vénéneux",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:30:13",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Nuée de serpents venimeux",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Swarm of Wasps": {
     "translation": "Essaim de Guêpes",
@@ -21859,18 +21859,18 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Tough": {
-    "translation": "Robuste",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:31:55",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Gros-bras",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Tough Boss": {
-    "translation": "Boss Endurci",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:31:56",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Chef gros-bras",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Tower Hand": {
     "translation": "Mains du Donjon",
@@ -22079,11 +22079,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Troll Limb": {
-    "translation": "Membre du Troll",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:32:21",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Abattis de troll",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Troll Mutate": {
     "translation": "Mutant Troll",
@@ -22558,11 +22558,11 @@
     "source": "human"
   },
   "Vampire Familiar": {
-    "translation": "Famille Vampire",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:33:13",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Familier de vampire",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Vampire Infernalist": {
     "translation": "Inferniste Vampire",
@@ -22821,11 +22821,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Venomous Snake": {
-    "translation": "Serpent Vénéneux",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:33:41",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Serpent venimeux",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Verbeeg Longstrider": {
     "translation": "Longstrideur Verbeeg",
@@ -23283,11 +23283,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Warrior Infantry": {
-    "translation": "Infanterie Guerrière",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:34:23",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Fantassin",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Warrior of Madarua": {
     "translation": "Guerrier de Madarua",
@@ -23297,11 +23297,11 @@
     "pipeline_sha": "7d959b232ec2"
   },
   "Warrior Veteran": {
-    "translation": "Vétéran Guerrier",
-    "source": "llm",
-    "model": "ollama:qwen3.5:35b-mlx",
-    "translated_at": "2026-05-29T00:34:24",
-    "pipeline_sha": "7d959b232ec2"
+    "translation": "Vétéran",
+    "source": "script",
+    "model": "claude-opus-4.8",
+    "translated_at": "2026-05-30T15:45:17",
+    "notes": "extracted from official SRD 5.2.1"
   },
   "Warwyck Blastimoff": {
     "translation": "Guerrier Cracouf",
