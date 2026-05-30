@@ -9,6 +9,7 @@ Multilingual translation infrastructure for [5etools](https://github.com/5etools
 cd i18n && python3 -m venv .venv && .venv/bin/pip install -r requirements.txt && cd ..
 
 # 1. Generate English glossary source files (once, or after upstream update)
+#    Writes i18n/en/glossary/*.json with source-book locations per entry
 i18n/.venv/bin/python scripts/seed_glossary_en.py
 
 # 2. Pre-fill target-language glossary with LLM (run before translating)
@@ -18,10 +19,18 @@ i18n/.venv/bin/python scripts/prefill_glossary.py --lang fr             # fill
 # 3. Audit and correct LLM-generated glossary entries
 i18n/.venv/bin/python scripts/audit_glossary.py --lang fr --by-source
 
-# 4. Translate a file (dry-run: no API calls, validates pipeline end-to-end)
+# 4. (Optional) Export glossaries to PO for Weblate review
+i18n/.venv/bin/python scripts/weblate/to_po.py --lang fr
+#    → writes i18n/_po/fr/*.po (git-ignored, ephemeral)
+#    Import those files into Weblate, let reviewers approve/edit entries,
+#    then export from Weblate and pull the result back:
+i18n/.venv/bin/python scripts/weblate/from_po.py --lang fr --dry-run  # preview
+i18n/.venv/bin/python scripts/weblate/from_po.py --lang fr             # apply
+
+# 5. Translate a file (dry-run: no API calls, validates pipeline end-to-end)
 i18n/.venv/bin/python scripts/translate.py --source data/class/class-cleric.json --lang fr --dry-run
 
-# 5. Real run (requires Ollama running locally with your model)
+# 6. Real run (requires Ollama running locally with your model)
 i18n/.venv/bin/python scripts/translate.py --source data/class/class-cleric.json --lang fr
 ```
 
@@ -38,9 +47,10 @@ i18n/
 ├── config/
 │   ├── config.yaml      # backend + runtime knobs
 │   └── tag-policy.yaml  # per-tag rules (heavily commented)
-├── (scripts/ lives at repo root — see below)
 ├── en/                  # English glossary source files (git-ignored, auto-generated)
-│   └── glossary/
+│   └── glossary/        # one .json per category, entries include "locations"
+├── _po/                 # ephemeral PO exports for Weblate (git-ignored)
+│   └── <lang>/          # one .po per category, regenerate with to_po.py
 └── <lang>/              # e.g. fr/
     ├── glossary/        # curated translations (source: human | llm)
     ├── data/            # translated mirror of upstream data/
@@ -75,14 +85,69 @@ scripts/
 ├── glossary.py               # glossary loader + lookup
 ├── backends.py               # Stub / Ollama / Anthropic
 ├── paths.py                  # shared path constants
-├── seed_glossary_en.py       # generate English source files from 5etools data/
-├── prefill_glossary.py       # LLM-fill missing glossary entries
+├── seed_glossary_en.py       # generate i18n/en/glossary/ with source-book locations
+├── prefill_glossary.py       # LLM-fill missing glossary entries per category
+├── srd_glossary_extract.py   # align official SRD PDFs → EN/target term mappings
 ├── audit_glossary.py         # review queue for source:"llm" entries
 ├── build_renderer_assets.py  # bundle glossary into browser JS
-└── build_site.py             # full dist/ builder
+├── build_site.py             # full dist/ builder
+└── weblate/
+    ├── to_po.py              # JSON → Gettext PO for Weblate import
+    └── from_po.py            # PO → JSON merge after Weblate review
 ```
 
 The venv and `requirements.txt` remain in `i18n/` — run scripts with `i18n/.venv/bin/python scripts/<name>.py`.
+
+## Aligning with the official SRD
+
+`scripts/srd_glossary_extract.py` derives **EN → target-language** term mappings
+straight from the two official SRD 5.2.1 PDFs (English + a translation), so
+glossary entries can be corrected against the authoritative published wording.
+Drop both PDFs in `i18n/officials_sources/`.
+
+```bash
+# Extract every mapping to JSON (inspect the low-confidence review queue):
+i18n/.venv/bin/python scripts/srd_glossary_extract.py \
+  --en i18n/officials_sources/srd_cc_v5.2.1_en.pdf \
+  --target i18n/officials_sources/srd_cc_v5.2.1_fr.pdf \
+  --lang fr --out /tmp/srd_fr_map.json
+
+# Preview the glossary writes without touching files:
+... --apply --add-missing --dry-run
+
+# Write into i18n/fr/glossary/*.json: correct existing entries AND insert
+# missing SRD terms. Corrections never touch source:"human"; every entry the
+# script creates or corrects is stamped source:"script" + --model:
+i18n/.venv/bin/python scripts/srd_glossary_extract.py \
+  --en i18n/officials_sources/srd_cc_v5.2.1_en.pdf \
+  --target i18n/officials_sources/srd_cc_v5.2.1_fr.pdf \
+  --lang fr --apply --add-missing --model claude-opus-4.8
+```
+
+The two PDFs are *parallel monolingual* documents (each sorted in its own
+alphabetical order), so they're aligned with language-independent signals:
+
+- **Spells** — fully automatic. Fingerprint = level + school + caster classes +
+  V/S/M components + concentration + range (normalised to metres), with a
+  cognate tiebreak for collisions. **339/339 FR spells align, no manual input.**
+- **Creatures** — fully automatic. Fingerprint = CR + AC + HP + HP-dice +
+  the six ability scores (all language-independent numbers); the name is read
+  from the running-header/title above each stat block. **332/332 FR creatures
+  align.**
+- **Typed rules-glossary** (`[Condition]` / `[Action]` / `[Area of Effect]` /
+  `[Hazard]` / `[Attitude]`) — extracted by type, then paired via per-language
+  `overrides` + difflib cognate similarity. Low-confidence pairs are printed as
+  a **review queue** rather than guessed silently.
+
+**Flags:** `--add-missing` inserts SRD terms absent from the glossary (as
+`source:"script"`); `--dry-run` previews `--apply` without writing;
+`--no-creatures` skips the slower stat-block pass.
+
+Adding a language = filling one `LangProfile` dataclass in the script (localized
+school/class names, the spell level-line regex, stat-block field labels incl.
+AC/HP/CR + ability abbreviations, range tokens, bracket-label → type map). The
+`FR` profile is the worked, validated example. Requires `pymupdf` (in
+`requirements.txt`).
 
 ## Switching backends
 
@@ -96,6 +161,36 @@ translator:
 
 For Anthropic, also `export ANTHROPIC_API_KEY=...`.
 
+## Weblate integration (CI)
+
+Two GitHub Actions workflows manage the PO round-trip automatically:
+
+| Workflow | Trigger | What it does |
+|---|---|---|
+| `weblate-export.yml` | Push to `main` when `i18n/*/glossary/**/*.json` changes | Runs `seed_glossary_en.py` + `to_po.py`, force-pushes PO files to the `weblate` branch |
+| `weblate-import.yml` | Manual (`workflow_dispatch`) | Reads PO from the `weblate` branch, runs `from_po.py`, opens a PR to `main` with JSON updates |
+
+**Flow:**
+
+```
+main (JSON changes)
+  └─ weblate-export.yml ──► weblate branch (PO files)
+                                    │
+                            Weblate reads & translators approve
+                                    │
+                            weblate-import.yml (manual)
+                                    │
+                             PR → main (JSON updated)
+```
+
+**Weblate setup (one-time):**
+1. Add this repo, select `weblate` as the VCS branch
+2. File mask: `i18n/_po/<lang>/*.po`
+3. Source language: `en` (bilingual PO — no separate template)
+4. Allow Weblate to commit directly to the `weblate` branch
+
+The `langs` input on `weblate-export.yml` defaults to `fr`; pass `fr,de` etc. for multiple languages.
+
 ## Deploying the site
 
 See [`DEPLOY.md`](./DEPLOY.md) for the full build + deploy guide (local serve,
@@ -103,4 +198,4 @@ Docker, and Cloudflare Pages CI).
 
 ## Status
 
-v3 — pipeline functional end-to-end with Ollama (MLX models on Apple Silicon validated). Flat leaf payload, fragment-level cache, glossary pre-fill script. See [`SPEC.md` §9](./SPEC.md#9-current-state-as-of-v2) for the full status and TODO list.
+v3 — pipeline functional end-to-end with Ollama (MLX models on Apple Silicon validated). Flat leaf payload, fragment-level cache, category-aware glossary pre-fill, source-book locations in EN glossary, Gettext PO export/import for Weblate. See [`SPEC.md` §9](./SPEC.md#9-current-state-as-of-v2) for the full status and TODO list.

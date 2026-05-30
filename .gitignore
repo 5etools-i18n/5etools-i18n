@@ -45,6 +45,9 @@ i18n/_compare/*/
 # The upstream data/ is the source of truth; no need to commit these stubs.
 i18n/en/
 
+# Generated PO export for Weblate — not committed, regenerate with to_po.py.
+i18n/_po/
+
 # Translation cache lives at i18n/<lang>/_cache/translations.json and IS
 # committed — sharing it avoids re-paying LLM cost for already-translated
 # strings. Add a per-user override here only if you want a local-only cache:

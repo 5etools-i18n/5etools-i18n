@@ -1,0 +1,78 @@
+name: Export glossary → Weblate (PO)
+
+# Regenerates PO files and pushes them to the `weblate` branch whenever
+# glossary JSON files change on main.  Weblate is configured to sync from
+# the `weblate` branch.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "i18n/*/glossary/**/*.json"
+  workflow_dispatch:
+    inputs:
+      langs:
+        description: "Comma-separated language codes (e.g. fr,de)"
+        required: false
+        default: "fr"
+
+concurrency:
+  group: "weblate-export"
+  cancel-in-progress: true
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write   # push to weblate branch
+
+    steps:
+      - name: Checkout main (with submodule)
+        uses: actions/checkout@v4
+        with:
+          submodules: recursive
+          # Full history so we can push to weblate branch below
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: pip install -r i18n/requirements.txt
+
+      - name: Generate English source glossary (with locations)
+        run: python scripts/seed_glossary_en.py
+
+      - name: Generate PO files
+        run: |
+          IFS=',' read -ra LANGS <<< "${{ github.event.inputs.langs || 'fr' }}"
+          LANG_ARGS=""
+          for lang in "${LANGS[@]}"; do
+            LANG_ARGS="$LANG_ARGS --lang ${lang// /}"
+          done
+          python scripts/weblate/to_po.py $LANG_ARGS --out i18n/_po
+
+      - name: Push PO files to weblate branch
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          SHORT_SHA="${GITHUB_SHA::7}"
+
+          # Create or reset the weblate branch on top of the current main
+          # so it stays aware of the repo structure (gitignore, etc.)
+          git checkout -B weblate
+
+          # Force-add the gitignored PO directory
+          git add -f i18n/_po/
+
+          # Only commit if there's something new
+          if git diff --cached --quiet; then
+            echo "PO files unchanged — nothing to push."
+          else
+            git commit -m "chore(weblate): update PO export from main@${SHORT_SHA}"
+            git push origin weblate --force
+            echo "Pushed PO files to origin/weblate."
+          fi

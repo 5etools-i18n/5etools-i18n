@@ -45,57 +45,55 @@ Build an automated pipeline that translates the [5etools](https://github.com/5et
 
 ## 3. Repo layout
 
-This repo is a fork of `5etools-mirror-3/5etools-src`. All translation work lives under `i18n/`.
+`5etools-src/` is a **git submodule** pointing at the upstream mirror. All translation work lives under `i18n/` and `scripts/` at the repo root.
 
 ```text
-.                                          # fork of 5etools-src
-├── data/                                  # upstream English data, UNTOUCHED
-├── js/                                    # upstream renderer + our additions
-│   ├── render.js                          # upstream, UNTOUCHED
-│   └── render-i18n.js                     # (planned) our plugin-based locale module
-├── i18n/                                  # all translation infrastructure
+.
+├── 5etools-src/                           # upstream 5etools — git submodule (DO NOT EDIT)
+│   └── data/                              # English source data, read-only
+├── js/
+│   └── render-i18n.js                     # our only JS addition — renderer localisation plugin
+├── scripts/                               # translation pipeline (Python)
+│   ├── translate.py                       # main entry point
+│   ├── segments.py                        # segment encode/compose/validate
+│   ├── tag_parser.py                      # lexer + pipe-splitter + policy loader
+│   ├── glossary.py                        # object-schema loader + reverse index
+│   ├── backends.py                        # stub | ollama | anthropic
+│   ├── paths.py                           # shared path constants
+│   ├── preflight.py                       # unknown-tag pre-flight (hard fail)
+│   ├── audit_glossary.py                  # canonical diff + --by-source review queue
+│   ├── prefill_glossary.py                # LLM-fill missing glossary entries
+│   ├── seed_glossary_en.py                # generate i18n/en/glossary/ from upstream data/
+│   ├── build_renderer_assets.py           # bundle glossary + tag-map for browser
+│   ├── inject_renderer.py                 # patch 5etools HTML to load render-i18n.js
+│   ├── compare_models.py                  # multi-model A/B harness (dev tool)
+│   └── weblate/
+│       ├── to_po.py                       # JSON glossaries → Gettext PO for Weblate import
+│       └── from_po.py                     # pull Weblate-reviewed PO back into JSON
+├── i18n/
 │   ├── SPEC.md                            # THIS FILE
 │   ├── README.md                          # how to run the pipeline
+│   ├── DEPLOY.md                          # build + deploy guide
 │   ├── requirements.txt                   # PyYAML, requests, anthropic (optional)
-│   ├── translation-index.json             # (planned) per-entry status
 │   ├── config/
 │   │   ├── config.yml                     # backend choice, batch size, retries
 │   │   └── tag-policy.yaml                # per-tag categorization (long & well-commented)
-│   ├── scripts/
-│   │   ├── translate.py                   # main entry point
-│   │   ├── segments.py                    # segment encode/compose/validate
-│   │   ├── tag_parser.py                  # lexer + pipe-splitter + policy loader
-│   │   ├── glossary.py                    # object-schema loader + reverse index
-│   │   ├── backends.py                    # stub | ollama | anthropic
-│   │   ├── preflight.py                   # unknown-tag pre-flight (hard fail)
-│   │   ├── audit_glossary.py              # canonical diff + --by-source review queue
-│   │   ├── build_renderer_assets.py       # bundle glossary + tag-map for browser
-│   │   ├── inject_renderer.py             # patch 5etools HTML to load render-i18n.js
-│   │   └── compare_models.py              # multi-model A/B harness (dev tool)
-│   └── .venv/                             # python venv (not committed)
-│   └── fr/
-│       ├── glossary/                      # 1930 curated entries
-│       │   ├── spells.json     (487)
-│       │   ├── items.json      (371)
-│       │   ├── creatures.json  (429)
-│       │   ├── subclasses.json (118)
-│       │   ├── races.json      (103)
-│       │   ├── feats.json      (83)
-│       │   ├── backgrounds.json (63)
-│       │   ├── optional_features.json (54)
-│       │   ├── terminology.json (173)     # free-prose D&D vocab
-│       │   ├── classes.json    (13)
-│       │   ├── languages.json   (9)
-│       │   ├── places.json     (3)
-│       │   ├── adventures/lmop/{creatures,places,proper_nouns}.json
-│       │   └── (empty stubs)   conditions, actions, skills, senses,
-│       │                       variantrules, objects, vehicles,
-│       │                       deities, tables, hazards, rewards,
-│       │                       boons, class_features, subclass_features
-│       ├── data/                          # translated mirror of /data/
+│   ├── en/                                # English source glossaries (git-ignored, generated)
+│   │   └── glossary/                      # ~10 k entries with source book locations
+│   ├── _po/                               # ephemeral PO exports (git-ignored)
+│   │   └── <lang>/                        # one .po per category per language
+│   └── <lang>/                            # e.g. fr/
+│       ├── glossary/                      # curated translations (source: human | llm)
+│       │   ├── spells.json
+│       │   ├── creatures.json
+│       │   ├── items.json
+│       │   ├── … (one file per tag category)
+│       │   └── adventures/<id>/{creatures,places,proper_nouns}.json
+│       ├── data/                          # translated mirror of 5etools-src/data/
+│       ├── _cache/
+│       │   └── translations.json          # fragment-level translation cache
 │       └── locale/                        # (planned) ribbons + parser tables
-│                                            for render-i18n.js
-└── ... (rest of 5etools-src unchanged)
+└── .venv/                                 # python venv (not committed)
 ```
 
 ## 4. Core design decisions
@@ -322,28 +320,45 @@ upstream 5etools data/<file>.json
   }
   ```
   The `source` field is mandatory; allowed values: `"human"` (curated, default
-  for hand-edits) or `"llm"` (auto-generated by the translator, needs review).
-  Object form may also carry optional `model`, `translated_at` and `notes`.
-- **Versioning** (planned): each glossary file has an implicit integer
-  version. `translation-index.json` records which version was active when
-  each entry was last translated, enabling surgical re-translation when a
-  term is corrected.
+  for hand-edits), `"llm"` (auto-generated by the translator, needs review), or
+  `"script"` (created/corrected programmatically from an authoritative source,
+  e.g. the official SRD via `scripts/srd_glossary_extract.py`). `"script"`
+  entries are trusted like `"human"` — they are not part of the review queue and
+  the renderer should not flag them. Object form may also carry optional
+  `model`, `translated_at`, `pipeline_sha`, and `notes`.
 - **Audit script**: `scripts/audit_glossary.py` runs two reports:
     - canonical diff vs upstream 5etools `name` values (renames / orphans /
       gaps);
     - `--by-source` review queue (per-file human/llm/other counts, with the
       llm entries listed for human approval).
-- **Format compatibility (Option A)**: we keep the rich object schema
-  `{"Term": {"translation": "...", "source": "human|llm|en"}}` for all
-  language files. The `source` field maps cleanly onto Weblate's `#, fuzzy`
-  marker (`source: "llm"` → fuzzy, `source: "human"` → approved). When
-  wiring Weblate, a small export/import converter (≤ 20 lines) handles the
-  round-trip; no schema migration required.
-- **English source files**: `i18n/en/glossary/` contains auto-generated
-  stubs (`source: "en"`) seeded from the upstream `data/` folder by
-  `scripts/seed_glossary_en.py`. These files are git-ignored (pure derived
-  data) and serve as the canonical key list for Weblate's monolingual JSON
-  mode. Re-run the script after upstream updates to pick up new entries.
+- **English source files**: `i18n/en/glossary/` contains auto-generated stubs
+  (`source: "en"`) seeded from the upstream `data/` folder by
+  `scripts/seed_glossary_en.py`. Each entry also carries a `locations` list of
+  source-book references extracted from the 5etools data:
+  ```json
+  {
+    "Beholder": {
+      "translation": "Beholder",
+      "source": "en",
+      "locations": ["MM p.28", "VGtM p.11"]
+    }
+  }
+  ```
+  These files are git-ignored (derived data). Re-run the script after upstream
+  updates to pick up new entries and locations.
+- **Weblate integration** (PO bridge): JSON is the permanent source of truth.
+  Gettext PO files are ephemeral intermediates generated on demand and never
+  committed:
+  - `scripts/weblate/to_po.py` reads EN + lang JSON and writes one `.po` per
+    category to `i18n/_po/<lang>/`. State mapping: `source:"llm"` → `#, fuzzy`
+    (Needs editing in Weblate); `source:"human"` → no flag (Translated).
+    Source-book locations become `#:` reference lines; metadata
+    (`model`, `pipeline_sha`, `translated_at`) is stored as a JSON blob in
+    the `#.` extracted comment.
+  - `scripts/weblate/from_po.py` reads PO exported from Weblate and merges
+    translations back into JSON. Entries without `#, fuzzy` become
+    `source:"human"`; fuzzy entries stay `source:"llm"`. Human approval is
+    sticky — `source:"human"` is never downgraded by this script.
 
 **Current FR state (v1)**: 1930 entries, 100% migrated to object form,
 97.7% exact-canonical match across spells/items/creatures/subclasses; 14
@@ -464,7 +479,9 @@ Scope estimate: ~12 ribbon strings + 6 parser tables (~80 short translations) + 
 - **Retry + split-on-failure**: up to N retries; batch halved recursively on wholesale failure.
 - **Model-aware options**: `think: false` + `/no_think` user-prompt suffix for qwen3 models (auto-detected from model name).
 - **Output filenames include model slug**: `cleric-mini_qwen3.6_35b-mlx.json` — different models never overwrite each other.
-- **English glossary source files** (`scripts/seed_glossary_en.py`): generates `i18n/en/glossary/` from upstream `data/` — 24 files, ~10k entries, git-ignored, re-runnable.
+- **English glossary source files** (`scripts/seed_glossary_en.py`): generates `i18n/en/glossary/` from upstream `data/` — 24 files, ~10k entries, git-ignored, re-runnable. Each entry now includes a `locations` list (`["MM p.28", "VGtM p.11"]`) extracted from the 5etools data. Re-running merges new locations into existing entries without overwriting translations.
+- **Weblate PO export** (`scripts/weblate/to_po.py`): converts JSON glossaries to Gettext PO for Weblate import. State mapping: `source:"llm"` → `#, fuzzy`; `source:"human"` → no flag. Source-book locations go into `#:` reference lines; metadata into `#.` as a JSON blob. Output is git-ignored (`i18n/_po/<lang>/`).
+- **Weblate PO import** (`scripts/weblate/from_po.py`): reads PO exported from Weblate and merges back into JSON. Entries without `#, fuzzy` become `source:"human"`; fuzzy entries stay `source:"llm"`. Human approval is sticky — never downgraded. Supports `--dry-run`.
 - **Backends tested**: qwen3.6:35b-mlx (MLX, Apple Silicon), mistral-nemo:12b, mistral-small:24b, qwen3:32b, gemma3:27b.
 - **Renderer plugin** (`js/render-i18n.js`): monkey-patches `_getStripped`, loads glossary bundles, localizes bare Cat-C tags at render time.
 - **Browser assets** (`scripts/build_renderer_assets.py`): generates `i18n/web/glossary-<lang>.js` + `tag-glossary-map.js`. **Gitignored** (derived; regenerate with `python scripts/build_renderer_assets.py`).
@@ -494,7 +511,7 @@ Scope estimate: ~12 ribbon strings + 6 parser tables (~80 short translations) + 
 - **CI mode**: GitHub Actions workflow that runs the pipeline on upstream changes and opens a PR.
 - **Subclass dual-name handling**: `@subclass` uses `shortName`; headings use full `name`. Renderer plugin needs a side-index.
 - **Generic-name fallback for parenthesized variants**: `{@creature Faerie Dragon (Blue)|MM}` should resolve `Faerie Dragon` when the variant isn't in the glossary.
-- **Weblate / community translation**: English source files exist in `i18n/en/glossary/` (git-ignored, regenerate with `seed_glossary_en.py`). Wire Weblate with monolingual JSON mode pointing at `i18n/en/glossary/` as source and `i18n/fr/glossary/` as target. Write a short export/import adapter for the `{"translation":..., "source":...}` round-trip (Option A — no schema migration needed).
+- **Weblate / community translation**: full round-trip implemented. `to_po.py` + `from_po.py` scripts, plus two GitHub Actions workflows: `weblate-export.yml` (auto-pushes PO to `weblate` branch on glossary changes) and `weblate-import.yml` (manual trigger, reads PO from `weblate` branch, opens a PR with JSON updates).
 - **`data/generated/**` and `foundry-*.json`**: auto-regenerated / VTT-only. Decision parked.
 - **Glossary completeness**: many domain names, feature names, and class features not yet in the glossary. Each gap = 1 extra LLM call. Filling the glossary directly improves speed and consistency.
 - **Pre-fill glossary script** (`scripts/prefill_glossary.py`): ✓ implemented. Scans `i18n/en/glossary/` for keys not yet translated in `i18n/<lang>/glossary/` (absent or `source:"en"`), sends them in batches of 50 to the LLM with **category-specific system prompts**, and writes results back with `source:"llm"`. Three prompt styles: `proper_noun` (spells, creatures, items — noun only, no article), `game_term` (conditions, skills, actions — prefer official rulebook term), `feature` (class features, feats, backgrounds — nominal phrase). Once run, bare-tag strings like `{@spell fireball}` are covered by the glossary fast-path and never reach the main translation LLM. Workflow: `prefill_glossary.py → audit_glossary.py → translate.py`.
@@ -590,7 +607,11 @@ For Anthropic: `export ANTHROPIC_API_KEY=sk-ant-...`
 | `scripts/backends.py` | Translation backends (stub / ollama / anthropic). |
 | `scripts/translate.py` | Main entry point: walk → translate → validate → save. |
 | `scripts/audit_glossary.py` | Canonical-name diff against upstream 5etools data. |
-| `i18n/fr/glossary/*.json` | The 1930-entry FR glossary. |
+| `scripts/seed_glossary_en.py` | Generate `i18n/en/glossary/` with locations from upstream `data/`. |
+| `scripts/prefill_glossary.py` | LLM-fill missing glossary entries per category. |
+| `scripts/weblate/to_po.py` | Export JSON glossaries to Gettext PO for Weblate. |
+| `scripts/weblate/from_po.py` | Import Weblate-reviewed PO translations back to JSON. |
+| `i18n/fr/glossary/*.json` | The FR glossary (source of truth for all translations). |
 
 ## 12. Open questions / future decisions
 

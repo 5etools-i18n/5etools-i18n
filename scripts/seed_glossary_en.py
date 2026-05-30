@@ -35,27 +35,53 @@ def _load(path: Path) -> dict:
         return {}
 
 
-def _collect_names(data: dict, *keys: str) -> list[str]:
-    """Collect .name from data[key][] for each key in keys."""
-    names: list[str] = []
+# Maps name → set of location strings e.g. {"MM p.28", "VGtM p.11"}
+NameMap = dict[str, set[str]]
+
+
+def _loc(item: dict) -> str | None:
+    """Build a 'SRC p.N' location string from an item dict, or None."""
+    src = item.get("source", "")
+    page = item.get("page")
+    if not src:
+        return None
+    return f"{src} p.{page}" if page else src
+
+
+def _collect_names(data: dict, *keys: str) -> NameMap:
+    """Collect .name → {locations} from data[key][] for each key in keys."""
+    result: NameMap = {}
     for key in keys:
         for item in data.get(key) or []:
             name = item.get("name", "").strip()
-            if name and len(name) >= 2:
-                names.append(name)
-    return names
+            if not name or len(name) < 2:
+                continue
+            loc = _loc(item)
+            locs = result.setdefault(name, set())
+            if loc:
+                locs.add(loc)
+    return result
 
 
-def _glob_names(pattern: str, *keys: str) -> list[str]:
+def _glob_names(pattern: str, *keys: str) -> NameMap:
     """Load all files matching pattern, collect names from given array keys."""
-    names: list[str] = []
+    result: NameMap = {}
     for path in sorted(glob.glob(str(DATA / pattern))):
         data = _load(Path(path))
-        names.extend(_collect_names(data, *keys))
-    return names
+        for name, locs in _collect_names(data, *keys).items():
+            result.setdefault(name, set()).update(locs)
+    return result
 
 
-def _write(out_dir: Path, filename: str, names: list[str]) -> None:
+def _merge(a: NameMap, b: NameMap) -> NameMap:
+    """Merge two NameMaps, unioning location sets."""
+    out = {k: set(v) for k, v in a.items()}
+    for k, v in b.items():
+        out.setdefault(k, set()).update(v)
+    return out
+
+
+def _write(out_dir: Path, filename: str, names: NameMap) -> None:
     path = out_dir / filename
     existing: dict = {}
     if path.exists():
@@ -65,12 +91,21 @@ def _write(out_dir: Path, filename: str, names: list[str]) -> None:
             pass
 
     added = 0
-    for name in sorted(set(names), key=str.casefold):
+    for name in sorted(names, key=str.casefold):
+        new_locs = sorted(names[name])
         if name not in existing:
-            existing[name] = {"translation": name, "source": "en"}
+            entry: dict = {"translation": name, "source": "en"}
+            if new_locs:
+                entry["locations"] = new_locs
+            existing[name] = entry
             added += 1
+        else:
+            # Merge any new locations into the existing entry
+            existing_locs = set(existing[name].get("locations") or [])
+            merged = existing_locs | set(new_locs)
+            if merged:
+                existing[name]["locations"] = sorted(merged)
 
-    # Re-sort the whole file for stable diffs
     sorted_data = dict(sorted(existing.items(), key=lambda x: x[0].casefold()))
     path.write_text(
         json.dumps(sorted_data, ensure_ascii=False, indent=2) + "\n",
@@ -150,41 +185,39 @@ def _seed(data_dir: Path, out_dir: Path) -> None:
     # ---- Races: base races + subraces -------------------------------------
 
     races_data = _load(DATA / "races.json")
-    race_names = _collect_names(races_data, "race", "subrace")
-    _write(out_dir, "races.json", race_names)
+    _write(out_dir, "races.json", _collect_names(races_data, "race", "subrace"))
 
     # ---- Items: base items + magic items + magic variants -----------------
 
-    item_names = (
-        _collect_names(_load(DATA / "items.json"), "item")
-        + _collect_names(_load(DATA / "items-base.json"), "baseitem")
-        + _collect_names(_load(DATA / "magicvariants.json"), "magicvariant")
-    )
-    _write(out_dir, "items.json", item_names)
+    _write(out_dir, "items.json", _merge(
+        _merge(
+            _collect_names(_load(DATA / "items.json"), "item"),
+            _collect_names(_load(DATA / "items-base.json"), "baseitem"),
+        ),
+        _collect_names(_load(DATA / "magicvariants.json"), "magicvariant"),
+    ))
 
     # ---- Spells: all source files under data/spells/ ----------------------
 
-    spell_names = _glob_names("spells/spells-*.json", "spell")
-    _write(out_dir, "spells.json", spell_names)
+    _write(out_dir, "spells.json", _glob_names("spells/spells-*.json", "spell"))
 
     # ---- Creatures: all bestiary files ------------------------------------
 
-    creature_names = _glob_names("bestiary/bestiary-*.json", "monster")
-    _write(out_dir, "creatures.json", creature_names)
+    _write(out_dir, "creatures.json", _glob_names("bestiary/bestiary-*.json", "monster"))
 
     # ---- Class-based categories (all class-*.json files) ------------------
 
-    class_names: list[str] = []
-    subclass_names: list[str] = []
-    class_feature_names: list[str] = []
-    subclass_feature_names: list[str] = []
+    class_names: NameMap = {}
+    subclass_names: NameMap = {}
+    class_feature_names: NameMap = {}
+    subclass_feature_names: NameMap = {}
 
     for path in sorted(glob.glob(str(DATA / "class" / "class-*.json"))):
         data = _load(Path(path))
-        class_names.extend(_collect_names(data, "class"))
-        subclass_names.extend(_collect_names(data, "subclass"))
-        class_feature_names.extend(_collect_names(data, "classFeature"))
-        subclass_feature_names.extend(_collect_names(data, "subclassFeature"))
+        class_names = _merge(class_names, _collect_names(data, "class"))
+        subclass_names = _merge(subclass_names, _collect_names(data, "subclass"))
+        class_feature_names = _merge(class_feature_names, _collect_names(data, "classFeature"))
+        subclass_feature_names = _merge(subclass_feature_names, _collect_names(data, "subclassFeature"))
 
     _write(out_dir, "classes.json", class_names)
     _write(out_dir, "subclasses.json", subclass_names)
