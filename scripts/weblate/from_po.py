@@ -14,6 +14,8 @@ Conflict policy:
   - Entries in the PO absent from JSON are inserted.
   - source:"human" in JSON is never downgraded to "llm" by this script
     (human approval is sticky).
+  - Importing into 'en' is refused by default (it is the source of truth, not a
+    review target); pass --allow-en to override.
 
 Metadata:
   The #. extracted comment, if it is valid JSON, is merged into the entry
@@ -280,9 +282,21 @@ def main() -> None:
         help="Only process this stem (repeatable). Default: all .po files in dir.",
     )
     ap.add_argument("--dry-run", action="store_true", help="Preview changes without writing.")
+    ap.add_argument(
+        "--allow-en",
+        action="store_true",
+        help="Permit importing into the English source (i18n/en/glossary). "
+             "Off by default: en is the source of truth, not a review target.",
+    )
     args = ap.parse_args()
 
     lang = args.lang
+    if lang == "en" and not args.allow_en:
+        sys.exit(
+            "Refusing to import into 'en': it is the bilingual-PO source, not a "
+            "review target — importing would flip every source:\"en\" stub to "
+            "\"human\". Pass --allow-en only if you really mean to."
+        )
     po_dir = Path(args.po_dir) if args.po_dir else I18N_ROOT / "_po" / lang
     lang_dir = I18N_ROOT / lang / "glossary"
 

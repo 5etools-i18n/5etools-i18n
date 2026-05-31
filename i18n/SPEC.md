@@ -350,7 +350,10 @@ upstream 5etools data/<file>.json
   Gettext PO files are ephemeral intermediates generated on demand and never
   committed:
   - `scripts/weblate/to_po.py` reads EN + lang JSON and writes one `.po` per
-    category to `i18n/_po/<lang>/`. State mapping: `source:"llm"` → `#, fuzzy`
+    category to `i18n/_po/<lang>/`. With no `--lang` it exports every language
+    that has a `glossary/` (en first); `--lang en` emits the bilingual-PO source
+    file (every `source:"en"` entry, `msgid == msgstr`, never fuzzy). State
+    mapping: `source:"llm"` → `#, fuzzy`
     (Needs editing in Weblate); `source:"human"` → no flag (Translated).
     Source-book locations become `#:` reference lines; metadata
     (`model`, `pipeline_sha`, `translated_at`) is stored as a JSON blob in
@@ -480,7 +483,7 @@ Scope estimate: ~12 ribbon strings + 6 parser tables (~80 short translations) + 
 - **Model-aware options**: `think: false` + `/no_think` user-prompt suffix for qwen3 models (auto-detected from model name).
 - **Output filenames include model slug**: `cleric-mini_qwen3.6_35b-mlx.json` — different models never overwrite each other.
 - **English glossary source files** (`scripts/seed_glossary_en.py`): generates `i18n/en/glossary/` from upstream `data/` — 24 files, ~10k entries, git-ignored, re-runnable. Each entry now includes a `locations` list (`["MM p.28", "VGtM p.11"]`) extracted from the 5etools data. Re-running merges new locations into existing entries without overwriting translations.
-- **Weblate PO export** (`scripts/weblate/to_po.py`): converts JSON glossaries to Gettext PO for Weblate import. State mapping: `source:"llm"` → `#, fuzzy`; `source:"human"` → no flag. Source-book locations go into `#:` reference lines; metadata into `#.` as a JSON blob. Output is git-ignored (`i18n/_po/<lang>/`).
+- **Weblate PO export** (`scripts/weblate/to_po.py`): converts JSON glossaries to Gettext PO for Weblate import. State mapping: `source:"llm"` → `#, fuzzy`; `source:"human"` → no flag. Source-book locations go into `#:` reference lines; metadata into `#.` as a JSON blob. Output is git-ignored (`i18n/_po/<lang>/`). No `--lang` exports all languages with a `glossary/` (en first); `--lang en` emits the bilingual-PO source file (`msgid == msgstr`, never fuzzy).
 - **Weblate PO import** (`scripts/weblate/from_po.py`): reads PO exported from Weblate and merges back into JSON. Entries without `#, fuzzy` become `source:"human"`; fuzzy entries stay `source:"llm"`. Human approval is sticky — never downgraded. Supports `--dry-run`.
 - **Backends tested**: qwen3.6:35b-mlx (MLX, Apple Silicon), mistral-nemo:12b, mistral-small:24b, qwen3:32b, gemma3:27b.
 - **Renderer plugin** (`js/render-i18n.js`): monkey-patches `_getStripped`, loads glossary bundles, localizes bare Cat-C tags at render time.
